@@ -123,13 +123,13 @@ Navigate to RetroArch > Settings > Input > Hotkeys
 
 * You will need to acquire BIOS by yourself. 
 * Place your RetroArch BIOS in the default RetroArch BIOS folder: `RetroArch\system`
-* You can find a list of systems that require bios [here]()
+* You can find a list of systems that require bios [here](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Emulators-and-Formats#emulator-list)
 
 ### Roms folder
 
 * You will need to acquire roms by yourself. 
 * Place your roms inside the `rom\systemname` folder
-* You can find a list of each systems file extension [here]()
+* You can find a list of each systems file extension [here](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Emulators-and-Formats#emulator-list)
 
 ### Daijishou Setup
 
