@@ -46,6 +46,7 @@ Install the following cfg file:
 * Manual Setup can be found [here]()
 
 File|Folder
+:---|:---
 [RetroArch.cfg]()|`Android\data\com.retroarch\files`
 
 #### Manual RetroArch Setup
