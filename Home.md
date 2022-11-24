@@ -37,27 +37,87 @@ We will now go through installing apps:
 * Install the latest stable [RetroArch](https://buildbot.libretro.com/stable/1.13.0/android/RetroArch.apk) apk.
 * Install the latest [Daijishou](https://github.com/magneticchen/Daijishou/releases) apk
 
-### Auto RetroArch Setup
-
-Install the following cfg file:
-
-* Note that you will need to a computer to locate this folder
-* If you downloaded RetroArch Aarch64 or 32bit DO NOT USED THIS CFG FILE
-* Manual Setup can be found [here]()
-
-File|Folder
-:---|:---
-[RetroArch.cfg]()|`Android\data\com.retroarch\files`
-
 #### Manual RetroArch Setup
 
 <details>
 <summary>Manual Setup</summary>
 
-* INSERT SETUP HERE
+* Open RetroArch > Select Online Updater > Update the following
+* Update Core Info Files
+* Update Assets
+* Update Controller Profiles
+* Update GLSL Shaders
+
+Next Setup Port 1 Controls
+
+* `Input` > `Port 1 Controls` > Configure every button you can > `Save Controller Profile`
+
+Next Configure RetroArch
+
+* _Anything with a ✓ is up to the user_
+
+|RetroArch > Settings >|Change|User Preference|Note|
+|:---------------------|:-----|:--------------|:---|
+|`Input`|Maximum Users > 1|✓|Leave to 5 if you plan on using multiple controllers
+||[Heptic Feedback/Vibration > Enable Device Vibration (For Supported Cores) > On](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/RetroArch#vibration)|
+||Menu Controls > All Users Control Menu > On|
+||
+||
+|`On-Screen Display`|On-Screen Notifications > Notification Visibility > "Load Content" Startup Notification > Off|✓|
+||On-Screen Notifications > Notification Visibility > Input (Autoconfig) Connection Notifications > Off|✓|
+||On-Screen Notifications > Notification Visibility > Cheat Code Notifications > Off|✓|
+||On-Screen Notifications > Notification Visibility > Input Remap Loaded Notifications > Off|✓|
+||On-Screen Notifications > Notification Visibility > Config Override Loaded Notifications > Off|✓|
+||On-Screen Overlay > Display Overlay > Off|✓|If you plan on using a overlay then use [this one]() instead|
+||
+||
+|`User Interface`|Show Advanced Settings > On|✓|Back out of menu for it to take effect
+||Quit on Close Content > CLI|✓|Useful for launchers|
+||Menu Item Visibility > Show Help > Off|✓|
+||Menu Item Visibility > Show Explore > Off|✓|
+||Menu Item Visibility > Show Images > Off|✓|
+||Menu Item Visibility > Show Music > Off|✓|
+||Menu Item Visibility > Show Netplay > Off|✓|
+||Menu Item Visibility > Show History > Off|✓|
+||Menu Item Visibility > Style of Date and Time > HH:MM (AM/PM)|✓|
+||Menu Item Visibility > Quick Menu > Show Start Recording > Off|✓|
+||Menu Item Visibility > Quick Menu > Show Start Streaming > Off|✓|
+||Menu Item Visibility > Quick Menu > Show Latency > Off|✓|
+||Menu Item Visibility > Quick Menu > Show Video Layout > Off|✓|
+||Menu Item Visibility > Settings > Show Frame Throttle > Off|✓|
+||Menu Item Visibility > Settings > Show Recording > Off|✓|
+||Menu Item Visibility > Settings > Show Accessibility > Off|✓|
+||Menu Item Visibility > Settings > Show Power Management > Off|✓|
+||Menu Item Visibility > Settings > Show Network > Off|✓|
+||Menu Item Visibility > Settings > Show User > Off|✓|
+||Menu > xmb|✓|Save Configuration and restart RetroArch for it to take effect|✓|
+||Appearance > Menu Scale Factor > 0.90x|✓|
+||Appearance > Menu Layout > Handheld|✓|
+||
+||
+|`Directory`|File Browser > Select the location of your roms|✓|
+
+Next Setup Hotkeys
+
+* _Anything with a ✓ is up to the user_
+
+Navigate to RetroArch > Settings > Input > Hotkeys
+
+|Setting|Button|User Preference|Notes|
+|:------|:-----|:--------------|:----|
+|Hotkey Enable|L3||Always set this option when using Hotkeys|
+|Load State|L1|✓|
+|Save State|R1|✓|
+|Reset Game|L2|✓|
+|Quit RetroArch|R2|✓|
+|Menu (Toggle)|X|✓|
 
 <br>
 </details>
+
+### Download Cores
+
+* Open RetroArch > `Main Menu` > `Online Updater` > `Core Downloader` > Download the cores you want
 
 ### BIOS folder
 
