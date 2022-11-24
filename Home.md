@@ -25,8 +25,8 @@ When you first boot up your device you will be greeted with a setup wizard. Do t
 
 We will be using the internal storage of the Retroid Pocket 3 Plus:
 
-* Download these folders
-* Place the extracted folder onto the internal storage of your device
+* Download these [folders](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/raw/main/Files/RP3Plus.zip)
+* Place the extracted folder into the internal storage of your device
 * It should look like: `roms\systemname`
 
 ### Installing Apps
