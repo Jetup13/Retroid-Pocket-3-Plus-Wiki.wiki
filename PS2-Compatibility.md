@@ -6,15 +6,15 @@
 
 Item|Note|
 :---:|:---|
-🟩|Playable with little to no issues
-🟦|Playable with moderate issues
-🟧|Playable with lots of issues or hardware limitations
-🟥|Not playable
+🟩|Playable with little to no issues (Game is enjoyable to play)
+🟦|Playable with minor FPS dips, graphical errors, or has issues in non-essential areas. 
+🟧|Playable with consistent FPS dips & graphical errors. Some might find it not an enjoyable experience
+🟥|Not playable or enjoyable experience
 
 Game Name|Region|Playable|Fixes/Notes
 :--------|:-----|:-------:|:---------
 Baroque|USA|🟩|Turn off widescreen
-Bully|USA|🟦|Can get slow/choppy but playable
+Bully|USA|🟧|Can get slow/choppy but playable
 Bujingai - The Forsaken City|USA|🟩|
 Castlevania - Lament of Innocence|USA|🟩|
 Dragon Ball Z - Budokai|USA|🟧|Vulkan is playable but has rendering issues
@@ -36,7 +36,7 @@ Samurai Warriors - Xtreme Legends|USA|🟩|
 Samurai Western|USA|🟧|Start game in Software > then press `Toggle Software Renderer`
 Silent Hill 2|USA|🟩|
 SkyGunner|USA|🟥|Inconsistent FPS. Some moments are fine while others dip hard
-SSX Tricky|USA|🟦|
+SSX Tricky|USA|🟦|Can get slow/choppy
 Soul Calibur II|USA|🟥|
-Tony Hawk's Pro Skater 4|USA|🟦|
+Tony Hawk's Pro Skater 4|USA|🟦|Can get slow/choppy but was playable during testing
 WWE SmackDown! Shut Your Mouth|USA|🟥|
