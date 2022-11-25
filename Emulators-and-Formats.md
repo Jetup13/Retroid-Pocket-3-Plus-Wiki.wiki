@@ -91,7 +91,7 @@ Sinclair ZX 81|_**Libretro**_: EightyOne|.p, .tzx, .zip|
 Sinclair ZX Spectrum|_**Libretro**_: Fuse|.sna, .szx, .z80, .tap, .tzx, .gz, .udi, .mgt, .img, .trd, .scl, .dsk|
 SNK Neo Geo CD|_**Libretro**_: Final Burn Neo, NeoCD|.cue, .chd|_**Required:**_ neocd_f.rom, neocd_sf.rom, front-sp1.bin, neocd_t.rom, neocd_st.rom, top-sp1.bin, neocd_z.rom, neocd_sz.rom, neocd.bin, ng-lo.rom, 000-lo.lo, uni-bioscd.rom, neocd.zip
 SNK Neo Geo Pocket|_**Libretro**_: Beetle NeoPop, RACE|.ngp, .ngc, .zip, .7z|
-Sony PlayStation|_**Libretro**_: DuckStation, PCSX-ReArmed, SwanStation _**Standalone**_: Avocado, DuckStation,  ePSXe, FPse, XEBRA |`.chd`, `.pbp`, .bin/.cue, .m3u|_**Required:**_ scph5000.bin, scph5001.bin, scph5002.bin, psxonpsp660.bin
+Sony PlayStation|_**Libretro**_: DuckStation, PCSX-ReArmed, SwanStation _**Standalone**_: Avocado, DuckStation,  ePSXe, FPse, XEBRA |`.chd`, `.pbp`, .bin/.cue, .m3u|_**Required:**_ scph5500.bin, scph5501.bin, scph5502.bin, psxonpsp660.bin
 Sony PlayStation 2|_**Standalone**_: AetherSX2|.iso, .chd, .bin/cue|_**Required:**_ Any 4MB PS2 bios in .bin format
 Sony PlayStation Portable|_**Libretro**_: PPSSPP _**Standalone**_: PPSSPP|`.iso`, .cso, .pbp|
 Thomson MO/TO|_**Libretro**_: Theodore|.fd, .sap, .k7, .m7, .m5, .rom|
