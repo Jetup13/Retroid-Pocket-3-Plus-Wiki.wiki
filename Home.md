@@ -68,7 +68,7 @@ Next Configure RetroArch
 ||On-Screen Notifications > Notification Visibility > Cheat Code Notifications > Off|✓|
 ||On-Screen Notifications > Notification Visibility > Input Remap Loaded Notifications > Off|✓|
 ||On-Screen Notifications > Notification Visibility > Config Override Loaded Notifications > Off|✓|
-||On-Screen Overlay > Display Overlay > Off|✓|If you plan on using a overlay then use [this one]() instead|
+||On-Screen Overlay > Display Overlay > Off|✓|If you plan on using a overlay then use [this](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Files/RP3Overlay.zip) instead|
 ||
 ||
 |`User Interface`|Show Advanced Settings > On|✓|Back out of menu for it to take effect
