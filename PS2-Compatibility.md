@@ -7,22 +7,36 @@
 Item|Note|
 :---:|:---|
 🟩|Playable with little to no issues
+🟦|Playable with moderate issues
 🟧|Playable with lots of issues or hardware limitations
 🟥|Not playable
 
 Game Name|Region|Playable|Fixes/Notes
 :--------|:-----|:-------:|:---------
-Bujingai - The Forsaken City|NTSC|🟩|
-Castlevania - Lament of Innocence|NTSC|🟩|
-Dragon Ball Z - Budokai|NTSC|🟧|Vulkan is playable but has rendering issues
-Grandia II|NTSC|🟩|
-Inuyash - Feudal Combat|NTSC|🟩|
-Monster Hunter|NTSC|🟩|
-Need for Speed - Underground|NTSC|🟥|
-Ridge Racer V|NTSC|🟥|
-Samurai Champloo - Sidetracked|NTSC|🟥|
-Samurai Western|NTSC|🟧|Start game in Software > then press `Toggle Software Renderer`
-Silent Hill 2|NTSC|🟩|
-SSX Tricky|NTSC|🟧|
-Soul Calibur II|NTSC|🟥|
-Tony Hawk's Pro Skater 4|NTSC|🟧|
+Baroque|USA|🟩|Turn off widescreen
+Bully|USA|🟦|Can get slow/choppy but playable
+Bujingai - The Forsaken City|USA|🟩|
+Castlevania - Lament of Innocence|USA|🟩|
+Dragon Ball Z - Budokai|USA|🟧|Vulkan is playable but has rendering issues
+Final Fantasy X International|Japan|🟩|
+Front Mission 4|USA|🟩|
+Grandia II|USA|🟩|
+Inuyasha - Feudal Combat|USA|🟩|
+Jojo no Kimyou na Bouken - Phantom Blood|Japan|🟩|
+King of Fighters 2002, The - Unlimited Match|Japan|🟥|Major graphical issues
+Kingdom Hearts - Re-Chain of Memories|USA|🟦|FMV's are slow otherwise gameplay is perfect
+Monster Hunter|USA|🟩|
+Naruto - Ultimate Ninja|USA|🟩|FMV is slow
+Need for Speed - Underground|USA|🟥|
+Onimusha - Warlords|USA|🟩|
+Ridge Racer V|USA|🟥|
+Rumble Roses|USA|🟥|Major graphical issues
+Samurai Champloo - Sidetracked|USA|🟥|
+Samurai Warriors - Xtreme Legends|USA|🟩|
+Samurai Western|USA|🟧|Start game in Software > then press `Toggle Software Renderer`
+Silent Hill 2|USA|🟩|
+SkyGunner|USA|🟥|Inconsistent FPS. Some moments are fine while others dip hard
+SSX Tricky|USA|🟦|
+Soul Calibur II|USA|🟥|
+Tony Hawk's Pro Skater 4|USA|🟦|
+WWE SmackDown! Shut Your Mouth|USA|🟥|
