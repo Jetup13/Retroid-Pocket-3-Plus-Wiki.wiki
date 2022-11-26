@@ -20,6 +20,23 @@ When you first boot up your device you will be greeted with a setup wizard. Do t
 
 * Enable Google Play Services (This will enable the Google Play store)
 * I'd recommend not installing the preinstall apps. They are outdated.
+* Select AOSP Launcher for now
+
+<details>
+<summary>Setup Wizard Dropdown</summary>
+<br>
+
+Steps|
+:----|
+![](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/setup/setup1.png)|
+![](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/setup/setup2.png)|
+![](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/setup/setup3.png)|
+![](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/setup/setup4.png)|
+![](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/setup/setup5.png)|
+![](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/setup/setup6.png)|
+![](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/setup/setup7.png)|
+
+</details>
 
 ### Prepare Folders
 
