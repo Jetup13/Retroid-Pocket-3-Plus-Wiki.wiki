@@ -14,7 +14,11 @@ Retroid Pocket 3 Plus|[goretroid](https://www.goretroid.com/collections/frontpag
 RetroArch|[Download](https://buildbot.libretro.com/stable/1.13.0/android/RetroArch.apk)
 Daijishou|[Download](https://github.com/magneticchen/Daijishou/releases)
 
-### Setup Wizard
+# 1. Setup Wizard
+
+<details>
+<summary>Setup Wizard Dropdown</summary>
+<br>
 
 When you first boot up your device you will be greeted with a setup wizard. Do the following:
 
@@ -23,7 +27,7 @@ When you first boot up your device you will be greeted with a setup wizard. Do t
 * Select AOSP Launcher for now
 
 <details>
-<summary>Setup Wizard Dropdown</summary>
+<summary>Image Dropdown</summary>
 <br>
 
 Steps|
@@ -38,7 +42,13 @@ Steps|
 
 </details>
 
-### Prepare Folders
+</details>
+
+# 2. Prepare Folders and Install Apps
+
+<details>
+<summary>Prepare Folders Dropdown</summary>
+<br>
 
 We will be using the internal storage of the Retroid Pocket 3 Plus:
 
@@ -46,15 +56,78 @@ We will be using the internal storage of the Retroid Pocket 3 Plus:
 * Place the extracted folder into the internal storage of your device
 * It should look like: `roms\systemname`
 
-### Installing Apps
+</details>
+
+<details>
+<summary>Install Apps Dropdown</summary>
+<br>
 
 We will now go through installing apps:
 
 * To install apks: Open the `Files` app > Locate & open the apk > Insatll
 * Install the latest stable [RetroArch](https://buildbot.libretro.com/stable/1.13.0/android/RetroArch.apk) apk.
-* Install the latest [Daijishou](https://github.com/magneticchen/Daijishou/releases) apk
+* Install the latest [Daijishou](https://github.com/magneticchen/Daijishou/releases) apk.
 
-#### Manual RetroArch Setup
+</details>
+
+### 2a. BIOS Folder
+
+<details>
+<summary>BIOS Folders Dropdown</summary>
+<br>
+
+* You will need to acquire BIOS by yourself. 
+* Place your RetroArch BIOS in the default RetroArch BIOS folder: `RetroArch\system`
+* You can find a list of systems that require bios [here](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Emulators-and-Formats#emulator-list)
+
+</details>
+
+### 2b. Roms Folder
+
+<details>
+<summary>Roms Folder Dropdown</summary>
+<br>
+
+* You will need to acquire roms by yourself. 
+* Place your roms inside the `rom\systemname` folder
+* You can find a list of each systems file extension [here](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Emulators-and-Formats#emulator-list)
+
+</details>
+
+# 3. RetroArch
+
+#### 3a. Auto Configured RetroArch Files
+
+<details>
+<summary>Setup Wizard Dropdown</summary>
+<br>
+
+* Requires computer to add file
+* Do not use with RetroArch AArch64 or 32bit
+* Right-Click > Save Link As
+
+Name|Link|Folder
+:---|:---|:----|
+RetroArch.cfg|[Download](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/raw/main/Configs/RetroArch/retroarch.cfg)|`Android\data\com.retroarch\files`
+
+* Right Click > Save Link As
+* Download only one cfg your RP3+ control style currently set too (Android Settings > Handheld Settings > Input > Controller Style)
+
+Control Config|Download
+:-------------|:-------
+Retro Style|[Download](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/raw/main/Configs/RetroArch/Retroid%20Pocket%20Controller.cfg)
+Xbox Style|[Download](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/raw/main/Configs/RetroArch/X-Box%20Controller.cfg)
+
+* To Add:
+* Open the `Files` App > Long press the config file > Select `Copy to...` or `Move to...`
+* Select `☰` on top left > Select `RetroArch` from the list
+* Select the `autoconfig` folder
+* Select `android` > Select `Copy` or `Move`
+* If the A/B is flipped: Open RetroArch > Settings > Input > Menu Controls > Menu Swap Ok and Cancel > Save Configuration
+
+</details>
+
+#### 3b. Manual RetroArch Setup
 
 <details>
 <summary>Manual Setup</summary>
@@ -132,24 +205,40 @@ Navigate to RetroArch > Settings > Input > Hotkeys
 <br>
 </details>
 
-### Download Cores
+# 4. Download Cores
+
+<details>
+<summary>Core Downloader Dropdown</summary>
+<br>
 
 * Open RetroArch > `Main Menu` > `Online Updater` > `Core Downloader` > Download the cores you want
 
-### BIOS folder
+</details>
 
-* You will need to acquire BIOS by yourself. 
-* Place your RetroArch BIOS in the default RetroArch BIOS folder: `RetroArch\system`
-* You can find a list of systems that require bios [here](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Emulators-and-Formats#emulator-list)
+# 5. Daijishou Setup
 
-### Roms folder
-
-* You will need to acquire roms by yourself. 
-* Place your roms inside the `rom\systemname` folder
-* You can find a list of each systems file extension [here](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Emulators-and-Formats#emulator-list)
-
-### Daijishou Setup
+<details>
+<summary>Daijishou Dropdown</summary>
+<br>
 
 * Open Daijishou > Select `Download` > Select the platforms you want to add > Ok
 * Highlight Platform > Select `Paths` > Locate the platforms folder > Ok > `Sync`
 * Double Check it's loading RetroArch by clicking 🖊️ icon > Scroll down to `Player Settings` > Make sure the default player drop-down has `RetroArch` selected
+
+</details>
+
+<details>
+<summary>Daijishou Images Dropdown</summary>
+<br>
+
+Steps|
+:----|
+![](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/setup/dai1.png)|
+![](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/setup/dai2.png)|
+![](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/setup/dai3.png)|
+![](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/setup/dai4.png)|
+![](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/setup/dai5.png)|
+![](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/setup/dai6.png)|
+![](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/setup/dai7.png)|
+
+</details>
