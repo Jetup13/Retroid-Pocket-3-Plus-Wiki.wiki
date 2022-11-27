@@ -35,12 +35,15 @@ Kamen Rider Hibiki|Japan|🟦|Minor slowdown during opening. Needs for testing
 King of Fighters 2002, The - Unlimited Match|Japan|🟥|Major graphical issues
 Kingdom Hearts - Re-Chain of Memories|USA|🟦|FMV's are slow otherwise gameplay is perfect
 Lego Racers 2|USA|🟥|Major graphical issues
+Legaia 2 - Duel Saga|USA|🟩|Has some FPS drops
 Lumines Plus|USA|🟩|
 Monster Hunter|USA|🟩|
 Naruto - Ultimate Ninja|USA|🟩|FMV is slow
 Need for Speed - Underground|USA|🟥|Major slowdown
 Onimusha - Warlords|USA|🟩|
+Okami|USA|🟦|Personally couldn't pass the river of stardust but the game ran
 OutRun 2006 - Coast 2 Coast|USA|🟧|Switch car view for better FPS. Has graphical issues.
+PaRappa the Rapper|USA|🟧|Change EE Cycle Rate `50%` & EE Cycle Skip `Maximum`. Graphical errors, FPS dips, & timing but playable
 Radiata Stories|USA|🟥|Technically playable but has constant FPS drops for it to be enjoyable
 Ridge Racer V|USA|🟥|Major slowdown
 R-Racing Evolution|USA|🟥|FPS can drop as low as almost half the speed.
