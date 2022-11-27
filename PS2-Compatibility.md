@@ -13,10 +13,12 @@ Item|Note|
 
 Game Name|Region|Playable|Fixes/Notes
 :--------|:-----|:-------:|:---------
-Ace Combat 4 - Shattered Skies|USA|🟥|Major slowdown
+Ace Combat 4 - Shattered Skies|USA|🟥|Major slowdown & received VRAM warning
 Amplitude|USA|🟩|
 Armored Core 2|USA|🟧|Playable but has FPS drops and graphical issues on Vulkan (some text)
 Baroque|USA|🟩|Turn off widescreen
+Battle Stadium D.O.N|Japan|🟩|FPS counter shows drops but it was unnoticeable from testing
+Bleach - Blade Battlers 2nd|Japan|🟥|Crashed for me right before battle
 Bully|USA|🟧|Can get slow/choppy but playable
 Bujingai - The Forsaken City|USA|🟩|
 Castlevania - Lament of Innocence|USA|🟩|
@@ -36,6 +38,7 @@ Monster Hunter|USA|🟩|
 Naruto - Ultimate Ninja|USA|🟩|FMV is slow
 Need for Speed - Underground|USA|🟥|Major slowdown
 Onimusha - Warlords|USA|🟩|
+OutRun 2006 - Coast 2 Coast|USA|🟧|Switch car view for better FPS. Has graphical issues.
 Radiata Stories|USA|🟥|Technically playable but has constant FPS drops for it to be enjoyable
 Ridge Racer V|USA|🟥|Major slowdown
 R-Racing Evolution|USA|🟥|FPS can drop as low as almost half the speed.
@@ -43,6 +46,7 @@ Rumble Roses|USA|🟥|Major graphical issues
 Samurai Champloo - Sidetracked|USA|🟥|Major graphical issues
 Samurai Warriors - Xtreme Legends|USA|🟩|
 Samurai Western|USA|🟧|Start game in Software > then press `Toggle Software Renderer`
+Sengoku Basara X|Japan|🟥|Hardware rendering doesn't work
 Silent Hill 2|USA|🟩|
 SkyGunner|USA|🟥|Inconsistent FPS. Some moments are fine while others dip hard
 Soul Calibur II|USA|🟥|Major slowdown
