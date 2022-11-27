@@ -15,7 +15,7 @@ Game Name|Region|Playable|Fixes/Notes
 :--------|:-----|:-------:|:---------
 Ace Combat 4 - Shattered Skies|USA|🟥|Major slowdown
 Amplitude|USA|🟩|
-Armored Core 2||🟧|Playable but has FPS drops and graphical issues on Vulkan (some text)
+Armored Core 2|USA|🟧|Playable but has FPS drops and graphical issues on Vulkan (some text)
 Baroque|USA|🟩|Turn off widescreen
 Bully|USA|🟧|Can get slow/choppy but playable
 Bujingai - The Forsaken City|USA|🟩|
@@ -38,6 +38,7 @@ Need for Speed - Underground|USA|🟥|Major slowdown
 Onimusha - Warlords|USA|🟩|
 Radiata Stories|USA|🟥|Technically playable but has constant FPS drops for it to be enjoyable
 Ridge Racer V|USA|🟥|Major slowdown
+R-Racing Evolution|USA|🟥|FPS can drop as low as almost half the speed.
 Rumble Roses|USA|🟥|Major graphical issues
 Samurai Champloo - Sidetracked|USA|🟥|Major graphical issues
 Samurai Warriors - Xtreme Legends|USA|🟩|
