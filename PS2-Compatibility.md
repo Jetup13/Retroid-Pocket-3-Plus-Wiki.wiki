@@ -38,6 +38,7 @@ Lego Racers 2|USA|🟥|Major graphical issues
 Legaia 2 - Duel Saga|USA|🟩|Has some FPS drops
 Lumines Plus|USA|🟩|
 Monster Hunter|USA|🟩|
+Mortal Kombat - Deadly Alliance|USA|🟩|AetherSX2 reports FPS dips but I can't visually see them
 Naruto - Ultimate Ninja|USA|🟩|FMV is slow
 Need for Speed - Underground|USA|🟥|Major slowdown
 Onimusha - Warlords|USA|🟩|
