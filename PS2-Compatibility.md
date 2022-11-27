@@ -28,7 +28,7 @@ Dynasty Warriors 4 - Xtreme Legends|USA|🟩|Minor FPS drops when game is heavil
 Final Fantasy X International|Japan|🟩|
 Front Mission 4|USA|🟩|
 Grandia II|USA|🟩|
-Inuyasha - Feudal Combat|USA|🟩|
+[Inuyasha - Feudal Combat](https://youtu.be/Do-DbW_gUEc)|USA|🟩|
 Jojo no Kimyou na Bouken - Phantom Blood|Japan|🟩|
 Kamen Rider Hibiki|Japan|🟦|Minor slowdown during opening. Needs for testing
 King of Fighters 2002, The - Unlimited Match|Japan|🟥|Major graphical issues
