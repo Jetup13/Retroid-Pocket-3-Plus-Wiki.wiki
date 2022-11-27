@@ -3,6 +3,7 @@
 * Personally rated. Some might find games play better or worse than what is noted
 * Each game is played around 15~20 mins
 * Games might run far worse at certain parts. Keep this in mind
+* All PS2 games tested were in CHD format, which might hurt performance in high data access areas such as FMV's
 
 Item|Note|
 :---:|:---|
@@ -33,6 +34,7 @@ Jojo no Kimyou na Bouken - Phantom Blood|Japan|🟩|
 Kamen Rider Hibiki|Japan|🟦|Minor slowdown during opening. Needs for testing
 King of Fighters 2002, The - Unlimited Match|Japan|🟥|Major graphical issues
 Kingdom Hearts - Re-Chain of Memories|USA|🟦|FMV's are slow otherwise gameplay is perfect
+Lego Racers 2|USA|🟥|Major graphical issues
 Lumines Plus|USA|🟩|
 Monster Hunter|USA|🟩|
 Naruto - Ultimate Ninja|USA|🟩|FMV is slow
