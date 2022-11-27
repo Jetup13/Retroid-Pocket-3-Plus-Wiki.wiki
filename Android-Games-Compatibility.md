@@ -1,0 +1,24 @@
+Item|Note|
+:---:|:---|
+🟩|Playable with little to no issues (Game is enjoyable to play)
+🟦|Playable with minor FPS dips, graphical errors, or has issues in non-essential areas. 
+🟧|Playable with consistent FPS dips & graphical errors. Some might not find it an enjoyable experience
+🟥|Not playable or enjoyable experience
+
+Game Name|Playable|Controller Support|Fixes/Notes
+:--------|:------:|:---------|:---------
+[Bully Anniversary Edition](https://play.google.com/store/apps/details?id=com.rockstargames.bully)|🟥||Fails to open
+[Chrono Trigger](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.chrono)|🟥||No audio
+Fahrenheit (Indigo Prophecy)|🟥||Fails to open
+[Dead Cells](https://play.google.com/store/apps/details?id=com.playdigious.deadcells.mobile)|🟩|Yes|
+[Disgaea 1 Complete](https://play.google.com/store/apps/details?id=jp.nippon1.disgaearefine)|🟥||Flagged Unsupported by Google
+[Final Fantasy 8 Remastered](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFVIII)|🟩|Yes|
+[Final Fantasy 9](https://play.google.com/store/apps/details?id=com.square_enix.FFIXww.android_googleplay)|🟩|Yes|Choppy FMV's
+[GAROU: MARK OF THE WOLVES](https://play.google.com/store/apps/details?id=com.snkplaymore.android013)|🟥||Flagged Unsupported by Google
+[Grand Theft Auto 3](https://play.google.com/store/apps/details?id=com.rockstar.gta3)|🟩|Yes|
+[Grand Theft Auto Vice City](https://play.google.com/store/apps/details?id=com.rockstargames.gtavc)|🟩|Yes|
+[Gunfire Reborn](https://play.google.com/store/apps/details?id=com.duoyihk.m2m1)|🟩|Yes|Enable control support in options
+[KING OF FIGHTERS, THE `97](https://play.google.com/store/apps/details?id=com.snkplaymore.android001)|🟥||Flagged Unsupported by Google
+[KING OF FIGHTERS, THE `98](https://play.google.com/store/apps/details?id=com.snkplaymore.android007)|🟥||Flagged Unsupported by Google
+[Max Payne Mobile](https://play.google.com/store/apps/details?id=com.rockstar.maxpayne)|🟩|Yes|
+[Oddworld Strangers Wrath](https://play.google.com/store/apps/details?id=com.oddworld.Stranger)|🟩|Yes|
