@@ -45,7 +45,7 @@ Mortal Kombat - Deadly Alliance|USA|🟩|AetherSX2 reports FPS dips but I can't 
 Naruto - Ultimate Ninja|USA|🟩|FMV is slow
 Need for Speed - Underground|USA|🟥|Major slowdown
 Onimusha - Warlords|USA|🟩|
-Okami|USA|🟦|Personally couldn't pass the river of stardust but the game ran
+Okami|USA|🟦|Personally couldn't pass the river of stardust but the game ran. Needs more testing
 OutRun 2006 - Coast 2 Coast|USA|🟧|Switch car view for better FPS. Has graphical issues.
 PaRappa the Rapper|USA|🟧|Change EE Cycle Rate `50%` & EE Cycle Skip `Maximum`. Graphical errors, FPS dips, & timing but playable
 Psychonauts|USA|🟧|FPS drops as low as 15/30 during highly active scenes
