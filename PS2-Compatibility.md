@@ -41,6 +41,7 @@ Lego Racers 2|USA|🟥|Major graphical issues
 Legaia 2 - Duel Saga|USA|🟩|Has some FPS drops
 Lumines Plus|USA|🟩|
 Metal Gear Solid 2 - Substance|USA|🟧|Technically playable. FPS can drop as low as 40. Device gets warm
+Mister Mosquito|USA|🟧|Graphical issues but more than playable 
 Monster Hunter|USA|🟩|
 Mortal Kombat - Deadly Alliance|USA|🟩|AetherSX2 reports FPS dips but I can't visually see them
 Naruto - Ultimate Ninja|USA|🟩|FMV is slow
