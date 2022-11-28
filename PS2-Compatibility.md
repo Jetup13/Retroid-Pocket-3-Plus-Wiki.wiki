@@ -32,11 +32,14 @@ Grandia II|USA|🟩|
 [Inuyasha - Feudal Combat](https://youtu.be/Do-DbW_gUEc)|USA|🟩|
 Jojo no Kimyou na Bouken - Phantom Blood|Japan|🟩|
 Kamen Rider Hibiki|Japan|🟦|Minor slowdown during opening. Needs for testing
+King of Colosseum II|Japan|🟩|No clue how to play it but it seems to run perfectly 
 King of Fighters 2002, The - Unlimited Match|Japan|🟥|Major graphical issues
 Kingdom Hearts - Re-Chain of Memories|USA|🟦|FMV's are slow otherwise gameplay is perfect
+Klonoa 2 - Lunatea's Veil|USA|🟥|Runs around half speed
 Lego Racers 2|USA|🟥|Major graphical issues
 Legaia 2 - Duel Saga|USA|🟩|Has some FPS drops
 Lumines Plus|USA|🟩|
+Metal Gear Solid 2 - Substance|USA|🟧|Technically playable. FPS can drop as low as 40. Device gets warm
 Monster Hunter|USA|🟩|
 Mortal Kombat - Deadly Alliance|USA|🟩|AetherSX2 reports FPS dips but I can't visually see them
 Naruto - Ultimate Ninja|USA|🟩|FMV is slow
@@ -45,6 +48,7 @@ Onimusha - Warlords|USA|🟩|
 Okami|USA|🟦|Personally couldn't pass the river of stardust but the game ran
 OutRun 2006 - Coast 2 Coast|USA|🟧|Switch car view for better FPS. Has graphical issues.
 PaRappa the Rapper|USA|🟧|Change EE Cycle Rate `50%` & EE Cycle Skip `Maximum`. Graphical errors, FPS dips, & timing but playable
+Psychonauts|USA|🟧|FPS drops as low as 15/30 during highly active scenes
 Radiata Stories|USA|🟥|Technically playable but has constant FPS drops for it to be enjoyable
 Ridge Racer V|USA|🟥|Major slowdown
 R-Racing Evolution|USA|🟥|FPS can drop as low as almost half the speed.
@@ -62,6 +66,8 @@ Super Dragon Ball Z|USA|🟦|Some FPS dips but was playable during testing
 Tokyo Xtreme Racer - Zero|USA|🟧|Playable but has FPS drops behind racers and graphical issues on Vulkan
 Tony Hawk's Pro Skater 4|USA|🟦|Can get slow/choppy but was playable during testing
 Tony Hawk's Underground|USA|🟥|Major slowdown
-Tribes - Assault|USA|🟥|Major slowdown with enemies on up close. 
+Tribes - Assault|USA|🟥|Major slowdown with enemies on up close.
+Valkyrie Profile 2 - Silmeria|USA|🟥|FPS drops as low as 15/60. Graphical Errors?
 Virtua Fighter 4 - Evolution|USA|🟧|Change EE Cycle Rate `50%` & EE Cycle Skip `Normal`. FPS dips but playable
+Wild Arms 5|USA|🟧|FPS drops while in battle to around 40~50. Device got warm
 WWE SmackDown! Shut Your Mouth|USA|🟥|Major slowdown
