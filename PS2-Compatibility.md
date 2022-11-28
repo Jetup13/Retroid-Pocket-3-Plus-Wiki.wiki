@@ -22,7 +22,7 @@ Battle Stadium D.O.N|Japan|🟩|FPS counter shows drops but it was unnoticeable 
 Bleach - Blade Battlers 2nd|Japan|🟥|Crashed for me right before battle
 Blood Will Tell - Tezuka Osamu's Dororo|USA|🟥|Major slowdown
 Bully|USA|🟧|Can get slow/choppy but playable
-Bujingai - The Forsaken City|USA|🟩|
+[Bujingai - The Forsaken City](https://youtu.be/ufUe2huEpGk)|USA|🟩|
 Castlevania - Lament of Innocence|USA|🟩|
 Dot Hack Part 1 - Infection|USA|🟩|FPS drops during opening but not during gameplay. Recommend turning widescreen off. 
 Dragon Ball Z - Budokai|USA|🟧|Vulkan is playable but has rendering issues
