@@ -20,6 +20,7 @@ Armored Core 2|USA|🟧|Playable but has FPS drops and graphical issues on Vulka
 Baroque|USA|🟩|Turn off widescreen
 Battle Stadium D.O.N|Japan|🟩|FPS counter shows drops but it was unnoticeable from testing
 Bleach - Blade Battlers 2nd|Japan|🟥|Crashed for me right before battle
+Blood Will Tell - Tezuka Osamu's Dororo|USA|🟥|Major slowdown
 Bully|USA|🟧|Can get slow/choppy but playable
 Bujingai - The Forsaken City|USA|🟩|
 Castlevania - Lament of Innocence|USA|🟩|
