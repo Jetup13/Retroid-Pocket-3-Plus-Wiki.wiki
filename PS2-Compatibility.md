@@ -17,16 +17,19 @@ Game Name|Region|Playable|Fixes/Notes
 Ace Combat 4 - Shattered Skies|USA|🟥|Major slowdown & received VRAM warning
 Amplitude|USA|🟩|
 Armored Core 2|USA|🟧|Playable but has FPS drops and graphical issues on Vulkan (some text)
+Auto Modelista|USA|🟩|Few minor FPS drops here and there but nothing bad
 Baroque|USA|🟩|Turn off widescreen
 Battle Stadium D.O.N|Japan|🟩|FPS counter shows drops but it was unnoticeable from testing
 Bleach - Blade Battlers 2nd|Japan|🟥|Crashed for me right before battle
 Blood Will Tell - Tezuka Osamu's Dororo|USA|🟥|Major slowdown
+Breath of Fire - Dragon Quarter|USA|🟦Few FPS dips & graphical issues but more than enjoyable
 Bully|USA|🟧|Can get slow/choppy but playable
 [Bujingai - The Forsaken City](https://youtu.be/ufUe2huEpGk)|USA|🟩|
 Castlevania - Lament of Innocence|USA|🟩|
 Dot Hack Part 1 - Infection|USA|🟩|FPS drops during opening but not during gameplay. Recommend turning widescreen off. 
 Dragon Ball Z - Budokai|USA|🟧|Vulkan is playable but has rendering issues
 Dynasty Warriors 4 - Xtreme Legends|USA|🟩|Minor FPS drops when game is heavily active w/ particle effects
+Extermination|USA|🟩|
 Final Fantasy X International|Japan|🟩|
 Front Mission 4|USA|🟩|
 Grandia II|USA|🟩|
@@ -46,6 +49,7 @@ Mister Mosquito|USA|🟧|Graphical issues but more than playable
 Monster Hunter|USA|🟩|
 Mortal Kombat - Deadly Alliance|USA|🟩|AetherSX2 reports FPS dips but I can't visually see them
 Naruto - Ultimate Ninja|USA|🟩|FMV is slow
+Need for Speed - Most Wanted - Black Edition|USA|🟥|Change EE Cycle Rate `50%` & EE Cycle Skip `Maximum`. Major slowdown
 Need for Speed - Underground|USA|🟥|Major slowdown
 Onimusha - Warlords|USA|🟩|
 Okami|USA|🟦|Personally couldn't pass the river of stardust but the game ran. Needs more testing
