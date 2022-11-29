@@ -67,6 +67,7 @@ Samurai Western|USA|🟧|Start game in Software > then press `Toggle Software Re
 Sengoku Basara X|Japan|🟥|Hardware rendering doesn't work
 Silent Hill 2|USA|🟩|
 SkyGunner|USA|🟥|Inconsistent FPS. Some moments are fine while others dip hard
+Soul Eater - Battle Resonance|Japan|🟩|
 Soul Calibur II|USA|🟥|Major slowdown
 SSX Tricky|USA|🟦|Can get slow/choppy
 Star Ocean - Till the End of Time|USA|🟥|Technically playable but has constant FPS drops for it to be enjoyable
