@@ -4,6 +4,24 @@ Welcome to the Retroid Pocket 3 Plus Wiki
 
 Please check the pages on the right hand side (bottom of page if on mobile).
 
+<details>
+<summary>Specs</summary>
+<br>
+
+Unit|Spec
+:---|:---
+Processor|`Unisoc Tiger T618`
+CPU|`2*A75@2.0GHz + 6*A55@2.0GHz`
+GPU|`Mali G52 MC2@850MHz`
+DRAM|`4GB LPDDR4x@1866MHz（3733Mbps`
+Storage|`128GB eMMC 5.1`
+Touch screen|`4.7 inch, 750x1334@60fps, 450nits`
+OS|`Android 11`
+Interface|`720p Micro HDMI + 3.5mm Audio Jack + USB TypeC`
+Battey|`4500mAh`
+
+</details>
+
 # First Time Setup
 
 * This setup guide will not link to any *illegal* roms, warez, or BIOS websites.
@@ -53,8 +71,34 @@ Steps|
 We will be using the internal storage of the Retroid Pocket 3 Plus:
 
 * Download these [folders](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/raw/main/Files/RP3Plus.zip)
-* Place the extracted folder into the internal storage of your device
+* Place the extracted folder into the internal or external storage of your device
 * It should look like: `roms\systemname`
+
+</details>
+
+<details>
+<summary>Setup Micro SD Card (Portable Storage) (Optional)</summary>
+<br>
+
+* Format Micro SD Card as exFat or NTFS via PC
+* Insert Micro SD Card into Retroid Pocket 3 Plus device
+* Select the dropdown from the notification bar > SET UP
+* Select `Portable Storage`
+* This will not format your Micro SD Card
+* Portable Storage cannot be used to install apps
+* Some emulators might not be able to read or write to the Portable Storage
+
+</details>
+
+<details>
+<summary>Setup Micro SD Card (Handheld Storage) (Optional)</summary>
+<br>
+
+* Insert Micro SD Card
+* Select the dropdown from the notification bar > SET UP
+* Select Handheld Storage > Format
+* This will format your Micro SD Card
+* Handheld Storage can be used to install most apps
 
 </details>
 
@@ -104,6 +148,7 @@ We will now go through installing apps:
 
 * Requires computer to add file
 * Do not use with RetroArch AArch64 or 32bit
+* Preconfigured to the `roms\systemname` folder inside the internal storage
 * Right-Click > Save Link As
 
 Name|Link|Folder
