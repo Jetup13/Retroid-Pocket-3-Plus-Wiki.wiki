@@ -22,7 +22,7 @@ Baroque|USA|🟩|Turn off widescreen
 Battle Stadium D.O.N|Japan|🟩|FPS counter shows drops but it was unnoticeable from testing
 Bleach - Blade Battlers 2nd|Japan|🟥|Crashed for me right before battle
 Blood Will Tell - Tezuka Osamu's Dororo|USA|🟥|Major slowdown
-Breath of Fire - Dragon Quarter|USA|🟦Few FPS dips & graphical issues but more than enjoyable
+Breath of Fire - Dragon Quarter|USA|🟦|Few FPS dips & graphical issues but more than enjoyable
 Bully|USA|🟧|Can get slow/choppy but playable
 [Bujingai - The Forsaken City](https://youtu.be/ufUe2huEpGk)|USA|🟩|
 Castlevania - Lament of Innocence|USA|🟩|
