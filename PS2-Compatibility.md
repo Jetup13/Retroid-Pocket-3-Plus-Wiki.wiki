@@ -30,6 +30,7 @@ Dynasty Warriors 4 - Xtreme Legends|USA|🟩|Minor FPS drops when game is heavil
 Final Fantasy X International|Japan|🟩|
 Front Mission 4|USA|🟩|
 Grandia II|USA|🟩|
+Gran Turismo 4|PAL|🟥|Some maps seem fine but the game can dip to half speed or worse with multiple cars on screen.
 [Inuyasha - Feudal Combat](https://youtu.be/Do-DbW_gUEc)|USA|🟩|
 Jojo no Kimyou na Bouken - Phantom Blood|Japan|🟩|
 Kamen Rider Hibiki|Japan|🟦|Minor slowdown during opening. Needs for testing
