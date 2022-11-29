@@ -47,7 +47,7 @@ Legaia 2 - Duel Saga|USA|🟩|Has some FPS drops
 Lumines Plus|USA|🟩|
 Metal Gear Solid 2 - Substance|USA|🟧|Technically playable. FPS can drop as low as 40. Device gets warm
 Mister Mosquito|USA|🟧|Graphical issues but more than playable 
-Monster Hunter|USA|🟩|
+[Monster Hunter](https://youtu.be/BkOM0Z1cOkw)|USA|🟩|
 Mortal Kombat - Deadly Alliance|USA|🟩|AetherSX2 reports FPS dips but I can't visually see them
 Naruto - Ultimate Ninja|USA|🟩|FMV is slow
 Need for Speed - Most Wanted - Black Edition|USA|🟥|Change EE Cycle Rate `50%` & EE Cycle Skip `Maximum`. Major slowdown
