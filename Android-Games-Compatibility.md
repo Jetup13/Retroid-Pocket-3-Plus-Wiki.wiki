@@ -5,6 +5,8 @@ Item|Note|
 🟧|Playable with consistent FPS dips & graphical errors. Some might not find it an enjoyable experience
 🟥|Not playable or enjoyable experience
 
+* Games that say `Flagged Unsupported by Google` might be downloadable while using the [AuroraStore](https://auroraoss.com/)
+
 Game Name|Playable|Controller Support|Fixes/Notes
 :--------|:------:|:---------|:---------
 [Bully Anniversary Edition](https://play.google.com/store/apps/details?id=com.rockstargames.bully)|🟥||Fails to open
@@ -18,6 +20,7 @@ Fahrenheit (Indigo Prophecy)|🟥||Fails to open
 [Grand Theft Auto 3](https://play.google.com/store/apps/details?id=com.rockstar.gta3)|🟩|Yes|
 [Grand Theft Auto Vice City](https://play.google.com/store/apps/details?id=com.rockstargames.gtavc)|🟩|Yes|
 [Gunfire Reborn](https://play.google.com/store/apps/details?id=com.duoyihk.m2m1)|🟩|Yes|Enable control support in options
+[Her Story](https://play.google.com/store/apps/details?id=com.MrSamBarlow.HerStoryGame)|🟩|Touch|Flagged Unsupported by Google.
 [KING OF FIGHTERS, THE `97](https://play.google.com/store/apps/details?id=com.snkplaymore.android001)|🟥||Flagged Unsupported by Google
 [KING OF FIGHTERS, THE `98](https://play.google.com/store/apps/details?id=com.snkplaymore.android007)|🟥||Flagged Unsupported by Google
 [Max Payne Mobile](https://play.google.com/store/apps/details?id=com.rockstar.maxpayne)|🟩|Yes|
