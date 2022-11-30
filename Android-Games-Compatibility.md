@@ -6,6 +6,7 @@ Item|Note|
 🟥|Not playable or enjoyable experience
 
 * Games that say `Flagged Unsupported by Google` might be downloadable while using the [AuroraStore](https://auroraoss.com/)
+* All games tested are either downloaded from Google Play, AuroraStore, or Amazon App Store
 
 Game Name|Playable|Controller Support|Fixes/Notes
 :--------|:------:|:---------|:---------
