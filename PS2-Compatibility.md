@@ -30,7 +30,7 @@ Dot Hack Part 1 - Infection|USA|🟩|FPS drops during opening but not during gam
 Dragon Ball Z - Budokai|USA|🟧|Vulkan is playable but has rendering issues
 Dynasty Warriors 4 - Xtreme Legends|USA|🟩|Minor FPS drops when game is heavily active w/ particle effects
 Extermination|USA|🟩|
-[Fatal Frame](https://youtu.be/w2fu7orRpq0)|USA|🟩|FPS can drop during FMV's
+[Fatal Frame](https://youtu.be/w2fu7orRpq0)|USA🟦|FPS can drop during FMV's & camera shots are black on fast defaults (Needs more testing)
 Final Fantasy X International|Japan|🟩|
 Front Mission 4|USA|🟩|
 Grandia II|USA|🟩|
