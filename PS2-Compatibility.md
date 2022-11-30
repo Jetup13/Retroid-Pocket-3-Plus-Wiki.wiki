@@ -4,6 +4,7 @@
 * Each game is played around 15~20 mins
 * Games might run far worse at certain parts. Keep this in mind
 * All PS2 games tested were in CHD format, which might hurt performance in high data access areas such as FMV's
+* Check out the Google Doc from FruitLoops [here](https://docs.google.com/spreadsheets/d/1Vf7SIS7ecWa_J301h0mb2bxMWBMtKLvcpAFyaa5-LDc)
 
 Item|Note|
 :---:|:---|
