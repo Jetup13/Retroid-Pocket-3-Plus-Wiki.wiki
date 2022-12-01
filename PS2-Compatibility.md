@@ -41,6 +41,7 @@ Gran Turismo 4|PAL|🟥|Some maps seem fine but the game can dip to half speed o
 [Inuyasha - Feudal Combat](https://youtu.be/Do-DbW_gUEc)|USA|🟩|
 Jojo no Kimyou na Bouken - Phantom Blood|Japan|🟩|
 Kamen Rider Hibiki|Japan|🟦|Minor slowdown during opening. Needs for testing
+Kengo - Master of Bushido|USA|🟩|
 King of Colosseum II|Japan|🟩|No clue how to play it but it seems to run perfectly 
 King of Fighters 2002, The - Unlimited Match|Japan|🟥|Graphic Settings > Hardware Download Mode > Accurate to fix most graphical issues. Almost half speed
 King of Fighters XI, The|USA|🟩|Graphic Settings > Hardware Download Mode > Accurate to fix menus
