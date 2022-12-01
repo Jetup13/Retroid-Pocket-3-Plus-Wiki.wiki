@@ -11,7 +11,7 @@ Item|Note|
 Game Name|Playable|Controller Support|Fixes/Notes
 :--------|:------:|:---------|:---------
 [Bully Anniversary Edition](https://play.google.com/store/apps/details?id=com.rockstargames.bully)|🟥||Fails to open
-[Chrono Trigger](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.chrono)|🟥||No audio
+[Chrono Trigger](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.chrono)|🟩||While game is open Recent Apps > Go back to game > Back button > No. That should fix black screen and no audio
 Fahrenheit (Indigo Prophecy)|🟥||Fails to open
 [Dead Cells](https://play.google.com/store/apps/details?id=com.playdigious.deadcells.mobile)|🟩|Yes|
 [Disgaea 1 Complete](https://play.google.com/store/apps/details?id=jp.nippon1.disgaearefine)|🟥||Flagged Unsupported by Google
@@ -22,7 +22,7 @@ Fahrenheit (Indigo Prophecy)|🟥||Fails to open
 [Grand Theft Auto Vice City](https://play.google.com/store/apps/details?id=com.rockstargames.gtavc)|🟩|Yes|
 [Gunfire Reborn](https://play.google.com/store/apps/details?id=com.duoyihk.m2m1)|🟩|Yes|Enable control support in options
 [Her Story](https://play.google.com/store/apps/details?id=com.MrSamBarlow.HerStoryGame)|🟩|Touch|Flagged Unsupported by Google.
-[KING OF FIGHTERS, THE `97](https://play.google.com/store/apps/details?id=com.snkplaymore.android001)|🟥||Flagged Unsupported by Google
-[KING OF FIGHTERS, THE `98](https://play.google.com/store/apps/details?id=com.snkplaymore.android007)|🟥||Flagged Unsupported by Google
+[KING OF FIGHTERS, THE `97](https://play.google.com/store/apps/details?id=com.snkplaymore.android001)|🟩|Yes|Flagged Unsupported by Google. Analog diagonals don't work.
+[KING OF FIGHTERS, THE `98](https://play.google.com/store/apps/details?id=com.snkplaymore.android007)|🟩|Yes|Flagged Unsupported by Google. Analog diagonals don't work.
 [Max Payne Mobile](https://play.google.com/store/apps/details?id=com.rockstar.maxpayne)|🟩|Yes|
 [Oddworld Strangers Wrath](https://play.google.com/store/apps/details?id=com.oddworld.Stranger)|🟩|Yes|
