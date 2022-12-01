@@ -75,6 +75,7 @@ Soul Eater - Battle Resonance|Japan|🟩|
 Soul Calibur II|USA|🟥|Major slowdown
 SSX Tricky|USA|🟦|Can get slow/choppy
 Star Ocean - Till the End of Time|USA|🟥|Technically playable but has constant FPS drops for it to be enjoyable
+Street Fighter EX3|USA|🟥|Only runs good when there's two characters on screen
 Super Bust-A-Move|USA|🟩|
 Super Dragon Ball Z|USA|🟦|Some FPS dips but was playable during testing
 Tokyo Xtreme Racer - Zero|USA|🟧|Playable but has FPS drops behind racers and graphical issues on Vulkan
