@@ -29,6 +29,7 @@ Bully|USA|🟧|Can get slow/choppy but playable
 Castlevania - Lament of Innocence|USA|🟩|
 Dot Hack Part 1 - Infection|USA|🟩|FPS drops during opening but not during gameplay. Recommend turning widescreen off. 
 Dragon Ball Z - Budokai|USA|🟧|Vulkan is playable but has rendering issues
+Dragon Ball Z - Budokai 2|USA|🟧|Playable but use PAL version instead.
 Dynasty Warriors 4 - Xtreme Legends|USA|🟩|Minor FPS drops when game is heavily active w/ particle effects
 Extermination|USA|🟩|
 [Fatal Frame](https://youtu.be/w2fu7orRpq0)|USA|🟦|Setting Graphic Settings > Hardware Download Mode > Accurate enables camera shots but hits performance.
@@ -40,7 +41,8 @@ Gran Turismo 4|PAL|🟥|Some maps seem fine but the game can dip to half speed o
 Jojo no Kimyou na Bouken - Phantom Blood|Japan|🟩|
 Kamen Rider Hibiki|Japan|🟦|Minor slowdown during opening. Needs for testing
 King of Colosseum II|Japan|🟩|No clue how to play it but it seems to run perfectly 
-King of Fighters 2002, The - Unlimited Match|Japan|🟥|Major graphical issues
+King of Fighters 2002, The - Unlimited Match|Japan|🟥|Graphic Settings > Hardware Download Mode > Accurate to fix most graphical issues. Almost half speed
+King of Fighters XI, The|USA|🟩|Graphic Settings > Hardware Download Mode > Accurate to fix menus
 Kingdom Hearts - Re-Chain of Memories|USA|🟦|FMV's are slow otherwise gameplay is perfect
 Klonoa 2 - Lunatea's Veil|USA|🟥|Runs around half speed
 Lego Racers 2|USA|🟥|Major graphical issues
@@ -65,6 +67,7 @@ Rumble Roses|USA|🟥|Major graphical issues
 Samurai Champloo - Sidetracked|USA|🟥|Major graphical issues
 Samurai Warriors - Xtreme Legends|USA|🟩|
 Samurai Western|USA|🟧|Start game in Software > then press `Toggle Software Renderer`
+Sega Ages 2500 Series Vol. 27 - Panzer Dragoon|Japan|🟩|
 Sengoku Basara X|Japan|🟥|Hardware rendering doesn't work
 Silent Hill 2|USA|🟩|
 SkyGunner|USA|🟥|Inconsistent FPS. Some moments are fine while others dip hard
