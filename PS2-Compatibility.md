@@ -72,6 +72,7 @@ Samurai Warriors - Xtreme Legends|USA|🟩|
 Samurai Western|USA|🟧|Start game in Software > then press `Toggle Software Renderer`
 Sega Ages 2500 Series Vol. 27 - Panzer Dragoon|Japan|🟩|
 Sengoku Basara X|Japan|🟥|Hardware rendering doesn't work
+Shin Megami Tensei - Devil Summoner - Raidou Kuzunoha vs. the Soulless |🟩|
 Silent Hill 2|USA|🟩|
 SkyGunner|USA|🟥|Inconsistent FPS. Some moments are fine while others dip hard
 Sonic Heroes|USA|🟩|
