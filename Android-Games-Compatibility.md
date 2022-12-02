@@ -11,6 +11,7 @@ Item|Note|
 Game Name|Playable|Controller Support|Fixes/Notes|
 :--------|:------:|:-----------------:|:----------|
 [Asphalt 9 Legends](https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftA9HM)|🟩🟪|Yes|
+[Bard's Tale, The](https://play.google.com/store/apps/details?id=com.inxile.BardTale)|🟩|Yes|
 [Bully Anniversary Edition](https://play.google.com/store/apps/details?id=com.rockstargames.bully)|🟥||Fails to open.
 [Chrono Trigger](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.chrono)|🟦||While game is open Recent Apps > Go back to game > Back button > No. That should fix black screen and no audio.
 Fahrenheit (Indigo Prophecy)|🟥||Fails to open.
