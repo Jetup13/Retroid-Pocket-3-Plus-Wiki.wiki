@@ -90,6 +90,7 @@ Tokyo Xtreme Racer - Zero|USA|🟧|Playable but has FPS drops behind racers and 
 Tony Hawk's Pro Skater 4|USA|🟦|Can get slow/choppy but was playable during testing
 Tony Hawk's Underground|USA|🟥|Major slowdown
 Tribes - Assault|USA|🟥|Major slowdown with enemies on up close.
+Tsugunai - Atonement|USA|🟩|
 Valkyrie Profile 2 - Silmeria|USA|🟥|FPS drops as low as 15/60. Graphical Errors?
 Virtua Fighter 4 - Evolution|USA|🟧|Change EE Cycle Rate `50%` & EE Cycle Skip `Normal`. FPS dips but playable
 Wild Arms 5|USA|🟧|FPS drops while in battle to around 40~50. Device got warm
