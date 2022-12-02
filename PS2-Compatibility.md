@@ -73,7 +73,8 @@ Samurai Warriors - Xtreme Legends|USA|🟩|
 Samurai Western|USA|🟧|Graphic Settings > Hardware Download Mode > Accurate to fix graphical errors. FPS dips to half speed at times
 Sega Ages 2500 Series Vol. 27 - Panzer Dragoon|Japan|🟩|
 Sengoku Basara X|Japan|🟥|Hardware rendering doesn't work
-Shin Megami Tensei - Devil Summoner - Raidou Kuzunoha vs. the Soulless |🟩|
+Shin Megami Tensei - Devil Summoner - Raidou Kuzunoha vs. the Soulless Army|USA|🟩|
+Shin Megami Tensei - Persona 4|USA|🟩|
 Silent Hill 2|USA|🟩|
 SkyGunner|USA|🟥|Inconsistent FPS. Some moments are fine while others dip hard
 Sonic Heroes|USA|🟩|
