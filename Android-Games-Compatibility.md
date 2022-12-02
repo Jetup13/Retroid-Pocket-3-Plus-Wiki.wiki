@@ -4,7 +4,7 @@ Item|Note|
 🟦|Playable with minor FPS dips, graphical errors, or has issues launching. 
 🟧|Playable with consistent FPS dips & graphical errors. Some might not find it an enjoyable experience
 🟥|Not playable or enjoyable experience
-1⃣|Flagged by Google as unsupported. Use [AuroraStore](https://auroraoss.com/) to download
+🟪|Flagged by Google as unsupported. Use [AuroraStore](https://auroraoss.com/) to download
 
 * All games tested are either downloaded from Google Play, AuroraStore, or Amazon App Store
 
@@ -17,12 +17,12 @@ Fahrenheit (Indigo Prophecy)|🟥||Fails to open.
 [Disgaea 1 Complete](https://play.google.com/store/apps/details?id=jp.nippon1.disgaearefine)|🟥||Flagged Unsupported by Google.
 [Final Fantasy 8 Remastered](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFVIII)|🟩|Yes|
 [Final Fantasy 9](https://play.google.com/store/apps/details?id=com.square_enix.FFIXww.android_googleplay)|🟩|Yes|Choppy FMV's.
-[GAROU: MARK OF THE WOLVES](https://play.google.com/store/apps/details?id=com.snkplaymore.android013)|🟩||1⃣
+[GAROU: MARK OF THE WOLVES](https://play.google.com/store/apps/details?id=com.snkplaymore.android013)|🟩||🟪
 [Grand Theft Auto 3](https://play.google.com/store/apps/details?id=com.rockstar.gta3)|🟩|Yes|
 [Grand Theft Auto Vice City](https://play.google.com/store/apps/details?id=com.rockstargames.gtavc)|🟩|Yes|
 [Gunfire Reborn](https://play.google.com/store/apps/details?id=com.duoyihk.m2m1)|🟩|Yes|Enable controller support in options.
-[Her Story](https://play.google.com/store/apps/details?id=com.MrSamBarlow.HerStoryGame)|🟩|Touch|1⃣
-[KING OF FIGHTERS, THE `97](https://play.google.com/store/apps/details?id=com.snkplaymore.android001)|🟩|Yes|1⃣ Analog diagonals don't work.
-[KING OF FIGHTERS, THE `98](https://play.google.com/store/apps/details?id=com.snkplaymore.android007)|🟩|Yes|1⃣ Analog diagonals don't work.
+[Her Story](https://play.google.com/store/apps/details?id=com.MrSamBarlow.HerStoryGame)|🟩|Touch|🟪
+[KING OF FIGHTERS, THE `97](https://play.google.com/store/apps/details?id=com.snkplaymore.android001)|🟩|Yes|🟪 Analog diagonals don't work.
+[KING OF FIGHTERS, THE `98](https://play.google.com/store/apps/details?id=com.snkplaymore.android007)|🟩|Yes|🟪 Analog diagonals don't work.
 [Max Payne Mobile](https://play.google.com/store/apps/details?id=com.rockstar.maxpayne)|🟩|Yes|
 [Oddworld Strangers Wrath](https://play.google.com/store/apps/details?id=com.oddworld.Stranger)|🟩|Yes|
