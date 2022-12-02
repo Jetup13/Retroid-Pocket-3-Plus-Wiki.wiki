@@ -46,6 +46,7 @@ Kengo - Master of Bushido|USA|🟩|
 King of Colosseum II|Japan|🟩|No clue how to play it but it seems to run perfectly 
 King of Fighters 2002, The - Unlimited Match|Japan|🟥|Graphic Settings > Hardware Download Mode > Accurate to fix most graphical issues. Almost half speed
 King of Fighters XI, The|USA|🟩|Graphic Settings > Hardware Download Mode > Accurate to fix menus
+Kingdom Hearts - Final Mix|USA|🟦|Minor graphical errors and some FPS drops. Graphic Settings > Hardware Download Mode > Accurate to fix some graphical errors
 Kingdom Hearts - Re-Chain of Memories|USA|🟦|FMV's are slow otherwise gameplay is perfect
 Klonoa 2 - Lunatea's Veil|USA|🟥|Runs around half speed
 Lego Racers 2|USA|🟥|Major graphical issues
