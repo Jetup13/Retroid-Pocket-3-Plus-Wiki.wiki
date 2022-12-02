@@ -67,7 +67,7 @@ Psychonauts|USA|🟧|FPS drops as low as 15/30 during highly active scenes
 Radiata Stories|USA|🟥|Technically playable but has constant FPS drops for it to be enjoyable
 Ridge Racer V|USA|🟥|Major slowdown
 R-Racing Evolution|USA|🟥|FPS can drop as low as almost half the speed.
-Rumble Roses|USA|🟥|Major graphical issues
+Rumble Roses|USA|🟧|Graphic Settings > Hardware Download Mode > Accurate to fix graphical errors. FPS drops to 45/60 during some angles/moves
 Samurai Champloo - Sidetracked|USA|🟥|Major graphical issues
 Samurai Warriors - Xtreme Legends|USA|🟩|
 Samurai Western|USA|🟧|Graphic Settings > Hardware Download Mode > Accurate to fix graphical errors. FPS dips to half speed at times
