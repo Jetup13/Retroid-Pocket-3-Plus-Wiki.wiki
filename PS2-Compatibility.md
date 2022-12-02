@@ -26,7 +26,7 @@ Blood Will Tell - Tezuka Osamu's Dororo|USA|🟥|Major slowdown
 Breath of Fire - Dragon Quarter|USA|🟦|Few FPS dips & graphical issues but more than enjoyable
 Bully|USA|🟧|Can get slow/choppy but playable
 [Bujingai - The Forsaken City](https://youtu.be/ufUe2huEpGk)|USA|🟩|
-Burnout 3 - Takedown|USA|🟥|Could retain a consistent performance output. Same events will sometimes play in slow motion. Needs more testing.
+Burnout 3 - Takedown|USA|🟥|Could not retain a consistent performance output. Same events will sometimes play in slow motion. Needs more testing.
 Castlevania - Lament of Innocence|USA|🟩|
 Call of Duty 2 - Big Red One - Collector's Edition|USA|🟧|Change EE Cycle Skip `Maximum Underclock`. Choppy & has graphical issues but playable
 Capcom vs. SNK 2 - Mark of the Millennium 2001|USA|🟩|
