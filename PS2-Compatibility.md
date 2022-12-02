@@ -14,7 +14,7 @@ Item|Note|
 🟥|Not playable or enjoyable experience
 
 Game Name|Region|Playable|Fixes/Notes
-:--------|:-----|:-------:|:---------
+:--------|:----:|:-------:|:---------
 Ace Combat 4 - Shattered Skies|USA|🟥|Major slowdown & received VRAM warning
 Amplitude|USA|🟩|
 Armored Core 2|USA|🟧|Playable but has FPS drops and graphical issues on Vulkan (some text)
