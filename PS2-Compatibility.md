@@ -70,7 +70,7 @@ R-Racing Evolution|USA|🟥|FPS can drop as low as almost half the speed.
 Rumble Roses|USA|🟥|Major graphical issues
 Samurai Champloo - Sidetracked|USA|🟥|Major graphical issues
 Samurai Warriors - Xtreme Legends|USA|🟩|
-Samurai Western|USA|🟧|Start game in Software > then press `Toggle Software Renderer`
+Samurai Western|USA|🟦|Graphic Settings > Hardware Download Mode > Accurate to fix graphical errors
 Sega Ages 2500 Series Vol. 27 - Panzer Dragoon|Japan|🟩|
 Sengoku Basara X|Japan|🟥|Hardware rendering doesn't work
 Shin Megami Tensei - Devil Summoner - Raidou Kuzunoha vs. the Soulless |🟩|
