@@ -68,7 +68,7 @@ Radiata Stories|USA|🟥|Technically playable but has constant FPS drops for it 
 Ridge Racer V|USA|🟥|Major slowdown
 R-Racing Evolution|USA|🟥|FPS can drop as low as almost half the speed.
 Rumble Roses|USA|🟧|Graphic Settings > Hardware Download Mode > Accurate to fix graphical errors. FPS drops to 45/60 during some angles/moves
-Samurai Champloo - Sidetracked|USA|🟥|Major graphical issues
+Samurai Champloo - Sidetracked|USA|🟧|Graphic Settings > Hardware Download Mode > Accurate to fix graphical errors. Slow on 2nd level. Needs more testing.
 Samurai Warriors - Xtreme Legends|USA|🟩|
 Samurai Western|USA|🟧|Graphic Settings > Hardware Download Mode > Accurate to fix graphical errors. FPS dips to half speed at times
 Sega Ages 2500 Series Vol. 27 - Panzer Dragoon|Japan|🟩|
