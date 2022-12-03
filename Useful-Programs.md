@@ -2,6 +2,7 @@
 
 [Aurora Store](https://auroraoss.com/) is an alternate to Google's Play Store. Some games/apps are flagged as unsupported on the Retroid Pocket 3 Plus, using the Aurora Store will bypass this and allow you to use the apps that you own.
 
+* Google Play Services will need to be enabled to use games that you own
 * Install AuroraStore > Sign-in > Spoof Manager > Choose `Google Pixel 3A` > Close App > Restart Device
 
 # CDMage
