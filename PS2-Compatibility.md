@@ -27,6 +27,7 @@ Breath of Fire - Dragon Quarter|USA|🟦|Few FPS dips & graphical issues but mor
 Bully|USA|🟧|Can get slow/choppy but playable
 [Bujingai - The Forsaken City](https://youtu.be/ufUe2huEpGk)|USA|🟩|
 Burnout 3 - Takedown|USA|🟥|Could not retain a consistent performance output. Same events will sometimes play in slow motion. Needs more testing.
+Burnout Revenge|USA|🟧|EE Cycle Skip "Maximum Underclock". 
 Castlevania - Lament of Innocence|USA|🟩|
 Call of Duty 2 - Big Red One - Collector's Edition|USA|🟧|Change EE Cycle Skip `Maximum Underclock`. Choppy & has graphical issues but playable
 Capcom vs. SNK 2 - Mark of the Millennium 2001|USA|🟩|
@@ -98,3 +99,19 @@ Valkyrie Profile 2 - Silmeria|USA|🟥|FPS drops as low as 15/60. Graphical Erro
 Virtua Fighter 4 - Evolution|USA|🟧|Change EE Cycle Rate `50%` & EE Cycle Skip `Normal`. FPS dips but playable
 Wild Arms 5|USA|🟧|FPS drops while in battle to around 40~50. Device got warm
 WWE SmackDown! Shut Your Mouth|USA|🟥|Major slowdown
+
+# AetherSX2 Cover Art
+
+* ≡ > Download Covers > Input URL > Download
+
+> xlenore's ps2-covers (Almost complete)
+
+```
+https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/${serial}.jpg
+```
+
+> Jetup13s Custom Covers (Has just over 550 covers)
+
+```
+https://raw.githubusercontent.com/Jetup13/CustomCovers/main/Sony%20-%20PlayStation%202/Named_Boxarts/${filetitle}.png
+```
