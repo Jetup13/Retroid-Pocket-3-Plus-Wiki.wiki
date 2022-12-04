@@ -28,8 +28,8 @@ Fahrenheit (Indigo Prophecy)|🟥||Fails to open.
 [KING OF FIGHTERS, THE `98](https://play.google.com/store/apps/details?id=com.snkplaymore.android007)|🟩🟪|Yes|Analog diagonals don't work.
 [Max Payne Mobile](https://play.google.com/store/apps/details?id=com.rockstar.maxpayne)|🟩|Yes|
 [Oddworld Strangers Wrath](https://play.google.com/store/apps/details?id=com.oddworld.Stranger)|🟩|Yes|
-[Sonic 1](https://github.com/Rubberduckycooly/Sonic-1-2-2013-Decompilation/) - RSDKv4|🟩|Yes|[How to install](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Game-Ports#sonic-1-rsdkv4}
-[Sonic 2](https://github.com/Rubberduckycooly/Sonic-1-2-2013-Decompilation/) - RSDKv4|🟩|Yes|[How to install](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Game-Ports#sonic-2-rsdkv4}
+[Sonic 1](https://github.com/Rubberduckycooly/Sonic-1-2-2013-Decompilation/) - RSDKv4|🟩|Yes|[How to install](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Game-Ports#sonic-1-rsdkv4)
+[Sonic 2](https://github.com/Rubberduckycooly/Sonic-1-2-2013-Decompilation/) - RSDKv4|🟩|Yes|[How to install](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Game-Ports#sonic-2-rsdkv4)
 [Sonc CD](https://github.com/Rubberduckycooly/Sonic-CD-11-Decompilation/) - RSDKv3|🟩|Yes|[How to install](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Game-Ports#sonic-cd-rsdkv3)
 [Sonic Mania](https://github.com/Rubberduckycooly/RSDKv5-Decompilation) - RSDKv5|🟩|Yes|[How to install](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Game-Ports#sonic-mania-rsdkv5)
  
