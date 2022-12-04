@@ -48,7 +48,7 @@ Apk|[Download](https://github.com/Rubberduckycooly/Sonic-1-2-2013-Decompilation/
 * Install the apk on your device (Google Play might flag apk, ignore this)
 * Run RSDKv4 and give permissions once
 * Locate the folder `RSDK/v4/` on your internal storage
-* Place your Sonic 1 Classic `Data.rsdk` in the /RSDK/v4/
+* Place your Sonic 2 Classic `Data.rsdk` in the /RSDK/v4/
 * Run RSDKv4 and enjoy!
 * Note you can only have one game (Sonic 1 or Sonic 2) installed at a time
 
