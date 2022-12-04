@@ -28,3 +28,6 @@ Fahrenheit (Indigo Prophecy)|🟥||Fails to open.
 [KING OF FIGHTERS, THE `98](https://play.google.com/store/apps/details?id=com.snkplaymore.android007)|🟩🟪|Yes|Analog diagonals don't work.
 [Max Payne Mobile](https://play.google.com/store/apps/details?id=com.rockstar.maxpayne)|🟩|Yes|
 [Oddworld Strangers Wrath](https://play.google.com/store/apps/details?id=com.oddworld.Stranger)|🟩|Yes|
+[Sonc CD](https://github.com/Rubberduckycooly/Sonic-CD-11-Decompilation/) - RSDKv3|🟩|Yes|[How to install](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Game-Ports#sonic-cd-rsdkv3)
+[Sonic Mania](https://github.com/Rubberduckycooly/RSDKv5-Decompilation) - RSDKv5|🟩|Yes|[How to install](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Game-Ports#sonic-mania-rsdkv5)
+ 
