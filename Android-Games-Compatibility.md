@@ -6,7 +6,7 @@ Item|Note|
 🟥|Not playable or enjoyable experience
 🟪|Flagged by Google as unsupported. Use [AuroraStore](https://auroraoss.com/) to download
 
-* All games tested are either downloaded from Google Play, AuroraStore, or Amazon App Store
+* All games tested are either downloaded from Google Play, AuroraStore, Amazon App Store, itchio, or Github.
 
 Game Name|Playable|Controller Support|Fixes/Notes|
 :--------|:------:|:-----------------:|:----------|
