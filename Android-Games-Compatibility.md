@@ -32,5 +32,5 @@ Fahrenheit (Indigo Prophecy)|🟥||Fails to open.
 [Sonic 2](https://github.com/Rubberduckycooly/Sonic-1-2-2013-Decompilation/) - RSDKv4|🟩|Yes|[How to install](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Game-Ports#sonic-2-rsdkv4)
 [Sonc CD](https://github.com/Rubberduckycooly/Sonic-CD-11-Decompilation/) - RSDKv3|🟩|Yes|[How to install](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Game-Ports#sonic-cd-rsdkv3)
 [Sonic Mania](https://github.com/Rubberduckycooly/RSDKv5-Decompilation) - RSDKv5|🟩|Yes|[How to install](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Game-Ports#sonic-mania-rsdkv5)
+[Tomb Raider 1](https://play.google.com/store/apps/details?id=com.squareenix.tombraider1classic)|🟩|Yes|De-Listed
 [Tomb Raider 1](https://github.com/XProger/OpenLara) - OpenLara|🟩|Yes|[How to install](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Game-Ports#tomb-raider-1-openlara)
- 
