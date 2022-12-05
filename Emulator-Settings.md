@@ -81,7 +81,7 @@ Port 1|Perform Automatic Mapping|
 
 # MelonDS Android Standalone
 
-* Download second to latest [artifact](https://github.com/rafaelvcaetano/melonDS-android/actions) on github
+* Download second to latest [artifact](https://github.com/rafaelvcaetano/melonDS-android/actions) on github or [here](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/raw/main/Files/Backup/melonds-09628e4.apk)
 * `Actions` > Select latest working `Workflow` > download `melonds-android.zip` under `Artifacts`
 * `Settings` > `Input` > `Layouts` > `+` to remove on-screen buttons
 
