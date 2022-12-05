@@ -10,7 +10,7 @@ Sonic 1 Classic|[Google Play](https://play.google.com/store/apps/details?id=com.
 Apk|[Download](https://github.com/Rubberduckycooly/Sonic-1-2-2013-Decompilation/actions)
 
 <details>
-<summary>Sonic 1 Install steps</summary>
+<summary>Sonic 1 Install Steps</summary>
 
 * Obtain a copy of the Sonic 1 Classic apk.
 * Open the Sonic 1 Classic apk with 7zip > Extract `Data.rsdk.xmf` > Rename `Data.rsdk.xmf` to `Data.rsdk`
@@ -36,7 +36,7 @@ Sonic 2 Classic|[Google Play](https://play.google.com/store/apps/details?id=com.
 Apk|[Download](https://github.com/Rubberduckycooly/Sonic-1-2-2013-Decompilation/actions)
 
 <details>
-<summary>Sonic 2 Install steps</summary>
+<summary>Sonic 2 Install Steps</summary>
 
 * Obtain a copy of the Sonic 2 Classic apk.
 * Open the Sonic 2 Classic apk with 7zip > Extract `Data.rsdk.xmf` > Rename `Data.rsdk.xmf` to `Data.rsdk`
@@ -62,7 +62,7 @@ Sonic CD|[Steam](https://store.steampowered.com/app/200940/Sonic_CD/), [Google P
 Apk|[Download](https://github.com/Rubberduckycooly/Sonic-CD-11-Decompilation/actions)
 
 <details>
-<summary>Sonic CD Install steps</summary>
+<summary>Sonic CD Install Steps</summary>
 
 * Obtain a copy of the Sonic CD apk.
 * Open the Sonic CD apk with 7zip > Extract `Data.rsdk.xmf` > Rename `Data.rsdk.xmf` to `Data.rsdk`
@@ -88,12 +88,35 @@ Apk|[Download](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/F
 Video|[Gameplay](https://youtu.be/zkF1zKpNNU8)
 
 <details>
-<summary>Sonic Mania Install steps</summary>
+<summary>Sonic Mania Install Steps</summary>
 
 * Install the modified apk, launch, & give it permissions.
 * Navigate to the `RSDK/v5/` folder in you internal storage.
 * Place your Sonic Mania `Data.rsdk` file inside the `RSDK/v5/` folder.
 * Place the mods folder inside the `RSDK/v5/` folder.
 * Start game and enjoy!
+
+</details>
+
+# Libretro (RetroArch) Ports
+
+## OutRun (Cannonball)
+
+Requirements|Notes
+:-----------|:----
+OutRun|OutRun Revision B ROM Files
+Cannonball Core|RetroArch > Online Update > Core Downloader > Cannonball
+Content|RetroArch > Online Updater > Content Downloader > Cannonball > Cannonball.zip
+
+<details>
+<summary>Outrun Install Steps</summary>
+
+* First download the core and required content files
+* RetroArch Main Menu > Online Updater > Core Downloader > CannonBall (Outrun)
+* RetroArch Main Menu > Online Updater > Content Downloader > CannonBall > CannonBall.zip
+* Copy the required OutRun Revision B ROM files to your RetroArch downloads folder 
+* `RetroArch\downloads\CannonBall\` of your internal storage
+* This folder will also include a text file of which OutRun files are needed
+* Load `CannonBall\CannonBall.game` from `Downloads` through Load Content on RetroArch
 
 </details>
