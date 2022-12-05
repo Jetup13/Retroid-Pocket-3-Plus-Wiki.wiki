@@ -140,3 +140,23 @@ Content|RetroArch > Online Updater > Content Downloader > Cannonball > Cannonbal
 * Load `CannonBall\CannonBall.game` from `Downloads` through Load Content on RetroArch
 
 </details>
+
+## Quake II (vitaQuake 2)
+
+Requirements|Notes
+:-----------|:----
+Quake II|[Steam](https://store.steampowered.com/app/2320/Quake_II/), [GOG](https://www.gog.com/en/game/quake_ii_quad_damage)
+vitaQuake 2 Core|RetroArch > Online Update > Core Downloader > Quake II (vitaQuake 2)
+vitaQuake 2 Rogue core|RetroArch > Online Update > Core Downloader > Quake II - Ground Zero (vitaQuake 2)
+vitaQuake 2 Xatrix core|RetroArch > Online Update > Core Downloader > Quake II - The Reckoning (vitaQuake 2)
+viraQuake 2 Zaero core|RetroArch > Online Update > Core Downloader > Quake II - Zaero (vitaQuake 2)
+
+<details>
+<summary>Quake II Install Steps</summary>
+
+* Copy your `baseq2\` folder from your Quake 2 install anywhere on your device
+* Optional: music will need to be in the `baseq2\music\` folder as *.ogg files
+* Load `pak1.pak` through Load Content on RetroArch
+* For DLC, use the Rogue/Xatrix/Zaero cores. Place each of those folders in the same directory as `baseq2\`
+
+</details>
