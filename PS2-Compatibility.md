@@ -32,17 +32,20 @@ Castlevania - Lament of Innocence|USA|🟩|
 Call of Duty 2 - Big Red One - Collector's Edition|USA|🟧|Change EE Cycle Skip `Maximum Underclock`. Choppy & has graphical issues but playable
 Capcom vs. SNK 2 - Mark of the Millennium 2001|USA|🟩|
 Dot Hack Part 1 - Infection|USA|🟩|FPS drops during opening but not during gameplay. Recommend turning widescreen off. 
-Dragon Ball Z - Budokai|USA|🟧|Vulkan is playable but has rendering issues
+Dragon Ball Z - Budokai|USA|🟩|Setting > Graphic Settings > Hardware Download Mode > Accurate
 Dragon Ball Z - Budokai 2|USA|🟧|Playable but use PAL version instead.
 Dynasty Warriors 4 - Xtreme Legends|USA|🟩|Minor FPS drops when game is heavily active w/ particle effects
 Extermination|USA|🟩|
-[Fatal Frame](https://youtu.be/w2fu7orRpq0)|USA|🟦|Setting Graphic Settings > Hardware Download Mode > Accurate enables camera shots but hits performance.
+[Fatal Frame](https://youtu.be/w2fu7orRpq0)|USA|🟦|Settings > Graphic Settings > Hardware Download Mode > Accurate enables camera shots but hits performance.
 Final Fantasy X International|Japan|🟩|
 Front Mission 4|USA|🟩|
+Genji - Dawn of the Samurai|USA|🟧|Slowdown (40/60 fPS) in highly active scenes but playable
 Grandia II|USA|🟩|
 Gran Turismo 4|PAL|🟥|Some maps seem fine but the game can dip to half speed or worse with multiple cars on screen.
 [Inuyasha - Feudal Combat](https://youtu.be/Do-DbW_gUEc)|USA|🟩|
 Jojo no Kimyou na Bouken - Phantom Blood|Japan|🟩|
+Kamen Rider - Climax Heroes|Japan|🟩|
+Kamen Rider 555|Japan|🟩|
 Kamen Rider Hibiki|Japan|🟦|Minor slowdown during opening. Needs for testing
 Kengo - Master of Bushido|USA|🟩|
 King of Colosseum II|Japan|🟩|No clue how to play it but it seems to run perfectly 
@@ -57,6 +60,7 @@ Lumines Plus|USA|🟩|
 Metal Gear Solid 2 - Substance|USA|🟧|Technically playable. FPS can drop as low as 40. Device gets warm
 Midnight Club - Street Racing|USA|🟩|Loading screen can flash an image under.
 Midnight Club 3 - DUB Edition Remix|USA|🟧|Technically playable. FPS can drop to 15/30 at the most active of times. Needs more testing.
+Midnight Club II|USA|🟦|Minor FPS drops and graphical issues but more than playable
 Mister Mosquito|USA|🟧|Graphical issues but more than playable.
 [Monster Hunter](https://youtu.be/BkOM0Z1cOkw)|USA|🟩|
 Mortal Kombat - Deadly Alliance|USA|🟩|AetherSX2 reports FPS dips but I can't visually see them
