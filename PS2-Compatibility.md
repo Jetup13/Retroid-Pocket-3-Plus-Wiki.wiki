@@ -77,13 +77,16 @@ Naruto - Ultimate Ninja|USA|🟩|FMV is slow
 Need for Speed - Most Wanted - Black Edition|USA|🟥|Change EE Cycle Rate `50%` & EE Cycle Skip `Maximum`. Major slowdown
 Need for Speed - Underground|USA|🟥|Major slowdown
 Okage - Shadow King|USA|🟥|Major slowdown
-Onimusha - Warlords|USA|🟩|
 Okami|USA|🟦|Personally couldn't pass the river of stardust but the game ran. Needs more testing
+Obscure|USA|🟧|FPS can drop to 40/60 but still seems more than playable
+Onimusha - Warlords|USA|🟩|
 OutRun 2006 - Coast 2 Coast|USA|🟧|Switch car view for better FPS. Has graphical issues.
 PaRappa the Rapper|USA|🟧|Change EE Cycle Rate `50%` & EE Cycle Skip `Maximum`. Graphical errors, FPS dips, & timing but playable
 Psychonauts|USA|🟧|FPS drops as low as 15/30 during highly active scenes
 Radiata Stories|USA|🟥|Technically playable but has constant FPS drops for it to be enjoyable
 Ridge Racer V|USA|🟥|Major slowdown
+Ring of Red|USA|🟩|
+Robot Alchemic Drive - RAD|USA|🟥|Major slowdown
 R-Racing Evolution|USA|🟥|FPS can drop as low as almost half the speed.
 Rumble Roses|USA|🟧|Graphic Settings > Hardware Download Mode > Accurate to fix graphical errors. FPS drops to 45/60 during some angles/moves
 Samurai Champloo - Sidetracked|USA|🟧|Graphic Settings > Hardware Download Mode > Accurate to fix graphical errors. Slow on 2nd level. Needs more testing.
@@ -96,6 +99,7 @@ Shin Megami Tensei - Persona 4|USA|🟩|
 Silent Hill 2|USA|🟩|
 Simpsons, The - Skateboarding|USA|🟦|Some FPS dips
 SkyGunner|USA|🟥|Inconsistent FPS. Some moments are fine while others dip hard
+S.L.A.I. - Steel Lancer Arena International - Phantom Crash|USA|🟩|
 Sonic Heroes|USA|🟩|
 Soul Eater - Battle Resonance|Japan|🟩|
 Soulcalibur II|USA|🟥|Major slowdown
