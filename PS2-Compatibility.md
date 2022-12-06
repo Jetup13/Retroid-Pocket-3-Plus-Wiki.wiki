@@ -123,8 +123,9 @@ Tribes - Assault|USA|🟥|Major slowdown with enemies on up close.
 Tsugunai - Atonement|USA|🟩|
 Valkyrie Profile 2 - Silmeria|USA|🟧|Add [this](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Configs/Extra/ps2cheats/CC96CE93.pnach) cheat code. Open Game > Open Menu > Patch Codes > Add & Locate Patch > Enable Patch. Still has a few graphical errors and occasional slowdown. Needs more testing.
 Virtua Fighter 4 - Evolution|USA|🟧|Change EE Cycle Rate `50%` & EE Cycle Skip `Normal`. FPS dips but playable
-Wild Arms 5|USA|🟧|FPS drops while in battle to around 40~50. Device got warm
-WWE SmackDown! Shut Your Mouth|USA|🟥|Major slowdown
+Wild Arms 5|USA|🟧|FPS drops while in battle to around 40~50. Device got warm.
+Winback - Covert Operations|USA|🟧|20/30 FPS needs more testing.
+WWE SmackDown! Shut Your Mouth|USA|🟥|Major slowdown.
 
 # AetherSX2 Cover Art
 
