@@ -31,6 +31,7 @@ Burnout Revenge|USA|🟧|EE Cycle Skip "Maximum Underclock".
 Castlevania - Lament of Innocence|USA|🟩|
 Call of Duty 2 - Big Red One - Collector's Edition|USA|🟧|Change EE Cycle Skip `Maximum Underclock`. Choppy & has graphical issues but playable
 Capcom vs. SNK 2 - Mark of the Millennium 2001|USA|🟩|
+Cool Boarders 2001|USA|🟩|Slowdown during FMV
 Dot Hack Part 1 - Infection|USA|🟩|FPS drops during opening but not during gameplay. Recommend turning widescreen off. 
 Dragon Ball Z - Budokai|USA|🟩|Setting > Graphic Settings > Hardware Download Mode > Accurate
 Dragon Ball Z - Budokai 2|USA|🟧|Playable but use PAL version instead.
