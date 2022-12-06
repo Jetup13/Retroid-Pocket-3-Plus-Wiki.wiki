@@ -36,6 +36,9 @@ Dot Hack Part 1 - Infection|USA|🟩|FPS drops during opening but not during gam
 Dragon Ball Z - Budokai|USA|🟩|Setting > Graphic Settings > Hardware Download Mode > Accurate
 Dragon Ball Z - Budokai 2|USA|🟧|Playable but use PAL version instead.
 Dynasty Warriors 4 - Xtreme Legends|USA|🟩|Minor FPS drops when game is heavily active w/ particle effects
+ESPN X Games Skateboarding|USA|🟥|20/60 FPS
+Evolution Skateboarding|USA|🟥|15~25 FPS
+Evolution Snowboarding|USA|🟥|25/60 FPS
 Extermination|USA|🟩|
 [Fatal Frame](https://youtu.be/w2fu7orRpq0)|USA|🟦|Settings > Graphic Settings > Hardware Download Mode > Accurate enables camera shots but hits performance.
 Final Fantasy X International|Japan|🟩|
