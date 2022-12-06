@@ -88,10 +88,13 @@ Sengoku Basara X|Japan|🟥|Hardware rendering doesn't work
 Shin Megami Tensei - Devil Summoner - Raidou Kuzunoha vs. the Soulless Army|USA|🟩|
 Shin Megami Tensei - Persona 4|USA|🟩|
 Silent Hill 2|USA|🟩|
+Simpsons, The - Skateboarding|USA|🟦|Some FPS dips
 SkyGunner|USA|🟥|Inconsistent FPS. Some moments are fine while others dip hard
 Sonic Heroes|USA|🟩|
 Soul Eater - Battle Resonance|Japan|🟩|
 Soul Calibur II|USA|🟥|Major slowdown
+Spiider-Man 2|USA|🟧|FPS can dip to 20/30 but it seems fine most of the time
+SSX 3|USA|🟩|
 SSX Tricky|USA|🟦|Can get slow/choppy
 Star Ocean - Till the End of Time|USA|🟥|Technically playable but has constant FPS drops for it to be enjoyable
 Street Fighter EX3|USA|🟧|Only runs good when there's two characters on screen
