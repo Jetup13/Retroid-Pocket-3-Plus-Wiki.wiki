@@ -47,6 +47,7 @@ Extermination|USA|🟩|
 Final Fantasy X International|Japan|🟩|
 Front Mission 4|USA|🟩|
 Fullmetal Alchemist and the Broken Angel|USA|🟧|Hardcore slowdown during FMV
+Fu-un Shinsengumi|Japan|🟦|Slowdown during FMV and some scenes during opening. Needs more testing 
 Genji - Dawn of the Samurai|USA|🟧|Slowdown (40/60 fPS) in highly active scenes but playable
 Grandia II|USA|🟩|
 Gran Turismo 4|PAL|🟥|Some maps seem fine but the game can dip to half speed or worse with multiple cars on screen.
@@ -59,6 +60,7 @@ Kamen Rider Hibiki|Japan|🟦|Minor slowdown during opening. Needs for testing
 Kengo - Master of Bushido|USA|🟩|
 King of Colosseum II|Japan|🟩|No clue how to play it but it seems to run perfectly 
 King of Fighters 2002, The - Unlimited Match|Japan|🟥|Graphic Settings > Hardware Download Mode > Accurate to fix most graphical issues. Almost half speed
+King of Fighters, The - Maximum Impact Regulation A|Japan|🟩|
 King of Fighters XI, The|USA|🟩|Graphic Settings > Hardware Download Mode > Accurate to fix menus
 Kingdom Hearts - Final Mix|USA|🟦|Minor graphical errors and some FPS drops. Graphic Settings > Hardware Download Mode > Accurate to fix some graphical errors
 Kingdom Hearts - Re-Chain of Memories|USA|🟦|FMV's are slow otherwise gameplay is perfect
@@ -92,6 +94,7 @@ Rumble Roses|USA|🟧|Graphic Settings > Hardware Download Mode > Accurate to fi
 Samurai Champloo - Sidetracked|USA|🟧|Graphic Settings > Hardware Download Mode > Accurate to fix graphical errors. Slow on 2nd level. Needs more testing.
 Samurai Warriors - Xtreme Legends|USA|🟩|
 Samurai Western|USA|🟧|Graphic Settings > Hardware Download Mode > Accurate to fix graphical errors. FPS dips to half speed at times
+Second Sight|USA|🟩|Graphic Settings > Hardware Download Mode > Accurate to fix graphical errors
 Sega Ages 2500 Series Vol. 27 - Panzer Dragoon|Japan|🟩|
 Sengoku Basara X|Japan|🟥|Hardware rendering doesn't work
 Shin Megami Tensei - Devil Summoner - Raidou Kuzunoha vs. the Soulless Army|USA|🟩|
