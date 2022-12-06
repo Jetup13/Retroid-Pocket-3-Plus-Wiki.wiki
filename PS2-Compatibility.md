@@ -43,6 +43,7 @@ Extermination|USA|🟩|
 [Fatal Frame](https://youtu.be/w2fu7orRpq0)|USA|🟦|Settings > Graphic Settings > Hardware Download Mode > Accurate enables camera shots but hits performance.
 Final Fantasy X International|Japan|🟩|
 Front Mission 4|USA|🟩|
+Fullmetal Alchemist and the Broken Angel|USA|🟧|Hardcore slowdown during FMV
 Genji - Dawn of the Samurai|USA|🟧|Slowdown (40/60 fPS) in highly active scenes but playable
 Grandia II|USA|🟩|
 Gran Turismo 4|PAL|🟥|Some maps seem fine but the game can dip to half speed or worse with multiple cars on screen.
@@ -71,6 +72,7 @@ Mortal Kombat - Deadly Alliance|USA|🟩|AetherSX2 reports FPS dips but I can't 
 Naruto - Ultimate Ninja|USA|🟩|FMV is slow
 Need for Speed - Most Wanted - Black Edition|USA|🟥|Change EE Cycle Rate `50%` & EE Cycle Skip `Maximum`. Major slowdown
 Need for Speed - Underground|USA|🟥|Major slowdown
+Okage - Shadow King|USA|🟥|Major slowdown
 Onimusha - Warlords|USA|🟩|
 Okami|USA|🟦|Personally couldn't pass the river of stardust but the game ran. Needs more testing
 OutRun 2006 - Coast 2 Coast|USA|🟧|Switch car view for better FPS. Has graphical issues.
@@ -92,7 +94,8 @@ Simpsons, The - Skateboarding|USA|🟦|Some FPS dips
 SkyGunner|USA|🟥|Inconsistent FPS. Some moments are fine while others dip hard
 Sonic Heroes|USA|🟩|
 Soul Eater - Battle Resonance|Japan|🟩|
-Soul Calibur II|USA|🟥|Major slowdown
+Soulcalibur II|USA|🟥|Major slowdown
+Soulcalibur III|USA|🟥|Major slowdown
 Spiider-Man 2|USA|🟧|FPS can dip to 20/30 but it seems fine most of the time
 SSX 3|USA|🟩|
 SSX Tricky|USA|🟦|Can get slow/choppy
@@ -101,6 +104,7 @@ Street Fighter EX3|USA|🟧|Only runs good when there's two characters on screen
 Stretch Panic|USA|🟧|FPS can drop as low as 43/60
 Super Bust-A-Move|USA|🟩|
 Super Dragon Ball Z|USA|🟦|Some FPS dips but was playable during testing
+TimeSplitters 2|USA|🟩|
 Tokyo Xtreme Racer - Zero|USA|🟧|Playable but has FPS drops behind racers and graphical issues on Vulkan
 Tony Hawk's Pro Skater 4|USA|🟦|Can get slow/choppy but was playable during testing
 Tony Hawk's Underground|USA|🟥|Major slowdown
