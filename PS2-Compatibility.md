@@ -23,6 +23,7 @@ Baroque|USA|🟩|Turn off widescreen
 Battle Stadium D.O.N|Japan|🟩|FPS counter shows drops but it was unnoticeable from testing
 Bleach - Blade Battlers 2nd|Japan|🟥|Crashed for me right before battle
 Blood Will Tell - Tezuka Osamu's Dororo|USA|🟥|Major slowdown
+Bombastic|USA|🟩|
 Breath of Fire - Dragon Quarter|USA|🟦|Few FPS dips & graphical issues but more than enjoyable
 Bully|USA|🟧|Can get slow/choppy but playable
 [Bujingai - The Forsaken City](https://youtu.be/ufUe2huEpGk)|USA|🟩|
@@ -35,6 +36,8 @@ Cool Boarders 2001|USA|🟩|Slowdown during FMV
 Dot Hack Part 1 - Infection|USA|🟩|FPS drops during opening but not during gameplay. Recommend turning widescreen off. 
 Dragon Ball Z - Budokai|USA|🟩|Setting > Graphic Settings > Hardware Download Mode > Accurate
 Dragon Ball Z - Budokai 2|USA|🟧|Playable but use PAL version instead.
+Driving Emotion Type-S|USA|🟥|40/60 FPS
+Dropship - United Peace Force|USA|🟥|15/60
 Dynasty Warriors 4 - Xtreme Legends|USA|🟩|Minor FPS drops when game is heavily active w/ particle effects
 ESPN X Games Skateboarding|USA|🟥|20/60 FPS
 Evolution Skateboarding|USA|🟥|15~25 FPS
@@ -47,6 +50,7 @@ Fullmetal Alchemist and the Broken Angel|USA|🟧|Hardcore slowdown during FMV
 Genji - Dawn of the Samurai|USA|🟧|Slowdown (40/60 fPS) in highly active scenes but playable
 Grandia II|USA|🟩|
 Gran Turismo 4|PAL|🟥|Some maps seem fine but the game can dip to half speed or worse with multiple cars on screen.
+Indigo Prophecy|USA|🟩|
 [Inuyasha - Feudal Combat](https://youtu.be/Do-DbW_gUEc)|USA|🟩|
 Jojo no Kimyou na Bouken - Phantom Blood|Japan|🟩|
 Kamen Rider - Climax Heroes|Japan|🟩|
@@ -102,12 +106,15 @@ SSX Tricky|USA|🟦|Can get slow/choppy
 Star Ocean - Till the End of Time|USA|🟥|Technically playable but has constant FPS drops for it to be enjoyable
 Street Fighter EX3|USA|🟧|Only runs good when there's two characters on screen
 Stretch Panic|USA|🟧|FPS can drop as low as 43/60
+Suffering, The|USA|🟩|
 Super Bust-A-Move|USA|🟩|
 Super Dragon Ball Z|USA|🟦|Some FPS dips but was playable during testing
+Thing, The|USA|🟩|
 TimeSplitters 2|USA|🟩|
 Tokyo Xtreme Racer - Zero|USA|🟧|Playable but has FPS drops behind racers and graphical issues on Vulkan
 Tony Hawk's Pro Skater 4|USA|🟦|Can get slow/choppy but was playable during testing
 Tony Hawk's Underground|USA|🟥|Major slowdown
+Transformers|USA|🟥|1~2 FPS
 Tribes - Assault|USA|🟥|Major slowdown with enemies on up close.
 Tsugunai - Atonement|USA|🟩|
 Valkyrie Profile 2 - Silmeria|USA|🟧|Add [this](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Configs/Extra/ps2cheats/CC96CE93.pnach) cheat code. Open Game > Open Menu > Patch Codes > Add & Locate Patch > Enable Patch. Still has a few graphical errors and occasional slowdown. Needs more testing.
