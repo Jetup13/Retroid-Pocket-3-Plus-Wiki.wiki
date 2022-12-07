@@ -10,6 +10,7 @@ Item|Note|
 
 Game Name|Playable|Controller Support|Fixes/Notes|
 :--------|:------:|:-----------------:|:----------|
+[AM2R - Another Metroid 2 Remake](https://github.com/AM2R-Community-Developers/AM2RLauncher)|🟩|Yes|[How to install](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Game-Ports#am2r---another-metroid-2-remake)
 [Asphalt 9 Legends](https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftA9HM)|🟩🟪|Yes|
 [Bard's Tale, The](https://play.google.com/store/apps/details?id=com.inxile.BardTale)|🟩|Yes|
 [Bully Anniversary Edition](https://play.google.com/store/apps/details?id=com.rockstargames.bully)|🟥||Fails to open.
@@ -33,5 +34,6 @@ Fahrenheit (Indigo Prophecy)|🟥||Fails to open.
 [Sonc CD](https://github.com/Rubberduckycooly/Sonic-CD-11-Decompilation/) - RSDKv3|🟩|Yes|[How to install](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Game-Ports#sonic-cd-rsdkv3)
 [Sonic Mania](https://github.com/Rubberduckycooly/RSDKv5-Decompilation) - RSDKv5|🟩|Yes|[How to install](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Game-Ports#sonic-mania-rsdkv5)
 [Star Wars Knights of the Old Republic](https://play.google.com/store/apps/details?id=com.aspyr.swkotor)|🟩|Yes
+[Re-Volt](https://re-volt.io/downloads/game) - RVGL|🟩|Yes|[How to install](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Game-Ports#re-volt-rvgl)
 [Tomb Raider 1](https://play.google.com/store/apps/details?id=com.squareenix.tombraider1classic)|🟩|Yes|De-Listed
 [Tomb Raider 1](https://github.com/XProger/OpenLara) - OpenLara|🟩|Yes|[How to install](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Game-Ports#tomb-raider-1-openlara)
