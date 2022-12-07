@@ -2,6 +2,35 @@
 
 This portion covers native ports on the android platform.
 
+## AM2R - Another Metroid 2 Remake
+
+Requirements|Notes
+:-----------|:----
+AM2RLauncher|[Download](https://github.com/AM2R-Community-Developers/AM2RLauncher/releases)
+AM2R1.1.zip|md5 used:26256122e750d5a9a13f47d28e754f59
+
+<details>
+<summary>AM2R Install Steps</summary>
+
+* Download the AM2RLauncher w/DownloadMe from Github
+* Open AM2RLauncher > Press Download > Locate your AM2R1.1.zip > Create apk
+* Install apk & enjoy
+
+</details>
+
+## Re-Volt (RVGL)
+
+Requirements|Notes
+:-----------|:----
+RVGL|[Download](https://re-volt.io/downloads/game)
+
+<details>
+<summary>RVGL Install Steps</summary>
+
+* Download RVGL android apk > Install > Enjoy!
+
+</details>
+
 ## Sonic 1 (RSDKv4)
 
 Requirements|Notes
