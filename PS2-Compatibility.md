@@ -97,7 +97,7 @@ Samurai Warriors - Xtreme Legends|USA|🟩|
 Samurai Western|USA|🟧|Graphic Settings > Hardware Download Mode > Accurate to fix graphical errors. FPS dips to half speed at times
 Second Sight|USA|🟩|Graphic Settings > Hardware Download Mode > Accurate to fix graphical errors
 Sega Ages 2500 Series Vol. 27 - Panzer Dragoon|Japan|🟩|
-Sengoku Basara X|Japan|🟥|Hardware rendering doesn't work
+Sengoku Basara X|Japan|🟩||Graphic Settings > Hardware Download Mode > Accurate to fix graphical errors
 Shin Megami Tensei - Devil Summoner - Raidou Kuzunoha vs. the Soulless Army|USA|🟩|
 Shin Megami Tensei - Persona 4|USA|🟩|
 Silent Hill 2|USA|🟩|
