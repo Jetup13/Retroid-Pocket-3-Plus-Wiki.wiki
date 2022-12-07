@@ -27,7 +27,10 @@ RVGL|[Download](https://re-volt.io/downloads/game)
 <details>
 <summary>RVGL Install Steps</summary>
 
-* Download RVGL android apk > Install > Enjoy!
+* Download RVGL android apk > Install
+* Navigate to options > controller settings > select controller & configure it
+* Change button opacity to 0%
+* Enjoy!
 
 </details>
 
