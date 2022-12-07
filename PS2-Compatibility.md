@@ -53,6 +53,7 @@ Grandia II|USA|🟩|
 Gran Turismo 4|PAL|🟥|Some maps seem fine but the game can dip to half speed or worse with multiple cars on screen.
 Indigo Prophecy|USA|🟩|
 [Inuyasha - Feudal Combat](https://youtu.be/Do-DbW_gUEc)|USA|🟩|
+Jade Cocoon 2|USA|🟩|
 Jojo no Kimyou na Bouken - Phantom Blood|Japan|🟩|
 Kamen Rider - Climax Heroes|Japan|🟩|
 Kamen Rider 555|Japan|🟩|
