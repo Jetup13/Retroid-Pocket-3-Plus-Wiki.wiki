@@ -128,6 +128,7 @@ Tony Hawk's Pro Skater 4|USA|🟦|Can get slow/choppy but was playable during te
 Tony Hawk's Underground|USA|🟥|Major slowdown
 Transformers|USA|🟥|1~2 FPS
 Tribes - Assault|USA|🟥|Major slowdown with enemies on up close.
+True Crime - Streets of LA|USA|🟥|Could not get past the title screen without the game coming to a screeching halt.
 Tsugunai - Atonement|USA|🟩|
 Valkyrie Profile 2 - Silmeria|USA|🟧|Add [this](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Configs/Extra/ps2cheats/CC96CE93.pnach) cheat code. Open Game > Open Menu > Patch Codes > Add & Locate Patch > Enable Patch. Still has a few graphical errors and occasional slowdown. Needs more testing.
 Virtua Fighter 4 - Evolution|USA|🟧|Change EE Cycle Rate `50%` & EE Cycle Skip `Normal`. FPS dips but playable
