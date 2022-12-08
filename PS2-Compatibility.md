@@ -18,6 +18,7 @@ Game Name|Region|Playable|Fixes/Notes
 Ace Combat 4 - Shattered Skies|USA|🟥|Major slowdown & received VRAM warning
 Amplitude|USA|🟩|
 Armored Core 2|USA|🟧|Playable but has FPS drops and graphical issues on Vulkan (some text)
+ATV Offroad Fury|USA|🟦|Has some slowdown here and there but more than playable
 Auto Modelista|USA|🟩|Few minor FPS drops here and there but nothing bad
 Baroque|USA|🟩|Turn off widescreen
 Battle Stadium D.O.N|Japan|🟩|FPS counter shows drops but it was unnoticeable from testing
@@ -50,6 +51,7 @@ Fullmetal Alchemist and the Broken Angel|USA|🟧|Hardcore slowdown during FMV
 Fu-un Shinsengumi|Japan|🟦|Slowdown during FMV and some scenes during opening. Needs more testing 
 Genji - Dawn of the Samurai|USA|🟧|Slowdown (40/60 fPS) in highly active scenes but playable
 Grandia II|USA|🟩|
+Grand Theft Auto - Vice City Stories|USA|🟧|Some slowdown (19/30) but playable
 Gran Turismo 4|PAL|🟥|Some maps seem fine but the game can dip to half speed or worse with multiple cars on screen.
 Indigo Prophecy|USA|🟩|
 [Inuyasha - Feudal Combat](https://youtu.be/Do-DbW_gUEc)|USA|🟩|
@@ -97,7 +99,7 @@ Samurai Warriors - Xtreme Legends|USA|🟩|
 Samurai Western|USA|🟧|Graphic Settings > Hardware Download Mode > Accurate to fix graphical errors. FPS dips to half speed at times
 Second Sight|USA|🟩|Graphic Settings > Hardware Download Mode > Accurate to fix graphical errors
 Sega Ages 2500 Series Vol. 27 - Panzer Dragoon|Japan|🟩|
-Sengoku Basara X|Japan|🟩||Graphic Settings > Hardware Download Mode > Accurate to fix graphical errors
+[Sengoku Basara X](https://youtu.be/F_wPzHIpWts)|Japan|🟩|Graphic Settings > Hardware Download Mode > Accurate to fix graphical errors
 Shin Megami Tensei - Devil Summoner - Raidou Kuzunoha vs. the Soulless Army|USA|🟩|
 Shin Megami Tensei - Persona 4|USA|🟩|
 Silent Hill 2|USA|🟩|
