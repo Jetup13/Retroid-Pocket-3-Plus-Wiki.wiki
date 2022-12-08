@@ -122,7 +122,7 @@ Super Bust-A-Move|USA|🟩|
 Super Dragon Ball Z|USA|🟦|Some FPS dips but was playable during testing
 Thing, The|USA|🟩|
 TimeSplitters 2|USA|🟩|
-Tokyo Xtreme Racer - Zero|USA|🟧|Playable but has FPS drops behind racers and graphical issues on Vulkan
+Tokyo Xtreme Racer - Zero|USA|🟧|ettings > Graphic Settings > Hardware Download Mode > Accurate to fix graphical issues. Playable but has FPS drops behind racers.
 Tony Hawk's Pro Skater 4|USA|🟦|Can get slow/choppy but was playable during testing
 Tony Hawk's Underground|USA|🟥|Major slowdown
 Transformers|USA|🟥|1~2 FPS
