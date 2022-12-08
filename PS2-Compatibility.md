@@ -34,6 +34,7 @@ Castlevania - Lament of Innocence|USA|🟩|
 Call of Duty 2 - Big Red One - Collector's Edition|USA|🟧|Change EE Cycle Skip `Maximum Underclock`. Choppy & has graphical issues but playable
 Capcom vs. SNK 2 - Mark of the Millennium 2001|USA|🟩|
 Cool Boarders 2001|USA|🟩|Slowdown during FMV
+Crazy Taxi|USA|🟩|
 Dot Hack Part 1 - Infection|USA|🟩|FPS drops during opening but not during gameplay. Recommend turning widescreen off. 
 Dragon Ball Z - Budokai|USA|🟩|Setting > Graphic Settings > Hardware Download Mode > Accurate
 Dragon Ball Z - Budokai 2|USA|🟧|Playable but use PAL version instead.
@@ -131,6 +132,7 @@ Valkyrie Profile 2 - Silmeria|USA|🟧|Add [this](https://github.com/Jetup13/Ret
 Virtua Fighter 4 - Evolution|USA|🟧|Change EE Cycle Rate `50%` & EE Cycle Skip `Normal`. FPS dips but playable
 Wild Arms 5|USA|🟧|FPS drops while in battle to around 40~50. Device got warm.
 Winback - Covert Operations|USA|🟧|20/30 FPS needs more testing.
+WWF SmackDown! Just Bring It|USA|🟦|Some FPS dips when multiple wrestlers are spread out of the ring 
 WWE SmackDown! Shut Your Mouth|USA|🟥|Major slowdown.
 
 # AetherSX2 Cover Art
