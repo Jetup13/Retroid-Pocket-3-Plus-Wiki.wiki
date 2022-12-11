@@ -18,6 +18,22 @@ AM2R1.1.zip|md5 used:26256122e750d5a9a13f47d28e754f59
 
 </details>
 
+## Morrowind (OpenMW)
+
+Requirements|Notes
+:-----------|:----
+Elder Scrolls III: Morrowind|[Steam](https://store.steampowered.com/app/22320/The_Elder_Scrolls_III_Morrowind_Game_of_the_Year_Edition/), [GOG](https://www.gog.com/en/game/the_elder_scrolls_iii_morrowind_goty_edition)
+OpenMW|[Download](https://github.com/xyzz/openmw-android/releases)
+
+<details>
+<summary>OpenMW Install Steps</summary>
+
+* Create a folder called `Morrowind` in your internal storage
+* Copy the `Data Files\` folder & Morrowind.ini from you Morrowind install into the `Morrowind\` folder
+* Install OpenMW > Select `Morrowind\` as your game directory. 
+
+</details>
+
 ## Re-Volt (RVGL)
 
 Requirements|Notes
