@@ -17,7 +17,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [Chrono Trigger](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.chrono)|🟦|Yes|While game is open Recent Apps > Go back to game > Back button > No. That should fix black screen and no audio.
 Fahrenheit (Indigo Prophecy)|🟥||Fails to open.
 [Dead Cells](https://play.google.com/store/apps/details?id=com.playdigious.deadcells.mobile)|🟩|Yes|
-[Disgaea 1 Complete](https://play.google.com/store/apps/details?id=jp.nippon1.disgaearefine)|🟥||Flagged Unsupported by Google.
+[Disgaea 1 Complete](https://play.google.com/store/apps/details?id=jp.nippon1.disgaearefine)|🟩🟪|Yes|
 [Final Fantasy 8 Remastered](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFVIII)|🟩|Yes|
 [Final Fantasy 9](https://play.google.com/store/apps/details?id=com.square_enix.FFIXww.android_googleplay)|🟩|Yes|Choppy FMV's.
 [GAROU: MARK OF THE WOLVES](https://play.google.com/store/apps/details?id=com.snkplaymore.android013)|🟩🟪|Yes|
