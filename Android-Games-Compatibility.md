@@ -30,6 +30,7 @@ Fahrenheit (Indigo Prophecy)|🟥||Fails to open.
 [Max Payne Mobile](https://play.google.com/store/apps/details?id=com.rockstar.maxpayne)|🟩|Yes|
 [Morrowind](https://github.com/xyzz/openmw-android) - OpenMW|🟩|Yes|[How to install](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Game-Ports#morrowind-openmw)
 [Oddworld Strangers Wrath](https://play.google.com/store/apps/details?id=com.oddworld.Stranger)|🟩|Yes|
+[Shadowgun Legends: Online FPS](https://play.google.com/store/apps/details?id=com.madfingergames.legends)|🟩|Yes|
 [Sonic 1](https://github.com/Rubberduckycooly/Sonic-1-2-2013-Decompilation/) - RSDKv4|🟩|Yes|[How to install](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Game-Ports#sonic-1-rsdkv4)
 [Sonic 2](https://github.com/Rubberduckycooly/Sonic-1-2-2013-Decompilation/) - RSDKv4|🟩|Yes|[How to install](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Game-Ports#sonic-2-rsdkv4)
 [Sonc CD](https://github.com/Rubberduckycooly/Sonic-CD-11-Decompilation/) - RSDKv3|🟩|Yes|[How to install](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Game-Ports#sonic-cd-rsdkv3)
@@ -38,3 +39,4 @@ Fahrenheit (Indigo Prophecy)|🟥||Fails to open.
 [Re-Volt](https://re-volt.io/downloads/game) - RVGL|🟩|Yes|[How to install](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Game-Ports#re-volt-rvgl)
 [Tomb Raider 1](https://play.google.com/store/apps/details?id=com.squareenix.tombraider1classic)|🟩|Yes|De-Listed
 [Tomb Raider 1](https://github.com/XProger/OpenLara) - OpenLara|🟩|Yes|[How to install](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Game-Ports#tomb-raider-1-openlara)
+[Wreckfest](https://play.google.com/store/apps/details?id=com.hg.wreckfest)|🟦🟪|Yes|Turn off shadows, change graphics to balanced, and FPS to 60. 
