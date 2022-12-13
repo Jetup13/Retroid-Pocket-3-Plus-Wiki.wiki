@@ -68,7 +68,7 @@ King of Fighters, The - Maximum Impact Regulation A|Japan|🟩|
 King of Fighters XI, The|USA|🟩|Graphic Settings > Hardware Download Mode > Accurate to fix menus
 Kingdom Hearts - Final Mix|USA|🟦|Minor graphical errors and some FPS drops. Graphic Settings > Hardware Download Mode > Accurate to fix some graphical errors
 Kingdom Hearts - Re-Chain of Memories|USA|🟦|FMV's are slow otherwise gameplay is perfect
-Klonoa 2 - Lunatea's Veil|USA|🟥|Runs around half speed
+Klonoa 2 - Lunatea's Veil|USA|🟧|Change EE Cycle Rate `60%`, EE Cycle Skip `Moderate`, Normal Speed `120%`, & Threaded Presentation `On`. 
 Lego Racers 2|USA|🟥|Major graphical issues
 Legaia 2 - Duel Saga|USA|🟩|Has some FPS drops
 Lumines Plus|USA|🟩|
