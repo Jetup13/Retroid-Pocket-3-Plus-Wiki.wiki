@@ -41,6 +41,7 @@ Dragon Ball Z - Budokai 2|USA|🟧|Playable but use PAL version instead.
 Driving Emotion Type-S|USA|🟥|40/60 FPS
 Dropship - United Peace Force|USA|🟥|15/60
 Dynasty Warriors 4 - Xtreme Legends|USA|🟩|Minor FPS drops when game is heavily active w/ particle effects
+Eikan wa Kimi ni 2004 - Koushien no Kodou|Japan|🟥|10/30 FPS
 ESPN X Games Skateboarding|USA|🟥|20/60 FPS
 Evolution Skateboarding|USA|🟥|15~25 FPS
 Evolution Snowboarding|USA|🟥|25/60 FPS
