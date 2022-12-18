@@ -56,7 +56,7 @@ NEC PC-98|_**Libretro**_: Neko Project II Kai, Neko Project II|.d88, .fdi, .hdi,
 NEC PC-FX|_**Libretro**_: Beetle PC-FX|.chd, .zip, .cue, .ccd, .toc|_**Required:**_ pcfx.rom
 Nintendo 3DS|_**Standalone**_: Citra, Citra Enhanced, Citra MMJ|`.3ds`, .3dsx|
 Nintendo 64|_**Libretro**_: Mupen64Plus-Next GLES3, ParaLLEI _**Standalone**_: M64Plus FZ|`.z64`, `.n64`, .v64, .zip|
-Nintendo DS|_**Libretro**_: DeSmuME, DeSmuME 2015, melonDS _**Standalone**_: Drastic, melonDS, noods|`.nds`, .zip|_**Required for MelonDS or DeSmuME:**_ nds_bios_arm7.bin, nds_bios_arm9.bin, bios7.bin, bios9.bin|
+Nintendo DS|_**Libretro**_: DeSmuME, DeSmuME 2015, melonDS _**Standalone**_: Drastic, DeeS, melonDS, noods|`.nds`, .zip|_**Required for MelonDS or DeSmuME:**_ nds_bios_arm7.bin, nds_bios_arm9.bin, bios7.bin, bios9.bin|
 Nintendo Entertainment System|_**Libretro**_: FCEUmm, Messen, Nestopia UE, QuickNES|`.nes`, `.zip`, .7z|
 Nintendo GameBoy Advance|_**Libretro**_: gpSP, mGBA, VBA Next, VBA-M _**Standalone**_: Pizza Boy GBA, MyBoy!|`.gba`, `.zip`, .7z|_**Optional:**_ gba_bios.bin
 Nintendo GameBoy|_**Libretro**_: Gambatte, Gearboy, mGBA, TGB Dual, VBA-M|`.gb`, .gbc, .dmg, `.zip`, .7z|_**Optional:**_ gb_bios.bin, sgb_bios.bin
