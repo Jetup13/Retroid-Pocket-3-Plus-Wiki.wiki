@@ -6,124 +6,635 @@ This is just simply a list of systems, emulators available, rom formats, and bio
 * Libretro = RetroArch
 * This doesn't take into account if the emulator works on the Retroid Pocket 3 Plus
 * Some BIOS are optional 
-* This list is not meant for the Retroid Launcher recommended file formats. But anything `highlighted` is supported by the Retroid Launcher
+* Some BIOS need to be in folders
+* Libretro BIOS need to be place in the `RetroArch\system` folder
+* Anything `highlighted` in the `Format` field is supported by the Retroid Launcher
 
-System|Emulator|Rom format|BIOS|
-:-----|:-------|:---------|:---|
-3DO Interactive Multiplayer|_**Libretro**_: Opera|.iso, .chd, .bin/.cue|_**Required:**_ panafz1.bin, panafz10.bin, panafz10-norsa.bin, panafz10e-anvil.bin, panafz10e-anvil-norsa.bin, panafz1j.bin, panafz1j-norsa.bin, goldstar.bin, sanyotry.bin, 3do_arcade_saot.bin
-Amstrad CPC|_**Libretro**_: Caprice32 _**Standalone**_: andcpc, CPCDroid, Droid-CPC|.cpc, .dsk, .zip, .7z|
-Arcade|_**Libretro**_: Final Burn Neo, Final Burn Alpha, Flycast, MAME-current, MAME 2000, MAME 2003 Midway, MAME 2003, MAME 2010|`.zip`|_**Various Required**_ 
-Arduboy|_**Libretro**_: arduous|.hex|
-Atari 2600|_**Libretro**_: Stella, Stella 2014|.a26, .bin, .zip, .7z|
-Atari 5200|_**Libretro**_: a5200, Atari800|.a52, .bin, .zip, .7z|_**Required:**_ 5200.rom, ATARIBAS.ROM
-Atari 7800|_**Libretro**_: ProSystem|.a78, .zip|_**Required:**_ 7800 BIOS (U).rom
-Atari Jaguar|_**Libretro**_: Virtual Jaguar| .j64, .jag, .rom, .abs, .cof, .bin, .prg|
-Atari Lynx|_**Libretro**_: Beetle Lynx, Handy|.7z, `.lnx`, `.zip`|_**Required:**_ lynxboot.img
-Atari ST/STE/TT/Falcon|_**Libretro**_: Hatari|.st, .msa, .stx, .dim, .ipf, .zip|_**Required:**_ tos.img
-Bandai WonderSwan|_**Libretro**_: Beetle Cygne|`.ws`, .pc2, `.zip`, .7z|
-Bandai WonderSwan Color|_**Libretro**_: Beetle Cygne|`.ws2`, .pc2, `.zip`, .7z|
-Chai Love|_**Libretro**_: Chai Love|.chai, .chailove|
-CHIP-8/S-CHIP/XO-CHIP|_**Libretro**_: JAXE|.ch8, .sc8, .xo8|
-Coleco Vision|_**Libretro**_: blueMSX, Gearcoleco|.rom, .ri, .mx1, .mx2, .col, .dsk, .cas, .sg, .sc, .m3u, .zip, .7z|_**Required:**_ coleco.rom, [blueMSX](http://bluemsx.msxblue.com/download.html)
-Commodore Amiga|_**Libretro**_: PUAE 2021, PUAE|.adf, .hdf, .lha, .zip|_**Required:**_ kick33180.A500, kick34005.A500, kick40068.A1200
-Commodore Amiga CD32|_**Libretro**_: PUAE 2021, PUAE|.cue, .ccd, .chd, .lha, .nrg, .mds, .iso. .m3u|_**Required:**_ kick34005.A500, kick40063.A600, kick40068.A1200
-Commodore C128|_**Libretro**_: VICE x128|.d64, .d71, .d80, .d81, .d82, .g64, .g41, .x64, .t64, .tap, .prg, .p00, .crt, .bin, .zip, .gz, .d6z, .d7z, .d8z, .g6z, .g4z, .x6z, .cmd, .m3u, .vsf, .nib, .nbz|_**Required:**_ JiffyDOS_C128.bin, JiffyDOS_C64.bin, JiffyDOS_1541-II.bin, JiffyDOS_1571_repl310654.bin, JiffyDOS_1581.bin
-Commodore C64|_**Libretro**_: Frodo, VICE x64 fast, VICE x64sc accurate|.d64, .zip, .7z, .t64, .crt, .prg, .nib, .tap|
-Commodore C64 SuperCPU|_**Libretro**_: VICE xscpu64|.d64, d71, d80, d81, d82, g64, g41, x64, t64, tap, prg, p00, crt, bin, zip, gz, d6z, d7z, d8z, g6z, g4z, x6z, cmd, m3u, vfl, vsf, nib, nbz, d2m, d4m|_**Required:**_ JiffyDOS_C64.bin, JiffyDOS_1541-II.bin, JiffyDOS_1571_repl310654.bin, JiffyDOS_1581.bin
-Commodore CBM-II 5x0|_**Libretro**_: VICE xcbm5x0|.d64, d71, d80, d81, d82, g64, g41, x64, t64, tap, prg, p00, crt, bin, zip, gz, d6z, d7z, d8z, g6z, g4z, x6z, cmd, m3u, vfl, vsf, nib, nbz, d2m, d4m|
-Commodore CBM-II 6x0/7x0|_**Libretro**_: VICE xcbm2|.d64, d71, d80, d81, d82, g64, g41, x64, t64, tap, prg, p00, crt, bin, zip, gz, d6z, d7z, d8z, g6z, g4z, x6z, cmd, m3u, vfl, vsf, nib, nbz, d2m, d4m|
-Commodore PET|_**Libretro**_: VICE xpet|.d64, .zip, .7z, .t64, .crt, .prg, .nib, .tap|
-Commodore PLUS/4|_**Libretro**_: xplus4|.d64, d71, d80, d81, d82, g64, g41, x64, t64, tap, prg, p00, crt, bin, zip, gz, d6z, d7z, d8z, g6z, g4z, x6z, cmd, m3u, vfl, vsf, nib, nbz, d2m, d4m|
-Commodore VICE-20|_**Libretro**_: VICE xvic|.d64, .zip, .7z, .t64, .crt, .prg, .nib, .tap|
-Doom|_**Libretro**_: PRBoom|.wad, .iwad, .pwad|
-DOS|_**Libretro**_: DOSBox-core, DOSBox-Pure, DOSBox-SVN _**Standalone**_: DosBox Turbo, AnDOSBox, Magic Dosbox, aDOSBox|.dosz, .exe, .com, .img, .m3u, .bat, .conf, .cue, .zip|
-Fairchild ChannelIF|_**Libretro**_: FreeChaF|.bin, .rom, .chf, .zip|_**Required:**_ sl31253.bin, sl31254.bin, sl90025.bin
-GCE Vectrex|_**Libretro**_: VecX|.vec, .zip, .7z
-Handheld Electronic|_**Libretro**_: GW|mgw|
-Java ME|_**Libretro**_: SquirrelJME|.jar, .sqc, .jam, .jad, .kjx|_**Required:**_ squirreljme.sqc
-LowRes NX|_**Libretro**_: LowRes NX|.nx|
-Lua Engine|_**Libretro**_: Lutro|.lutro, .love, .lua|
-Mac II|_**Libretro**_: minivmac|.dsk, .img, .zip, .hvf, .cmd|_**Required:**_ MacII.ROM
-Magnavox Odyssey 2|_**Libretro**_: O2EM|.bin|_**Required:**_ o2rom.bin, c52.bin, g7400.bin, jopac.bin
-Mattel Intellivision|_**Libretro**_: FreeIntv|.bin, .int, .zip, .7z|_**Required:**_ exec.bin, grom.bin
-Mega Duck/Cougar Boy|_**Libretro**_: SameDuck|.bin, .zip, .7z|
-MSX|_**Libretro**_: blueMSX, fMSX|.cas, .dsk, .mx1, .mx2, .rom, .zip, .7z|_**Required:**_ [blueMSX](http://bluemsx.msxblue.com/download.html)
-MSX2|_**Libretro**_: blueMSX, fMSX|.cas, .dsk, .mx1, .mx2, .rom, .zip, .7z|_**Required:**_ [blueMSX](http://bluemsx.msxblue.com/download.html)
-NEC PC Engine|_**Libretro**_: Beetle PCE Fast, Beetle SuperGrafx, PceEmu|`.pce`, .chd, `.zip`, .7z|
-NEC PC Engine CD|_**Libretro**_: Beetle PCE, Beetle PCE Fast, PceEmu|.pce, .ccd, .iso, .img, .chd, .cue|_**Required:**_ syscard3.pce _**Optional:**_ gexpress.pce, syscard1.pce, syscard2.pce
-NEC PC-8800|_**Libretro**_: QUASI88|.d88, .u88, .m3u|_**Required:**_ [bios](https://docs.libretro.com/library/quasi88/#bios)
-NEC PC-98|_**Libretro**_: Neko Project II Kai, Neko Project II|.d88, .fdi, .hdi, .zip|_**Required:**_ [bios](https://docs.libretro.com/library/neko_project_ii_kai/#bios)
-NEC PC-FX|_**Libretro**_: Beetle PC-FX|.chd, .zip, .cue, .ccd, .toc|_**Required:**_ pcfx.rom
-Nintendo 3DS|_**Standalone**_: Citra, Citra Enhanced, Citra MMJ|`.3ds`, .3dsx|
-Nintendo 64|_**Libretro**_: Mupen64Plus-Next GLES3, ParaLLEI _**Standalone**_: M64Plus FZ|`.z64`, `.n64`, .v64, .zip|
-Nintendo DS|_**Libretro**_: DeSmuME, DeSmuME 2015, melonDS _**Standalone**_: Drastic, DeeS, melonDS, noods|`.nds`, .zip|_**Required for MelonDS or DeSmuME:**_ nds_bios_arm7.bin, nds_bios_arm9.bin, bios7.bin, bios9.bin|
-Nintendo DSi|_**Libretro**_: melonDS _**Standalone**_: melonDS|.dsi, .nds, .zip, |_**Required for MelonDS:**_ bios7.bin, bios9.bin, firmware.bin, nand.bin, dsi_bios7.bin, dsi_bios9.bin, dsi_firmware.bin, dsi_nand.bin|
-Nintendo Entertainment System|_**Libretro**_: FCEUmm, Messen, Nestopia UE, QuickNES|`.nes`, `.zip`, .7z|
-Nintendo GameBoy Advance|_**Libretro**_: gpSP, mGBA, VBA Next, VBA-M _**Standalone**_: Pizza Boy GBA, MyBoy!|`.gba`, `.zip`, .7z|_**Optional:**_ gba_bios.bin
-Nintendo GameBoy|_**Libretro**_: Gambatte, Gearboy, mGBA, TGB Dual, VBA-M|`.gb`, .gbc, .dmg, `.zip`, .7z|_**Optional:**_ gb_bios.bin, sgb_bios.bin
-Nintendo GameBoy Color|_**Libretro**_: Gambatte, Gearboy, mGBA, TGB Dual, VBA-M|`.gbc`, .gb, .dmg, `.zip`, .7z|_**Optional:**_ gbc_bios.bin, sgb_bios.bin
-Nintendo Gamecube|_**Standalone**_: Dolphin, Dolphin MMJ, Dolphin MMJR|`.iso`, `.gcz`, .rvz, .nkit|
-Nintendo Pokemon Mini|_**Libretro**_: PokeMini|.min, .zip|_**Optional:**_ bios.min
-Nintendo SNES|_**Libretro**_: Beetle Supafraust, bsnes, bsnes-mercury (Balanced), bsnes-mercury (Performance), Snes9x 2002, Snes9x 2005, Snes9x 2005 Plus, Snes9x 2010 _**Standalone**_: Snes9x EX+, SuperRetro16, SNESDroid, MultiSneS16, EmuSNES XL|`.smc`, .sfc, `.zip`, .7z|
-Nintendo Virtual Boy|_**Libretro**_: Beetle VB|.vb, .vboy, `.zip`, .7z|
-Nintendo Wii|_**Standalone**_: Dolphin, Dolphin MMJ, Dolphin MMJR|`.iso`, .rvz, .nkit|
-Oberon RISC Emulator|_**Libretro**_: Oberon RISC Emulator|.dsk|
-Palm OS|_**Libretro**_: Mu|.prc, .pqa, .img, .pdb|_**Required:**_ palmos41-en-m515.rom
-Philips CDi|_**Libretro**_: SAME CDi|.chd, .iso|_**Required:**_ cdimono1.zip, cdimono2.zip, cdibios.zip
-Pico-8|_**Libretro**_:  Retro8 _**Standalone**_: P8 Player|.png, .p8
-RPG Maker 2000/2003|_**Libretro**_: EasyRPG _**Standalone**_: EasyRPG|.ldb, .zip, .easyrpg|
-RPG Maker XP/VX/VA/MV|_**Standalone**_: Neko RPGXP Player, Joiplay|various|
-Sammy Atomiswave|_**Libretro**_: Flycast _**Standalone**_: Redream|.chd, .ist, .bin, .zip|_**Required:**_ awbios.zip
-ScummVM|_**Libretro**_: ScummVM _**Standalone**_: ScummVM|.zip, .scummvm|
-Sega 32X|_**Libretro**_: PicoDrive|`.32x`, .7z, .bin, .md, .smd, `.zip`|
-Sega CD/Mega CD|_**Libretro**_: Genesis Plus GX, Genesis Plus GX Wide, PicoDrive|`.chd`, .bin/cue|_**Required:**_ bios_CD_U.bin, bios_CD_E.bin, bios_CD_J.bin
-Sega Dreamcast|_**Libretro**_: Flycast _**Standalone**_: Flycast, Redream, Reicast|`.chd`, .bin/.cue, .bin/.gdi, .bin/cdi|_**Required for Flycast:**_ dc_boot.bin, dc_flash.bin
-Sega Game Gear|_**Libretro**_: Gearsystem, Genesis Plus GX|`.gg`, .bin, `.zip`, .7z|_**Optional:**_ bios.gg
-Sega Genesis/MegaDrive|_**Libretro**_: Genesis Plus GX, Genesis Plus GX Wide, PicoDrive|`.md`, .68k, .mdx, .sgd, .smd, .gen, .bin, `.zip`, .7z|_**Optional:**_ bios_MD.bin
-Sega Master System|_**Libretro**_: Gearsystem, Genesis Plus GX, Genesis Plus GX Wide, PicoDrive|.7z, .bin, `.sms`, `.zip`|_**Optional:**_ bios_E.sms, bios_U.sms, bios_J.sms
-Sega Naomi|_**Libretro**_: Flycast _**Standalone**_: Flycast|.dat, .ist, .bin, .chd/.zip|_**Required:**_ naomi.zip, hod2bios.zip, f355dlx.zip, f355bios.zip, airlbios.zip
-Sega Naomi 2|_**Libretro**_: Flycast _**Standalone**_: Flycast|.chd/.zip|_**Required:**_ naomi2.zip
-Sega Saturn|_**Libretro**_: Beetle Saturn, YabSanshiro, Yabause _**Standalone**_: YabaSanshiro|`.chd`, .iso, .bin/.cue|_**Required for Beetle-Saturn:**_ sega_101.bin, mpr-17933.bin, mpr-18811-mx.ic1, mpr-19367-mx.ic1 _**Optional:**_ saturn_bios.bin
-Sega SG-1000|_**Libretro**_: Gearsystem, Genesis Plus GX, Genesis Plus GX Wide, blueMSX|.7z, .bin, .sg, .zip|_**Required:**_ [blueMSX](http://bluemsx.msxblue.com/download.html)
-Sega VMU|_**Libretro**_: VeMUlator|.vms, .bin|
-Sharp X1|_**Libretro**_: X Millennium|.dx1, .zip, .2d, .2hd, .tfd, .d88, .88d, .hdm, .xdf, .dup, .cmd|_**Required:**_ IPLROM.X1, IPLROM.X1T
-Sharp X68000|_**Libretro**_: PX68k|.dim, .m3u|_**Required:**_ iplrom.dat, cgrom.dat, iplrom30.dat, iplromco.dat, iplromxv.dat
-Sinclair ZX 81|_**Libretro**_: EightyOne|.p, .tzx, .zip|
-Sinclair ZX Spectrum|_**Libretro**_: Fuse|.sna, .szx, .z80, .tap, .tzx, .gz, .udi, .mgt, .img, .trd, .scl, .dsk|
-SNK Neo Geo CD|_**Libretro**_: Final Burn Neo, NeoCD|.cue, .chd|_**Required:**_ neocd_f.rom, neocd_sf.rom, front-sp1.bin, neocd_t.rom, neocd_st.rom, top-sp1.bin, neocd_z.rom, neocd_sz.rom, neocd.bin, ng-lo.rom, 000-lo.lo, uni-bioscd.rom, neocd.zip
-SNK Neo Geo Pocket|_**Libretro**_: Beetle NeoPop, RACE|.ngp, .ngc, .zip, .7z|
-Sony PlayStation|_**Libretro**_: DuckStation, PCSX-ReArmed, SwanStation _**Standalone**_: Avocado, DuckStation,  ePSXe, FPse, XEBRA |`.chd`, `.pbp`, .bin/.cue, .m3u|_**Required:**_ scph5500.bin, scph5501.bin, scph5502.bin, psxonpsp660.bin
-Sony PlayStation 2|_**Standalone**_: AetherSX2|.iso, .chd, .bin/cue|_**Required:**_ Any 4MB PS2 bios in .bin format
-Sony PlayStation Portable|_**Libretro**_: PPSSPP _**Standalone**_: PPSSPP|`.iso`, .cso, .pbp|
-Thomson MO/TO|_**Libretro**_: Theodore|.fd, .sap, .k7, .m7, .m5, .rom|
-TIC-80|_**Libretro**_: TIC-80|.tic|
-Uzebox|_**Libretro**_: Uzem|.uze|
-VaporSpec|_**Libretro**_: VaporSpec|.vaporbin|
-WASM-4|_**Libretro**_: WASM4|.wasm|
-Watara Supervision|_**Libretro**_: Potator|.bin, .sv|
-Wolfenstein 3D|_**Libretro**_: ECWolf|.wl6, .n3d, .sod, .sdm, .wl1, .pk3, .exe|_**Required:**_ ecwolf.pk3
+## 3DO Interactive Multiplayer
+Category|Information
+:-------|:----------
+Libretro Cores| Opera
+Format|.iso, .chd, .bin/.cue
+Required BIOS| panafz1.bin, panafz10.bin, panafz10-norsa.bin, panafz10e-anvil.bin, panafz10e-anvil-norsa.bin, panafz1j.bin, panafz1j-norsa.bin, goldstar.bin, sanyotry.bin, 3do_arcade_saot.bin
 
-# BIOS folders (RetroArch)
+## Amstrad CPC
+Category|Information
+:-------|:----------
+Libretro Cores| Caprice32 
+Standalone Emulators| andcpc, CPCDroid, Droid-CPC
+Format|.cpc, .dsk, .zip, .7z|
 
-Some RetroArch cores need bios in folders to be read
+## Arcade
+Category|Information
+:-------|:----------
+Libretro Cores| Final Burn Neo, Final Burn Alpha, Flycast, MAME-current, MAME 2000, MAME 2003 Midway, MAME 2003, MAME 2010
+Format|`.zip`
+BIOS Folder Name (Final Burn)|`fbneo\`, `fbneo\cheats\`, `fbneo\samples\`
+BIOS Folder Name (MAME)|`mame2003-plus\samples\`
+Required BIOS|bubsys.zip, cchip.zip, channelf.zip, coleco.zip, decocass.zip, fdsbios.zip, isgsm.zip, midssio.zip, msx.zip, namcoc69.zip, namcoc70.zip, namcoc75.zip, neocdz.zip, neogeo.zip, ngp.zip, nmk004.zip, pgm.zip, skns.zip, spec128.zip, spec128k.zip, spec48k.zip, spectrum.zip, ym2608.zip
 
-* Place your BIOS into `RetroArch\system\`
+## Arduboy
+Category|Information
+:-------|:----------
+Libretro Cores| arduous
+Format|.hex|
 
-Core|Folder Name|Files|
-:-----|:-----|:---|
-BlueMSX (Various)|`Databases\`, `Machines\`|Various
-Final Burn Neo (Arcade)|`fbneo\`|`cheats\`, `samples\`, bubsys.zip, cchip.zip, channelf.zip, coleco.zip, decocass.zip, fdsbios.zip, isgsm.zip, midssio.zip, msx.zip, namcoc69.zip, namcoc70.zip, namcoc75.zip, neocdz.zip, neogeo.zip, ngp.zip, nmk004.zip, pgm.zip, skns.zip, spec128.zip, spec128k.zip, spec48k.zip, spectrum.zip, ym2608.zip
-Flycast (Atomiswave)|`dc\`|awbios.zip
-Flycast (Sega Dreamcast)|`dc\`|dc_boot.bin, dc_flash.bin
-Flycast (Sega Naomi)|`dc\`|naomi.zip
-Fuse (Sinclair ZX 81)|`fuse\`|128p-0.rom, 128p-1.rom, trdos.rom, gluck.rom, 256s-0.rom, 256s-1.rom, 256s-2.rom, 256s-3.rom
-Mame 2003|`mame2003-plus\samples\`|Audio Samples
-Neko Project II/Kai (NEC PC-98)|`np2kai\`|font.bmp, FONT.ROM, bios.rom, itf.rom, sound.rom, bios9821.rom, d8000.rom, 2608_BD.WAV, 2608_SD.WAV, 2608_TOP.WAV, 2608_HH.WAV, 2608_TOM.WAV, 2608_RIM.WAV	
-NeoCD (NeoGeoCD)|`neocd\`|neocd_f.rom, neocd_sf.rom, front-sp1.bin, neocd_t.rom, neocd_st.rom, top-sp1.bin, neocd_z.rom, neocd_sz.rom, neocd.bin, ng-lo.rom, 000-lo.lo, uni-bioscd.rom, neocd.zip
-Quasi88 (NEC PC-88)|`quasi88\`|DISK.ROM, FONT.ROM, n88.rom, n88_0.rom, n88_1.rom, n88_2.rom, n88_3.rom, n88jisho.rom, n88knj1.rom, n88knj2.rom, n88n.rom, n88sub.rom
-PX68k (Sharp X68000)|`keropi\`|iplrom.dat, cgrom.dat, iplrom30.dat, iplromco.dat, iplromxv.dat
-Same CDI (Philips CDi)|`same_cdi\bios\`|cdimono1.zip, cdimono1.zip, cdimono2.zip
-X Millennium (Sharp X1)|`xmil\`|IPLROM.X1, IPLROM.X1T
+## Atari 2600
+Category|Information
+:-------|:----------
+Libretro Cores| Stella, Stella 2014
+Format|.a26, .bin, .zip, .7z|
+
+## Atari 5200
+Category|Information
+:-------|:----------
+Libretro Cores| a5200, Atari800
+Format|.a52, .bin, .zip, .7z
+Required BIOS| 5200.rom, ATARIBAS.ROM
+
+## Atari 7800
+Category|Information
+:-------|:----------
+Libretro Cores| ProSystem
+Format|.a78, .zip
+Required BIOS| 7800 BIOS (U).rom
+
+## Atari Jaguar
+Category|Information
+:-------|:----------
+Libretro Cores| Virtual Jaguar
+Required BIOS|.j64, .jag, .rom, .abs, .cof, .bin, .prg|
+
+## Atari Lynx
+Category|Information
+:-------|:----------
+Libretro Cores| Beetle Lynx, Handy
+Format|.7z, `.lnx`, `.zip`
+Required BIOS| lynxboot.img
+
+## Atari ST/STE/TT/Falcon
+Category|Information
+:-------|:----------
+Libretro Cores| Hatari
+Format|.st, .msa, .stx, .dim, .ipf, .zip
+Required BIOS| tos.img
+
+## Bandai WonderSwan
+Category|Information
+:-------|:----------
+Libretro Cores| Beetle Cygne
+Format|`.ws`, .pc2, `.zip`, .7z|
+
+## Bandai WonderSwan Color
+Category|Information
+:-------|:----------
+Libretro Cores| Beetle Cygne
+Format|`.ws2`, .pc2, `.zip`, .7z|
+
+## Chai Love
+Category|Information
+:-------|:----------
+Libretro Cores| Chai Love
+Format|.chai, .chailove|
+
+## CHIP-8/S-CHIP/XO-CHIP
+Category|Information
+:-------|:----------
+Libretro Cores| JAXE
+Format|.ch8, .sc8, .xo8|
+
+## Coleco Vision
+Category|Information
+:-------|:----------
+Libretro Cores| blueMSX, Gearcoleco
+Format|.rom, .ri, .mx1, .mx2, .col, .dsk, .cas, .sg, .sc, .m3u, .zip, .7z
+BIOS Folder Name|`Databases\`, `Machines\`
+Required BIOS| coleco.rom, [blueMSX](http://bluemsx.msxblue.com/download.html)
+
+## Commodore Amiga
+Category|Information
+:-------|:----------
+Libretro Cores| PUAE 2021, PUAE
+Format|.adf, .hdf, .lha, .zip
+Required BIOS| kick33180.A500, kick34005.A500, kick40068.A1200
+
+## Commodore Amiga CD32
+Category|Information
+:-------|:----------
+Libretro Cores| PUAE 2021, PUAE
+Format|.cue, .ccd, .chd, .lha, .nrg, .mds, .iso. .m3u
+Required BIOS| kick34005.A500, kick40063.A600, kick40068.A1200
+
+## Commodore C128
+Category|Information
+:-------|:----------
+Libretro Cores| VICE x128
+Format|.d64, .d71, .d80, .d81, .d82, .g64, .g41, .x64, .t64, .tap, .prg, .p00, .crt, .bin, .zip, .gz, .d6z, .d7z, .d8z, .g6z, .g4z, .x6z, .cmd, .m3u, .vsf, .nib, .nbz
+Required BIOS| JiffyDOS_C128.bin, JiffyDOS_C64.bin, JiffyDOS_1541-II.bin, JiffyDOS_1571_repl310654.bin, JiffyDOS_1581.bin
+
+## Commodore C64
+Category|Information
+:-------|:----------
+Libretro Cores| Frodo, VICE x64 fast, VICE x64sc accurate
+Format|.d64, .zip, .7z, .t64, .crt, .prg, .nib, .tap|
+
+## Commodore C64 SuperCPU
+Category|Information
+:-------|:----------
+Libretro Cores| VICE xscpu64
+Format|.d64, d71, d80, d81, d82, g64, g41, x64, t64, tap, prg, p00, crt, bin, zip, gz, d6z, d7z, d8z, g6z, g4z, x6z, cmd, m3u, vfl, vsf, nib, nbz, d2m, d4m
+Required BIOS| JiffyDOS_C64.bin, JiffyDOS_1541-II.bin, JiffyDOS_1571_repl310654.bin, JiffyDOS_1581.bin
+
+## Commodore CBM-II 5x0
+Category|Information
+:-------|:----------
+Libretro Cores| VICE xcbm5x0
+Format|.d64, d71, d80, d81, d82, g64, g41, x64, t64, tap, prg, p00, crt, bin, zip, gz, d6z, d7z, d8z, g6z, g4z, x6z, cmd, m3u, vfl, vsf, nib, nbz, d2m, d4m|
+
+## Commodore CBM-II 6x0/7x0
+Category|Information
+:-------|:----------
+Libretro Cores| VICE xcbm2
+Format|.d64, d71, d80, d81, d82, g64, g41, x64, t64, tap, prg, p00, crt, bin, zip, gz, d6z, d7z, d8z, g6z, g4z, x6z, cmd, m3u, vfl, vsf, nib, nbz, d2m, d4m|
+
+## Commodore PET
+Category|Information
+:-------|:----------
+Libretro Cores| VICE xpet
+Format|.d64, .zip, .7z, .t64, .crt, .prg, .nib, .tap|
+
+## Commodore PLUS/4
+Category|Information
+:-------|:----------
+Libretro Cores| xplus4
+Format|.d64, d71, d80, d81, d82, g64, g41, x64, t64, tap, prg, p00, crt, bin, zip, gz, d6z, d7z, d8z, g6z, g4z, x6z, cmd, m3u, vfl, vsf, nib, nbz, d2m, d4m|
+
+## Commodore VICE-20
+Category|Information
+:-------|:----------
+Libretro Cores| VICE xvic
+Format|.d64, .zip, .7z, .t64, .crt, .prg, .nib, .tap|
+
+## Doom
+Category|Information
+:-------|:----------
+Libretro Cores| PRBoom
+Format|.wad, .iwad, .pwad|
+
+## DOS
+Category|Information
+:-------|:----------
+Libretro Cores| DOSBox-core, DOSBox-Pure, DOSBox-SVN 
+Standalone Emulators| DosBox Turbo, AnDOSBox, Magic Dosbox, aDOSBox
+Format|.dosz, .exe, .com, .img, .m3u, .bat, .conf, .cue, .zip|
+
+## Fairchild ChannelIF
+Category|Information
+:-------|:----------
+Libretro Cores| FreeChaFFormat|.bin, .rom, .chf, .zip
+Required BIOS| sl31253.bin, sl31254.bin, sl90025.bin
+
+## GCE Vectrex
+Category|Information
+:-------|:----------
+Libretro Cores| VecX
+Format|.vec, .zip, .7z
+
+## Handheld Electronic
+Category|Information
+:-------|:----------
+Libretro Cores| GW
+Format|.mgw|
+
+## Java ME
+Category|Information
+:-------|:----------
+Libretro Cores| SquirrelJMEFormat|.jar, .sqc, .jam, .jad, .kjx
+Required BIOS| squirreljme.sqc
+
+## LowRes NX
+Category|Information
+:-------|:----------
+Libretro Cores| LowRes NX
+Format|.nx|
+
+## Lua Engine
+Category|Information
+:-------|:----------
+Libretro Cores| Lutro
+Format|.lutro, .love, .lua|
+
+## Mac II
+Category|Information
+:-------|:----------
+Libretro Cores| minivmac
+Format|.dsk, .img, .zip, .hvf, .cmd
+Required BIOS| MacII.ROM
+
+## Magnavox Odyssey 2
+Category|Information
+:-------|:----------
+Libretro Cores| O2EM
+Format|.bin
+Required BIOS| o2rom.bin, c52.bin, g7400.bin, jopac.bin
+
+## Mattel Intellivision
+Category|Information
+:-------|:----------
+Libretro Cores| FreeIntv
+Format|.bin, .int, .zip, .7z
+Required BIOS| exec.bin, grom.bin
+
+## Mega Duck/Cougar Boy
+Category|Information
+:-------|:----------
+Libretro Cores| SameDuck
+Format|.bin, .zip, .7z|
+
+## MSX
+Category|Information
+:-------|:----------
+Libretro Cores| blueMSX, fMSX
+Format|.cas, .dsk, .mx1, .mx2, .rom, .zip, .7z
+BIOS Folder Name|`Databases\`, `Machines\`
+Required BIOS| [blueMSX](http://bluemsx.msxblue.com/download.html)
+
+## MSX2
+Category|Information
+:-------|:----------
+Libretro Cores| blueMSX, fMSX
+Format|.cas, .dsk, .mx1, .mx2, .rom, .zip, .7z
+BIOS Folder Name|`Databases\`, `Machines\`
+Required BIOS| [blueMSX](http://bluemsx.msxblue.com/download.html)
+
+## NEC PC Engine
+Category|Information
+:-------|:----------
+Libretro Cores| Beetle PCE Fast, Beetle SuperGrafx, PceEmu
+Format|`.pce`, .chd, `.zip`, .7z|
+
+## NEC PC Engine CD
+Category|Information
+:-------|:----------
+Libretro Cores| Beetle PCE, Beetle PCE Fast, PceEmu
+Format|.pce, .ccd, .iso, .img, .chd, .cue
+Required BIOS| syscard3.pce _**Optional:**_ gexpress.pce, syscard1.pce, syscard2.pce
+
+## NEC PC-8800
+Category|Information
+:-------|:----------
+Libretro Cores| QUASI88
+Format|.d88, .u88, .m3u
+BIOS Folder Name|`quasi88\`
+Required BIOS| DISK.ROM, FONT.ROM, n88.rom, n88_0.rom, n88_1.rom, n88_2.rom, n88_3.rom, n88jisho.rom, n88knj1.rom, n88knj2.rom, n88n.rom, n88sub.rom
+
+## NEC PC-98
+Category|Information
+:-------|:----------
+Libretro Cores| Neko Project II Kai, Neko Project IIFormat|.d88, .fdi, .hdi, .zip
+BIOS Folder Name|`np2kai\`
+Required BIOS| font.bmp, FONT.ROM, bios.rom, itf.rom, sound.rom, bios9821.rom, d8000.rom, 2608_BD.WAV, 2608_SD.WAV, 2608_TOP.WAV, 2608_HH.WAV, 2608_TOM.WAV, 2608_RIM.WAV
+
+## NEC PC-FX
+Category|Information
+:-------|:----------
+Libretro Cores| Beetle PC-FXFormat|.chd, .zip, .cue, .ccd, .toc
+Required BIOS| pcfx.rom
+
+## Nintendo 3DS
+Category|Information
+:-------|:----------
+|Standalone Emulators| Citra, Citra Enhanced, Citra MMJ
+Format|`.3ds`, .3dsx|
+
+## Nintendo 64
+Category|Information
+:-------|:----------
+Libretro Cores| Mupen64Plus-Next GLES3, ParaLLEI 
+Standalone Emulators| M64Plus FZ
+Format|`.z64`, `.n64`, .v64, .zip|
+
+## Nintendo DS
+Category|Information
+:-------|:----------
+Libretro Cores| DeSmuME, DeSmuME 2015, melonDS 
+Standalone Emulators| Drastic, DeeS, melonDS, noods
+Format|`.nds`, .zip
+Required BIOS|_**Required for MelonDS or DeSmuME:**_ nds_bios_arm7.bin, nds_bios_arm9.bin, bios7.bin, bios9.bin|
+
+## Nintendo DSi
+Category|Information
+:-------|:----------
+Libretro Cores| melonDS 
+Standalone Emulators| melonDS
+Format|.dsi, .nds, .zip
+Required BIOS|bios7.bin, bios9.bin, firmware.bin, nand.bin, dsi_bios7.bin, dsi_bios9.bin, dsi_firmware.bin, dsi_nand.bin|
+
+## Nintendo Entertainment System
+Category|Information
+:-------|:----------
+Libretro Cores| FCEUmm, Messen, Nestopia UE, QuickNES
+Format|`.nes`, `.zip`, .7z|
+
+## Nintendo GameBoy Advance
+Category|Information
+:-------|:----------
+Libretro Cores| gpSP, mGBA, VBA Next, VBA-M 
+Standalone Emulators| Pizza Boy GBA, MyBoy!
+Format|`.gba`, `.zip`, .7z
+Optional BIOS| gba_bios.bin
+
+## Nintendo GameBoy
+Category|Information
+:-------|:----------
+Libretro Cores| Gambatte, Gearboy, mGBA, TGB Dual, VBA-M
+Format|`.gb`, .gbc, .dmg, `.zip`, .7z
+Optional BIOS| gb_bios.bin, sgb_bios.bin
+
+## Nintendo GameBoy Color
+Category|Information
+:-------|:----------
+Libretro Cores| Gambatte, Gearboy, mGBA, TGB Dual, VBA-M
+Format|`.gbc`, .gb, .dmg, `.zip`, .7z
+Optional BIOS| gbc_bios.bin, sgb_bios.bin
+
+## Nintendo Gamecube
+Category|Information
+:-------|:----------
+Standalone Emulators| Dolphin, Dolphin MMJ, Dolphin MMJR
+Format|`.iso`, `.gcz`, .rvz, .nkit|
+
+## Nintendo Pokemon Mini
+Category|Information
+:-------|:----------
+Libretro Cores| PokeMini
+Format|.min, .zip
+Optional BIOS| bios.min
+
+## Nintendo SNES
+Category|Information
+:-------|:----------
+Libretro Cores| Beetle Supafraust, bsnes, bsnes-mercury (Balanced), bsnes-mercury (Performance), Snes9x 2002, Snes9x 2005, Snes9x 2005 Plus, Snes9x 2010 
+Standalone Emulators| Snes9x EX+, SuperRetro16, SNESDroid, MultiSneS16, EmuSNES XL
+Format|`.smc`, .sfc, `.zip`, .7z|
+
+## Nintendo Virtual Boy
+Category|Information
+:-------|:----------
+Libretro Cores| Beetle VB
+Format|.vb, .vboy, `.zip`, .7z|
+
+## Nintendo Wii
+Category|Information
+:-------|:----------
+Standalone Emulators| Dolphin, Dolphin MMJ, Dolphin MMJR
+Format|`.iso`, .rvz, .nkit|
+
+## Oberon RISC Emulator
+Category|Information
+:-------|:----------
+Libretro Cores| Oberon RISC Emulator
+Format|.dsk|
+
+## Palm OS
+Category|Information
+:-------|:----------
+Libretro Cores| Mu
+Format|.prc, .pqa, .img, .pdb
+Required BIOS| palmos41-en-m515.rom
+
+## Philips CDi
+Category|Information
+:-------|:----------
+Libretro Cores| SAME CDi
+Format|.chd, .iso
+BIOS Folder Name|`same_cdi\bios\`
+Required BIOS| cdimono1.zip, cdimono2.zip, cdibios.zip
+
+## Pico-8
+Category|Information
+:-------|:----------
+Libretro Cores|  Retro8 
+Standalone Emulators| P8 Player
+Format|.png, .p8
+
+## RPG Maker 2000/2003
+Category|Information
+:-------|:----------
+Libretro Cores| EasyRPG
+Standalone Emulators| EasyRPG
+Format|.ldb, .zip, .easyrpg
+
+## RPG Maker XP/VX/VA/MV
+Category|Information
+:-------|:----------
+Standalone Emulators| Neko RPGXP Player, Joiplay
+Required BIOS|Various|
+
+## Sammy Atomiswave
+Category|Information
+:-------|:----------
+Libretro Cores| Flycast 
+Standalone Emulators| RedreamFormat|.chd, .ist, .bin, .zip
+BIOS Folder Name|`dc/`
+Required BIOS| awbios.zip
+
+## ScummVM
+Category|Information
+:-------|:----------
+Libretro Cores| ScummVM 
+Standalone Emulators| ScummVM
+Format|.zip, .scummvm|
+
+## Sega 32X
+Category|Information
+:-------|:----------
+Libretro Cores| PicoDrive
+Format|`.32x`, .7z, .bin, .md, .smd, `.zip`|
+
+## Sega CD/Mega CD
+Category|Information
+:-------|:----------
+Libretro Cores| Genesis Plus GX, Genesis Plus GX Wide, PicoDrive
+Format|`.chd`, .bin/cue
+Required BIOS| bios_CD_U.bin, bios_CD_E.bin, bios_CD_J.bin
+
+## Sega Dreamcast
+Category|Information
+:-------|:----------
+Libretro Cores| Flycast 
+Standalone Emulators| Flycast, Redream, Reicast
+Format|`.chd`, .bin/.cue, .bin/.gdi, .bin/cdi
+BIOS Folder Name|`dc/`
+Required BIOS|_**Required for Flycast:**_ dc_boot.bin, dc_flash.bin
+
+## Sega Game Gear
+Category|Information
+:-------|:----------
+Libretro Cores| Gearsystem, Genesis Plus GX
+Format|`.gg`, .bin, `.zip`, .7z
+Optional BIOS| bios.gg
+
+## Sega Genesis/MegaDrive
+Category|Information
+:-------|:----------
+Libretro Cores| Genesis Plus GX, Genesis Plus GX Wide, PicoDrive
+Format|`.md`, .68k, .mdx, .sgd, .smd, .gen, .bin, `.zip`, .7z
+Optional BIOS| bios_MD.bin
+
+## Sega Master System
+Category|Information
+:-------|:----------
+Libretro Cores| Gearsystem, Genesis Plus GX, Genesis Plus GX Wide, PicoDrive
+Format|.7z, .bin, `.sms`, `.zip`
+Optional BIOS| bios_E.sms, bios_U.sms, bios_J.sms
+
+## Sega Naomi
+Category|Information
+:-------|:----------
+Libretro Cores| Flycast 
+Standalone Emulators| Flycast
+Format|.dat, .ist, .bin, .chd/.zip
+BIOS Folder Name|`dc/`
+Required BIOS| naomi.zip, hod2bios.zip, f355dlx.zip, f355bios.zip, airlbios.zip
+
+## Sega Naomi 2
+Category|Information
+:-------|:----------
+Libretro Cores| Flycast 
+Standalone Emulators| Flycast
+Format|.chd/.zip
+BIOS Folder Name|`dc/`
+Required BIOS| naomi2.zip
+
+## Sega Saturn
+Category|Information
+:-------|:----------
+Libretro Cores| Beetle Saturn, YabSanshiro, Yabause 
+Standalone Emulators| YabaSanshiro
+Format|`.chd`, .iso, .bin/.cue
+Required BIOS|_**Required for Beetle-Saturn:**_ sega_101.bin, mpr-17933.bin, mpr-18811-mx.ic1, mpr-19367-mx.ic1 _**Optional:**_ saturn_bios.bin
+
+## Sega SG-1000
+Category|Information
+:-------|:----------
+Libretro Cores| Gearsystem, Genesis Plus GX, Genesis Plus GX Wide, blueMSX
+Format|.7z, .bin, .sg, .zip
+BIOS Folder Name|`Databases\`, `Machines\`
+Required BIOS| [blueMSX](http://bluemsx.msxblue.com/download.html)
+
+## Sega VMU
+Category|Information
+:-------|:----------
+Libretro Cores| VeMUlator
+Format|.vms, .bin|
+
+## Sharp X1
+Category|Information
+:-------|:----------
+Libretro Cores| X Millennium
+Format|.dx1, .zip, .2d, .2hd, .tfd, .d88, .88d, .hdm, .xdf, .dup, .cmd
+BIOS Folder Name|`xmil\`
+Required BIOS| IPLROM.X1, IPLROM.X1T
+
+## Sharp X68000
+Category|Information
+:-------|:----------
+Libretro Cores| PX68k
+Format|.dim, .m3u
+BIOS Folder Name|`keropi\`
+Required BIOS| iplrom.dat, cgrom.dat, iplrom30.dat, iplromco.dat, iplromxv.dat
+
+## Sinclair ZX 81
+Category|Information
+:-------|:----------
+Libretro Cores| EightyOne
+Format|.p, .tzx, .zip|
+
+## Sinclair ZX Spectrum
+Category|Information
+:-------|:----------
+Libretro Cores| Fuse
+Format|.sna, .szx, .z80, .tap, .tzx, .gz, .udi, .mgt, .img, .trd, .scl, .dsk|
+
+## SNK Neo Geo CD
+Category|Information
+:-------|:----------
+Libretro Cores| Final Burn Neo, NeoCD
+Format|.cue, .chd
+BIOS Folder Name|`neocd\`
+Required BIOS| neocd_f.rom, neocd_sf.rom, front-sp1.bin, neocd_t.rom, neocd_st.rom, top-sp1.bin, neocd_z.rom, neocd_sz.rom, neocd.bin, ng-lo.rom, 000-lo.lo, uni-bioscd.rom, neocd.zip
+
+## SNK Neo Geo Pocket
+Category|Information
+:-------|:----------
+Libretro Cores| Beetle NeoPop, RACE
+Format|.ngp, .ngc, .zip, .7z|
+
+## Sony PlayStation
+Category|Information
+:-------|:----------
+Libretro Cores| DuckStation, PCSX-ReArmed, SwanStation 
+Standalone Emulators| Avocado, DuckStation,  ePSXe, FPse, XEBRA
+Format|`.chd`, `.pbp`, .bin/.cue, .m3u
+Required BIOS| scph5500.bin, scph5501.bin, scph5502.bin, psxonpsp660.bin
+
+## Sony PlayStation 2
+Category|Information
+:-------|:----------
+Standalone Emulators| AetherSX2
+Format|.iso, .chd, .bin/cue
+Required BIOS| Any 4MB PS2 bios in .bin format
+
+## Sony PlayStation Portable
+Category|Information
+:-------|:----------
+Libretro Cores| PPSSPP 
+Standalone Emulators| PPSSPP
+Format|`.iso`, .cso, .pbp|
+
+## Thomson MO/TO
+Category|Information
+:-------|:----------
+Libretro Cores| Theodore
+Format|.fd, .sap, .k7, .m7, .m5, .rom|
+
+## TIC-80
+Category|Information
+:-------|:----------
+Libretro Cores| TIC-80
+Format|.tic|
+
+## Uzebox
+Category|Information
+:-------|:----------
+Libretro Cores| Uzem
+Format|.uze|
+
+## VaporSpec
+Category|Information
+:-------|:----------
+Libretro Cores| VaporSpec
+Format|.vaporbin|
+
+## WASM-4
+Category|Information
+:-------|:----------
+Libretro Cores| WASM4
+Format|.wasm|
+
+## Watara Supervision
+Category|Information
+:-------|:----------
+Libretro Cores| Potator
+Format|.bin, .sv|
+
+## Wolfenstein 3D
+Category|Information
+:-------|:----------
+Libretro Cores| ECWolf
+Format|.wl6, .n3d, .sod, .sdm, .wl1, .pk3, .exe
+Required BIOS| ecwolf.pk3
 
 # M3U Files
 
