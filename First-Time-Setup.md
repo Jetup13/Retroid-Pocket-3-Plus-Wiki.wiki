@@ -119,7 +119,7 @@ We will now go through installing apps:
 #### 3a. Auto Configured RetroArch Files
 
 <details>
-<summary>Setup Wizard Dropdown</summary>
+<summary>Auto Configure Setup Dropdown</summary>
 <br>
 
 * Requires computer to add file
