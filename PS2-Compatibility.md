@@ -91,6 +91,7 @@ OutRun 2006 - Coast 2 Coast|USA|🟧|Switch car view for better FPS. Has graphic
 PaRappa the Rapper|USA|🟧|Change EE Cycle Rate `50%` & EE Cycle Skip `Maximum`. Graphical errors, FPS dips, & timing but playable
 Psychonauts|USA|🟧|FPS drops as low as 15/30 during highly active scenes
 Radiata Stories|USA|🟥|Technically playable but has constant FPS drops for it to be enjoyable
+Raw Danger|USA|🟦|Change EE Cycle Rate `100%`, EE Cycle Skip `Normal`, Mutli-Threaded VU1 `On`, & Threaded Presentation `On`. Needs more testing
 Ridge Racer V|USA|🟥|Major slowdown
 Ring of Red|USA|🟩|
 Robot Alchemic Drive - RAD|USA|🟥|Major slowdown
