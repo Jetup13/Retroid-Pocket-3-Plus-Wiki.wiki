@@ -69,7 +69,7 @@ King of Fighters, The - Maximum Impact Regulation A|Japan|🟩|
 King of Fighters XI, The|USA|🟩|Graphic Settings > Hardware Download Mode > Accurate to fix menus
 Kingdom Hearts - Final Mix|USA|🟦|Minor graphical errors and some FPS drops. Graphic Settings > Hardware Download Mode > Accurate to fix some graphical errors
 Kingdom Hearts - Re-Chain of Memories|USA|🟦|FMV's are slow otherwise gameplay is perfect
-Klonoa 2 - Lunatea's Veil|USA|🟧|Change EE Cycle Rate `60%`, EE Cycle Skip `Moderate`, Normal Speed `120%`, & Threaded Presentation `On`. 
+Klonoa 2 - Lunatea's Veil|USA|🟧|Change EE Cycle Rate `60%`, EE Cycle Skip `Moderate`, Normal Speed `120%`, & Threaded Presentation `On`.
 Lego Racers 2|USA|🟥|Major graphical issues
 Legaia 2 - Duel Saga|USA|🟩|Has some FPS drops
 Lumines Plus|USA|🟩|
@@ -79,6 +79,7 @@ Midnight Club 3 - DUB Edition Remix|USA|🟧|Technically playable. FPS can drop 
 Midnight Club II|USA|🟦|Minor FPS drops and graphical issues but more than playable
 Mister Mosquito|USA|🟧|Graphical issues but more than playable.
 [Monster Hunter](https://youtu.be/BkOM0Z1cOkw)|USA|🟩|
+Motion Gravure Series - Megumi|Japan|🟩|Change EE Cycle Rate `50%` & & Threaded Presentation `On`. 
 Mortal Kombat - Deadly Alliance|USA|🟩|AetherSX2 reports FPS dips but I can't visually see them
 Naruto - Ultimate Ninja|USA|🟩|FMV is slow
 Need for Speed - Most Wanted - Black Edition|USA|🟥|Change EE Cycle Rate `50%` & EE Cycle Skip `Maximum`. Major slowdown
