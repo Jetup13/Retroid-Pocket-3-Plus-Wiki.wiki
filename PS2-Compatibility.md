@@ -6,6 +6,50 @@
 * All PS2 games tested were in CHD format, which might hurt performance in high data access areas such as FMV's
 * Check out the Google Doc from FruitLoops [here](https://docs.google.com/spreadsheets/d/1Vf7SIS7ecWa_J301h0mb2bxMWBMtKLvcpAFyaa5-LDc)
 
+<details>
+<summary>AetherSX2 Settings Dropdown</summary>
+<br>
+
+* Set to Fast Defaults
+* These are far from perfect and will need to be configured pre-game to your preference
+
+> App Settings
+
+Category|Setting Change|Note
+:-------|:-------------|:---|
+General|Fast Boot > On|
+||Show FPS > On|
+|||
+System|EE Cycle Rate (Underclocking) > 75% (-1)|
+||EE Cycle Skip (Underclocking) > Moderate Underclock (2)
+||Warn About Unsafe Settings > Off
+|||
+Graphics|GPU Renderer > Vulkan|
+||Aspect Ratio > Windscreen 16:9 or Standard 4:3
+||Enable Widescreen Patches > On|
+
+> **Controller Settings**
+
+Category|Setting Change|Note
+:-------|:-------------|:---|
+Touchscreen|Touchscreen Controller View > Single Analog Pad|Load game > Controller Settings > Add/Remove Buttons > Remove all buttons besides Pause Menu
+||Enable Game Vibration > On|
+|||
+Port 1|Perform Automatic Mapping|
+||Controller Type > DualShock 2|
+||Use Analog Sticks for D-Pad in Digital Mode > On|
+
+> **Settings to change per game**
+
+Setting|
+:---|
+System > EE Cycle Rate (Underclocking)|
+System > EE Cycle Skip (Underclocking)|
+Graphics > Hardware Download Mode|
+Graphics > Threaded Presentation|
+
+</details>
+
 Item|Note|
 :---:|:---|
 🟩|Playable with little to no issues (Game is enjoyable to play)
