@@ -195,7 +195,7 @@ WWF SmackDown! Just Bring It|USA|🟦|Some FPS dips when multiple wrestlers are 
 https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/${serial}.jpg
 ```
 
-> Jetup13s Custom Covers (Has just over 550 covers)
+> Jetup13s Custom Covers (Has just over 750 covers)
 
 ```
 https://raw.githubusercontent.com/Jetup13/CustomCovers/main/Sony%20-%20PlayStation%202/Named_Boxarts/${filetitle}.png
