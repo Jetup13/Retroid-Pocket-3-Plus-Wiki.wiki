@@ -67,6 +67,8 @@ Auto Modelista|USA|🟩|Few minor FPS drops here and there but nothing bad
 Baroque|USA|🟩|Turn off widescreen
 Battle Stadium D.O.N|Japan|🟩|FPS counter shows drops but it was unnoticeable from testing
 Bleach - Blade Battlers 2nd|Japan|🟥|Crashed for me right before battle
+Bleach - Erabareshi Tamashii|Japan|🟩|
+Blood+ - One Night Kiss|Japan|🟩|
 Blood Will Tell - Tezuka Osamu's Dororo|USA|🟥|Major slowdown
 Bombastic|USA|🟩|
 Breath of Fire - Dragon Quarter|USA|🟦|Few FPS dips & graphical issues but more than enjoyable
@@ -91,7 +93,9 @@ Evolution Skateboarding|USA|🟥|15~25 FPS
 Evolution Snowboarding|USA|🟥|25/60 FPS
 Extermination|USA|🟩|
 [Fatal Frame](https://youtu.be/w2fu7orRpq0)|USA|🟦|Settings > Graphic Settings > Hardware Download Mode > Accurate enables camera shots but hits performance.
+Fate/unlimited Codes|Japan|🟩|
 Final Fantasy X International|Japan|🟩|
+Fighting for One Piece|Japan|🟧|Slow here and there. Needs more testing.
 Front Mission 4|USA|🟩|
 Fullmetal Alchemist and the Broken Angel|USA|🟧|Hardcore slowdown during FMV
 Fu-un Shinsengumi|Japan|🟦|Slowdown during FMV and some scenes during opening. Needs more testing 
@@ -158,8 +162,9 @@ Sonic Heroes|USA|🟩|
 Soul Eater - Battle Resonance|Japan|🟩|
 Soulcalibur II|USA|🟥|Major slowdown
 Soulcalibur III|USA|🟥|Major slowdown
-Spiider-Man 2|USA|🟧|FPS can dip to 20/30 but it seems fine most of the time
+Spider-Man 2|USA|🟧|FPS can dip to 20/30 but it seems fine most of the time
 SSX 3|USA|🟩|
+SSX On Tour|USA|🟦|Can get slow/choppy
 SSX Tricky|USA|🟦|Can get slow/choppy
 Star Ocean - Till the End of Time|USA|🟥|Technically playable but has constant FPS drops for it to be enjoyable
 Street Fighter EX3|USA|🟧|Only runs good when there's two characters on screen
