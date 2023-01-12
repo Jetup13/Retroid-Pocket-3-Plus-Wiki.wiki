@@ -132,6 +132,7 @@ Mister Mosquito|USA|🟧|Graphical issues but more than playable.
 Motion Gravure Series - Megumi|Japan|🟩|Change EE Cycle Rate `50%` & & Threaded Presentation `On`. 
 Mortal Kombat - Deadly Alliance|USA|🟩|AetherSX2 reports FPS dips but I can't visually see them
 Naruto - Ultimate Ninja|USA|🟩|FMV is slow
+Naruto - Ultimate Ninja 2|USA|🟩|FMV is slow
 Need for Speed - Most Wanted - Black Edition|USA|🟥|Change EE Cycle Rate `50%` & EE Cycle Skip `Maximum`. Major slowdown
 Need for Speed - Underground|USA|🟥|Major slowdown
 Okage - Shadow King|USA|🟥|Major slowdown
