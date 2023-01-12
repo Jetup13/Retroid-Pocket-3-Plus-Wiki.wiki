@@ -121,6 +121,8 @@ Klonoa 2 - Lunatea's Veil|USA|🟧|Change EE Cycle Rate `60%`, EE Cycle Skip `Mo
 Lego Racers 2|USA|🟥|Major graphical issues
 Legaia 2 - Duel Saga|USA|🟩|Has some FPS drops
 Lumines Plus|USA|🟩|
+Melty Blood - Actress Again|Japan|🟩|
+Melty Blood - Act Cadenza|Japan|🟩|
 Metal Gear Solid 2 - Substance|USA|🟧|Technically playable. FPS can drop as low as 40. Device gets warm
 Midnight Club - Street Racing|USA|🟩|Loading screen can flash an image under.
 Midnight Club 3 - DUB Edition Remix|USA|🟧|Technically playable. FPS can drop to 15/30 at the most active of times. Needs more testing.
@@ -152,6 +154,7 @@ Samurai Western|USA|🟧|Graphic Settings > Hardware Download Mode > Accurate to
 Second Sight|USA|🟩|Graphic Settings > Hardware Download Mode > Accurate to fix graphical errors
 Sega Ages 2500 Series Vol. 27 - Panzer Dragoon|Japan|🟩|
 [Sengoku Basara X](https://youtu.be/F_wPzHIpWts)|Japan|🟩|Graphic Settings > Hardware Download Mode > Accurate to fix graphical errors
+Shaman King - Funbari Spirits|Japan|🟧|Game Fixes > Use Software Renderer for FMVs. Playable but can get choppy
 Shin Megami Tensei - Devil Summoner - Raidou Kuzunoha vs. the Soulless Army|USA|🟩|
 Shin Megami Tensei - Persona 4|USA|🟩|
 Silent Hill 2|USA|🟩|
