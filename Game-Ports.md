@@ -34,6 +34,19 @@ OpenMW|[Download](https://github.com/xyzz/openmw-android/releases)
 
 </details>
 
+## Nuclear Throne Mobile
+
+Requirements|Notes
+:-----------|:----
+Nuclear Throne Mobile|[Download](https://toncho.itch.io/nuclear-throne-mobile)
+
+<details>
+<summary>Nuclear Throne Mobile Install Steps</summary>
+
+* Download and install apk!
+
+</details>
+
 ## Re-Volt (RVGL)
 
 Requirements|Notes
