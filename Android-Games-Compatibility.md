@@ -35,6 +35,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [Nuclear Throne Mobile](https://toncho.itch.io/nuclear-throne-mobile)|🟩|Yes|[How-to install](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Game-Ports#nuclear-throne-mobile)
 [Oddworld Strangers Wrath](https://play.google.com/store/apps/details?id=com.oddworld.Stranger)|🟩|Yes|
 [Osu](https://github.com/ppy/osu/releases)|🟩|Yes/Touch|Make sure to set up controller
+[Real Racing 3](https://play.google.com/store/apps/details?id=com.ea.games.r3_row)|🟩|Yes|
 [Shadowgun Legends: Online FPS](https://play.google.com/store/apps/details?id=com.madfingergames.legends)|🟩|Yes|
 [Sonic 1](https://github.com/Rubberduckycooly/Sonic-1-2-2013-Decompilation/) - RSDKv4|🟩|Yes|[How-to install](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Game-Ports#sonic-1-rsdkv4)
 [Sonic 2](https://github.com/Rubberduckycooly/Sonic-1-2-2013-Decompilation/) - RSDKv4|🟩|Yes|[How-to install](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Game-Ports#sonic-2-rsdkv4)
@@ -42,6 +43,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [Sonic Mania](https://github.com/Rubberduckycooly/RSDKv5-Decompilation) - RSDKv5|🟩|Yes|[How-to install](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Game-Ports#sonic-mania-rsdkv5)
 [Star Wars Knights of the Old Republic](https://play.google.com/store/apps/details?id=com.aspyr.swkotor)|🟩|Yes
 [STEINS;GATE](https://play.google.com/store/apps/details?id=com.mages.steinsgate)|🟩|Touch|
+[Turnip Boy Commits Tax Evasion](https://play.google.com/store/apps/details?id=com.pid.turnipboy)|🟩|Yes
 [Re-Volt](https://re-volt.io/downloads/game) - RVGL|🟩|Yes|[How-to install](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Game-Ports#re-volt-rvgl)
 [Tomb Raider 1](https://play.google.com/store/apps/details?id=com.squareenix.tombraider1classic)|🟩|Yes|De-Listed
 [Tomb Raider 1](https://github.com/XProger/OpenLara) - OpenLara|🟩|Yes|[How-to install](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Game-Ports#tomb-raider-1-openlara)
