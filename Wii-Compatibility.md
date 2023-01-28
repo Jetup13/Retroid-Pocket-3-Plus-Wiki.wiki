@@ -57,6 +57,7 @@ Item|Note|
 
 Game Name|Region|Controller|Playable|Fixes/Notes
 :--------|:----:|:--------:|:-------:|:---------
+Bleach - Shattered Blade|USA|Wii+Nunchuck|🟩|
 Bleach - Versus Crusade|Japan|Classic|🟩|
 Earth Seeker|Japan|Classic|🟦|`Hacks > Texture Cache Accuracy > High` & `General > Emulated Clock Speed > 75% or Under`. FPS can drop during attacks
 Kamen Rider - Dragon Knight|USA|Classic|🟩|
