@@ -10,6 +10,7 @@ Item|Note|
 
 Game Name|Playable|Controller Support|Fixes/Notes|
 :--------|:------:|:-----------------:|:----------|
+[20 Minutes Till Dawn](https://play.google.com/store/apps/details?id=com.Flanne.MinutesTillDawn.roguelike.shooting.fr.gp)|🟩|Yes|
 [AM2R - Another Metroid 2 Remake](https://github.com/AM2R-Community-Developers/AM2RLauncher)|🟩|Yes|[How-to install](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Game-Ports#am2r---another-metroid-2-remake)
 [Asphalt 9 Legends](https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftA9HM)|🟩🟪|Yes|
 [Bard's Tale, The](https://play.google.com/store/apps/details?id=com.inxile.BardTale)|🟩|Yes|
@@ -17,6 +18,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [Chrono Trigger](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.chrono)|🟦|Yes|While game is open Recent Apps > Go back to game > Back button > No. That should fix black screen and no audio.
 [Fahrenheit - Indigo Prophecy](https://play.google.com/store/apps/details?id=com.aspyr.fahrenheit)|🟥||Fails to open.
 [Dead Cells](https://play.google.com/store/apps/details?id=com.playdigious.deadcells.mobile)|🟩|Yes|
+[Detention](https://play.google.com/store/apps/details?id=com.redcandlegames.detention)|🟩|Touch|
 [Disgaea 1 Complete](https://play.google.com/store/apps/details?id=jp.nippon1.disgaearefine)|🟩🟪|Yes|
 [Downstairs](https://toncho.itch.io/downstairs)|🟩|Yes|
 [Final Fantasy 8 Remastered](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFVIII)|🟩|Yes|
