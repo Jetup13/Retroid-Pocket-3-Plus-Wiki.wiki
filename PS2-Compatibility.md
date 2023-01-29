@@ -192,7 +192,8 @@ Wild Arms 5|USA|🟧|FPS drops while in battle to around 40~50. Device got warm.
 Winback - Covert Operations|USA|🟧|20/30 FPS needs more testing.
 WWE SmackDown! Here Comes the Pain|USA|🟦|Gameplay is great. Hardware Download Mode > Accurate to fix graphical errors but hits performance
 WWE SmackDown! Shut Your Mouth|USA|🟧|Normal Speed `120%` & Threaded Presentation `On` will get it at playable speeds. 
-WWF SmackDown! Just Bring It|USA|🟦|Some FPS dips when multiple wrestlers are spread out of the ring 
+WWF SmackDown! Just Bring It|USA|🟦|Some FPS dips when multiple wrestlers are spread out of the ring
+Yakuza|USA|🟩|Needs more testing
 
 # AetherSX2 Cover Art
 
