@@ -18,6 +18,22 @@ AM2R1.1.zip|md5 used:26256122e750d5a9a13f47d28e754f59
 
 </details>
 
+## Half-Life (Xash3D)
+
+Requirements|Notes
+:-----------|:----
+Half-Life|[Steam](https://store.steampowered.com/app/70/HalfLife/)
+Xash3D|[Download](https://github.com/FWGS/xash3d/releases)
+
+<details>
+<summary>Xash3D Install Steps</summary>
+
+* Create a folder called `xash` in your internal storage
+* Copy the `valve` folder from the Half-Life install to the `xash` folder
+* Install Xash3D apk > Follow the install steps > Enjoy! 
+
+</details>
+
 ## Morrowind (OpenMW)
 
 Requirements|Notes
