@@ -27,6 +27,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [Grand Theft Auto 3](https://play.google.com/store/apps/details?id=com.rockstar.gta3)|🟩|Yes|
 [Grand Theft Auto Vice City](https://play.google.com/store/apps/details?id=com.rockstargames.gtavc)|🟩|Yes|
 [Gunfire Reborn](https://play.google.com/store/apps/details?id=com.duoyihk.m2m1)|🟩|Yes|Enable controller support in options.
+[Half-Life](https://github.com/FWGS/xash3d/releases) - Xash3D|🟩|Yes|[How-to install](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Game-Ports#half-life-xash3d)
 [Her Story](https://play.google.com/store/apps/details?id=com.MrSamBarlow.HerStoryGame)|🟩🟪|Touch|
 [KING OF FIGHTERS, THE `97](https://play.google.com/store/apps/details?id=com.snkplaymore.android001)|🟩🟪|Yes|Analog diagonals don't work.
 [KING OF FIGHTERS, THE `98](https://play.google.com/store/apps/details?id=com.snkplaymore.android007)|🟩🟪|Yes|Analog diagonals don't work.
