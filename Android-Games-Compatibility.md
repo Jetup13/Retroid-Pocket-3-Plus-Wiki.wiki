@@ -48,4 +48,5 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [Re-Volt](https://re-volt.io/downloads/game) - RVGL|🟩|Yes|[How-to install](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Game-Ports#re-volt-rvgl)
 [Tomb Raider 1](https://play.google.com/store/apps/details?id=com.squareenix.tombraider1classic)|🟩|Yes|De-Listed
 [Tomb Raider 1](https://github.com/XProger/OpenLara) - OpenLara|🟩|Yes|[How-to install](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Game-Ports#tomb-raider-1-openlara)
-[Wreckfest](https://play.google.com/store/apps/details?id=com.hg.wreckfest)|🟦🟪|Yes|Turn off shadows, change graphics to balanced, and FPS to 60. 
+[Wreckfest](https://play.google.com/store/apps/details?id=com.hg.wreckfest)|🟦🟪|Yes|Turn off shadows, change graphics to balanced, and FPS to 60.
+[Ys Chronicles 1](https://play.google.com/store/apps/details?id=com.dotemu.ys1x)|🟩|Yes|Gesture bar stays on screen
