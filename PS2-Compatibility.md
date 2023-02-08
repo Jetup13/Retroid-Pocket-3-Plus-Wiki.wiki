@@ -101,6 +101,7 @@ Fullmetal Alchemist and the Broken Angel|USA|🟧|Hardcore slowdown during FMV
 Fu-un Shinsengumi|Japan|🟦|Slowdown during FMV and some scenes during opening. Needs more testing 
 Genji - Dawn of the Samurai|USA|🟧|Slowdown (40/60 fPS) in highly active scenes but playable
 Grandia II|USA|🟩|
+Grand Theft Auto - San Andreas|USA|🟦|Slowdown happens during more active scenes but still an enjoyable experience
 Grand Theft Auto - Vice City Stories|USA|🟧|Some slowdown (19/30) but playable
 Gran Turismo 4|PAL|🟥|Some maps seem fine but the game can dip to half speed or worse with multiple cars on screen.
 Indigo Prophecy|USA|🟩|
@@ -176,6 +177,7 @@ Stretch Panic|USA|🟧|FPS can drop as low as 43/60
 Suffering, The|USA|🟩|
 Super Bust-A-Move|USA|🟩|
 Super Dragon Ball Z|USA|🟦|Some FPS dips but was playable during testing
+Tekken Tag Tournament|USA|🟥|FPS can go as low as 20/60
 Thing, The|USA|🟩|
 TimeSplitters 2|USA|🟩|
 Tokyo Xtreme Racer - Drift|USA|🟥|Can drop as low as 35/60 during races.
@@ -183,6 +185,7 @@ Tokyo Xtreme Racer - Zero|USA|🟧|Settings > Graphic Settings > Hardware Downlo
 Tony Hawk's Pro Skater 4|USA|🟦|Can get slow/choppy but was playable during testing
 Tony Hawk's Underground|USA|🟥|Major slowdown
 Transformers|USA|🟥|1~2 FPS
+Transworld Surf|USA|🟩|
 Tribes - Assault|USA|🟥|Major slowdown with enemies on up close.
 True Crime - Streets of LA|USA|🟥|Could not get past the title screen without the game coming to a screeching halt.
 Tsugunai - Atonement|USA|🟩|
