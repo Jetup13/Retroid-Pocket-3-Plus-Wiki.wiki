@@ -194,6 +194,13 @@ Category|Information
 Libretro Cores| FreeChaFFormat|.bin, .rom, .chf, .zip
 Required BIOS| sl31253.bin, sl31254.bin, sl90025.bin
 
+## Famicom Disk System
+Category|Information
+:-------|:----------
+Libretro Cores| FCEUmm, Mesen, Nestopia UE
+Format|.fds, .zip, .7z
+Required BIOS| disksys.rom
+
 ## GCE Vectrex
 Category|Information
 :-------|:----------
@@ -209,7 +216,8 @@ Format|.mgw|
 ## Java ME
 Category|Information
 :-------|:----------
-Libretro Cores| SquirrelJMEFormat|.jar, .sqc, .jam, .jad, .kjx
+Libretro Cores| SquirrelJME
+Format|.jar, .sqc, .jam, .jad, .kjx
 Required BIOS| squirreljme.sqc
 
 ## LowRes NX
@@ -291,14 +299,16 @@ Required BIOS| DISK.ROM, FONT.ROM, n88.rom, n88_0.rom, n88_1.rom, n88_2.rom, n88
 ## NEC PC-98
 Category|Information
 :-------|:----------
-Libretro Cores| Neko Project II Kai, Neko Project IIFormat|.d88, .fdi, .hdi, .zip
+Libretro Cores| Neko Project II Kai, Neko Project II
+Format|.d88, .fdi, .hdi, .zip
 BIOS Folder Name|`np2kai\`
 Required BIOS| font.bmp, FONT.ROM, bios.rom, itf.rom, sound.rom, bios9821.rom, d8000.rom, 2608_BD.WAV, 2608_SD.WAV, 2608_TOP.WAV, 2608_HH.WAV, 2608_TOM.WAV, 2608_RIM.WAV
 
 ## NEC PC-FX
 Category|Information
 :-------|:----------
-Libretro Cores| Beetle PC-FXFormat|.chd, .zip, .cue, .ccd, .toc
+Libretro Cores| Beetle PC-FX
+Format|.chd, .zip, .cue, .ccd, .toc
 Required BIOS| pcfx.rom
 
 ## Nintendo 3DS
@@ -435,7 +445,8 @@ Required BIOS|Various|
 Category|Information
 :-------|:----------
 Libretro Cores| Flycast 
-Standalone Emulators| RedreamFormat|.chd, .ist, .bin, .zip
+Standalone Emulators| Redream
+Format|.chd, .ist, .bin, .zip
 BIOS Folder Name|`dc/`
 Required BIOS| awbios.zip
 
