@@ -96,7 +96,7 @@ Preview 1|Preview 2|
 ### How to add custom platform
 
 <details>
-<summary>Wallpaper packs</summary>
+<summary>Custom Platform</summary>
 
 1. Obtain json file
 
