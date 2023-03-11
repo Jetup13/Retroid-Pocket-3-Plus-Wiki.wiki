@@ -53,7 +53,7 @@ Interface|Fast Boot > On|Skips PSX intro
 ||Show Messages > Disable|
 |||
 Graphics|GPU Renderer > Vulkan or OpenGL|Try Vulkan first
-||Resolution Scale > 1x|2x might be fine on a few games
+||Resolution Scale > 2x|3x might be fine on a few games
 ||Texture Filtering > Nearest Neighbor|
 ||PGXP Geometry Correction > On|
 ||Aspect Ratio > Auto (Match Display)|
