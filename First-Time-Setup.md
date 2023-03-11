@@ -5,7 +5,7 @@
 Requirements|Notes
 :-----------|:----
 Retroid Pocket 3 Plus|[goretroid](https://www.goretroid.com/collections/frontpage/products/retroid-pocket-3-handheld-retro-gaming-system-1)
-RetroArch|[Download](https://buildbot.libretro.com/stable/1.14.0/android/RetroArch.apk)
+RetroArch|[Download](https://buildbot.libretro.com/stable/1.15.0/android/RetroArch.apk)
 Daijishou|[Download](https://github.com/magneticchen/Daijishou/releases)
 
 # 1. Setup Wizard
