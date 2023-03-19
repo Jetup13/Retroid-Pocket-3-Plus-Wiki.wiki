@@ -43,7 +43,7 @@ Preview 1|Preview 2|
 
 #1|#2|
 :-------|:----|
-![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/daisystems1.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/daisystems2.png)
+![](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/dainew1.png)|![](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/dainew2.png)
 
 * _To add systems not available through the download I'd recommend editing one of [these](https://github.com/magneticchen/Daijishou/tree/main/platforms) JSON files and importing it through `Settings > More Settings > Import platform`_
 
@@ -61,7 +61,7 @@ Preview 1|Preview 2|
 
 #1|#2
 :-|:-
-![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/daiemulator1.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/daiemulator2.png)
+![](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/dainew3.png)|![](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/dainew4.png)|
 
 </details>
 
@@ -77,7 +77,7 @@ Preview 1|Preview 2|
 
 #1|#2
 :-|:-
-![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/daiemulator3.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/daiemulator4.png)
+![](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/dainew5.png)|![](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/dainew6.png)|
 
 </details>
 
@@ -100,7 +100,28 @@ Preview 1|Preview 2|
 
 1. Obtain json file
 
-2. `Daijishou` > `Settings` > `Players and Platforms` > `More Settings` > `Import Platform` > Select json file
+2. `Daijishou` > `Settings` > `Library` > `Import Platform` > Select json file
+
+</details>
+
+### How to remove system name
+
+<details>
+<summary>System Name Removal</summary>
+
+
+1. `Settings` > `Appearance` > enable `Hide title`
+
+</details>
+
+### How to remove system details
+
+<details>
+<summary>System Details Removal</summary>
+
+1. `Settings` > `Logger` > type `\debug on`
+
+2. Type `\prefs set bool hide_platforms_page_subtitle true`
 
 </details>
 
