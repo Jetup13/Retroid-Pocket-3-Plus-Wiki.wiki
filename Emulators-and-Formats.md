@@ -357,14 +357,14 @@ Optional BIOS| gba_bios.bin
 ## Nintendo GameBoy
 Category|Information
 :-------|:----------
-Libretro Cores| Gambatte, Gearboy, mGBA, TGB Dual, VBA-M
+Libretro Cores| Gambatte, Gearboy, mGBA, Messen-S, TGB Dual, VBA-M
 Format|`.gb`, .gbc, .dmg, `.zip`, .7z
 Optional BIOS| gb_bios.bin, sgb_bios.bin
 
 ## Nintendo GameBoy Color
 Category|Information
 :-------|:----------
-Libretro Cores| Gambatte, Gearboy, mGBA, TGB Dual, VBA-M
+Libretro Cores| Gambatte, Gearboy, mGBA, Messen-S, TGB Dual, VBA-M
 Format|`.gbc`, .gb, .dmg, `.zip`, .7z
 Optional BIOS| gbc_bios.bin, sgb_bios.bin
 
