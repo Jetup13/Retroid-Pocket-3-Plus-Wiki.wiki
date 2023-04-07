@@ -6,7 +6,7 @@
 
 Game Name|Size|RetroAchievements|Length|Genre|Difficulty 
 :--------|:---|:---------------:|:----:|:---:|:--------:|
-R4 - Ridge Racer Type 4|350MB's|[Yes](https://retroachievements.org/game/11305)|[2 Hours](https://howlongtobeat.com/game/7504)|Racing|2/5|
+R4 - Ridge Racer Type 4|350MB's|[Yes](https://retroachievements.org/game/11305)|[2 Hours](https://howlongtobeat.com/game/7504)|Racing|1/5|
 
 * Description - R4: Ridge Racer Type 4 is an arcade-style racing game with a strong emphasis on powersliding around corners.
 
