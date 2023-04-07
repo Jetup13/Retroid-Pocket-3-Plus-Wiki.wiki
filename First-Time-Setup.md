@@ -242,24 +242,6 @@ Navigate to RetroArch > Settings > Input > Hotkeys
 <summary>Daijishou Dropdown</summary>
 <br>
 
-* Open Daijishou > Select `Download` > Select the platforms you want to add > Ok
-* Highlight Platform > Select `Paths` > Locate the platforms folder > Ok > `Sync`
-* Double Check it's loading RetroArch by clicking 🖊️ icon > Scroll down to `Player Settings` > Make sure the default player drop-down has `RetroArch` selected
-
-</details>
-
-<details>
-<summary>Daijishou Images Dropdown</summary>
-<br>
-
-Steps|
-:----|
-![](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/setup/dai1.png)|
-![](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/setup/dai2.png)|
-![](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/setup/dai3.png)|
-![](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/setup/dai4.png)|
-![](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/setup/dai5.png)|
-![](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/setup/dai6.png)|
-![](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/setup/dai7.png)|
+* Please follow this [guide](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Front-Ends#daijishou) on how to add systems & game to Daijishou
 
 </details>
