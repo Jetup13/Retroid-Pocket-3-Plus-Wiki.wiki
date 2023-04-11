@@ -1,3 +1,19 @@
+# Nintendo Game Boy Advance
+
+<details>
+<summary>GBA Game Recommendations</summary>
+<br>
+
+Game Name|RetroAchievements|Genre|Difficulty 
+:--------|:---------------:|:---:|:--------:|
+bit Generations: Dialhex|[Yes](https://retroachievements.org/game/8869)|Puzzle|2/5
+
+Cover art|Screenshot 1|Screenshot 2|
+:--------|:-----------|:-----------|
+![](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/gr/grgba1.png)|![](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/gr/grgba2.png)|![](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/gr/grgba3.png)
+
+</details>
+
 # Sony PlayStation
 
 <details>
