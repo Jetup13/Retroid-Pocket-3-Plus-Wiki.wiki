@@ -13,6 +13,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [20 Minutes Till Dawn](https://play.google.com/store/apps/details?id=com.Flanne.MinutesTillDawn.roguelike.shooting.fr.gp)|🟩|Yes|
 [AM2R - Another Metroid 2 Remake](https://github.com/AM2R-Community-Developers/AM2RLauncher)|🟩|Yes|[How-to install](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Game-Ports#am2r---another-metroid-2-remake)
 [Asphalt 9 Legends](https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftA9HM)|🟩🟪|Yes|
+[Baldur's Gate: Dark Alliance](https://play.google.com/store/apps/details?id=com.interplay.baldursgate.darkalliance)|🟩|Yes|
 [Bard's Tale, The](https://play.google.com/store/apps/details?id=com.inxile.BardTale)|🟩|Yes|
 [Bully Anniversary Edition](https://play.google.com/store/apps/details?id=com.rockstargames.bully)|🟥||Fails to open.
 [Chrono Trigger](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.chrono)|🟦|Yes|While game is open Recent Apps > Go back to game > Back button > No. That should fix black screen and no audio.
