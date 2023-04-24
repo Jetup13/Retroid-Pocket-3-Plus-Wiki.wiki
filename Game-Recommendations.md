@@ -1,3 +1,19 @@
+# NEC - PC Engine CD
+
+<details>
+<summary>PCECD Game Recommendations</summary>
+<br>
+
+Game Name|RetroAchievements|Genre|Difficulty 
+:--------|:---------------:|:---:|:--------:|
+Summer Carnival '92 - Alzadick|[Yes](https://retroachievements.org/game/16986)|SHMUP|1/5
+
+Cover art|Screenshot 1|Screenshot 2|
+:--------|:-----------|:-----------|
+![](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/gr/grpcecd1.png)|![](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/gr/grpcecd2.png)|![](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/gr/grpcecd3.png)
+
+</details>
+
 # Nintendo Game Boy Advance
 
 <details>
