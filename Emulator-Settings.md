@@ -37,12 +37,10 @@ Port 1|Perform Automatic Mapping|
 
 </details>
 
-### DuckStation Beta
-
-* If using [beta](https://www.duckstation.org/android/) build
+### DuckStation
 
 <details>
-<summary>DuckStation Beta Settings Dropdown</summary>
+<summary>DuckStation Settings Dropdown</summary>
 <br>
 
 > **App Settings**
@@ -84,7 +82,7 @@ Port 1|Perform Automatic Mapping|
 <details>
 <summary>MelonDS Settings Dropdown</summary>
 
-* Download second to latest [artifact](https://github.com/rafaelvcaetano/melonDS-android/actions) on github or [here](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/raw/main/Files/Backup/melonds-09628e4.apk)
+* Download second to latest [artifact](https://github.com/rafaelvcaetano/melonDS-android/actions) on github
 * `Actions` > Select latest working `Workflow` > download `melonds-android.zip` under `Artifacts`
 * `Settings` > `Input` > `Layouts` > `+` to remove on-screen buttons
 
