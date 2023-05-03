@@ -85,7 +85,7 @@ We will be using the internal storage of the Retroid Pocket 3 Plus:
 We will now go through installing apps:
 
 * To install apks: Open the `Files` app > Locate & open the apk > Insatll
-* Install the latest stable [RetroArch](https://buildbot.libretro.com/stable/1.13.0/android/RetroArch.apk) apk.
+* Install the latest stable [RetroArch](https://buildbot.libretro.com/stable/1.15.0/android/RetroArch.apk) apk.
 * Install the latest [Daijishou](https://github.com/magneticchen/Daijishou/releases) apk.
 
 </details>
