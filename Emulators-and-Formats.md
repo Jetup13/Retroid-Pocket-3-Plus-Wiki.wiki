@@ -649,6 +649,8 @@ Required BIOS| ecwolf.pk3
 
 # M3U Files
 
+### Setup 1
+
 <details>
 <summary>Setup 1: M3U file normal usage</summary>
 <br>
@@ -679,6 +681,8 @@ Final Fantasy IX (USA) (Disc 4).cue
 
 </details>
 
+### Setup 2
+
 <details>
 <summary>Setup 2: M3U file with content in other folders</summary>
 <br>
@@ -703,6 +707,8 @@ You can also have your content in different folders. This is useful for front-en
 Now your preferred front-end will only scan and show one file instead of three (in this case).
 
 </details>
+
+### Setup 3
 
 <details>
 <summary>Setup 3: M3U file with content in another folder for Duckstation</summary>
