@@ -747,7 +747,7 @@ content://com.android.externalstorage.documents/tree/0B67-2045%3Aroms%2Fpsxmulti
 content://com.android.externalstorage.documents/tree/0B67-2045%3Aroms%2Fpsxmultidisc/document/0B67-2045%3Aroms%2Fpsxmultidisc%2FMetal%20Gear%20Solid%20(USA)%20(Disc%202)%20(Rev%201).chd
 ```
 
-6. Save and place the file in our example folder `/sdcard0/roms/psx/`
+6. Save and place the file in our example folder `/roms/psx/`
 
 _The M3U file will not work for anything but Duckstation._
 
