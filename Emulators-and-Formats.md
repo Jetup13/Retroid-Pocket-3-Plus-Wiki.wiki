@@ -122,8 +122,8 @@ Required BIOS| kick33180.A500, kick34005.A500, kick40068.A1200
 Category|Information
 :-------|:----------
 Libretro Cores| PUAE 2021, PUAE
-Format|.cue, .ccd, .chd, .lha, .nrg, .mds, .iso. .m3u
-Required BIOS| kick34005.A500, kick40063.A600, kick40068.A1200
+Format|.cue, .ccd, .chd, .lha, .nrg, .mds, .iso.
+Required BIOS| kick40060.CD32, kick40060.CD32.ext
 
 ## Commodore C128
 Category|Information
