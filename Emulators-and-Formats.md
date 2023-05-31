@@ -63,7 +63,7 @@ Required BIOS| 7800 BIOS (U).rom
 Category|Information
 :-------|:----------
 Libretro Cores| Virtual Jaguar
-Required BIOS|.j64, .jag, .rom, .abs, .cof, .bin, .prg|
+Format|.j64, .jag, .rom, .abs, .cof, .bin, .prg|
 
 ## Atari Lynx
 Category|Information
