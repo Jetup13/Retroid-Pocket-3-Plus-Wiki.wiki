@@ -32,6 +32,10 @@ If for some reason you're getting a performance hit using chd try this instead:
 for /r %%i in (*.cue, *.gdi, *.iso) do chdman createcd -i "%%i" -o "%%~ni.chd" -c cdzl,cdfl
 ```
 
+# CSO converter
+
+[CSO Gui](https://forums.ppsspp.org/showthread.php?tid=5384) is a batch ISO to CSO converter for PSP. Converting PSP games from ISO to CSO can cut file sizes down, great for those that are limited on file space.
+
 # namDHC
 
 [namDHC](https://github.com/umageddon/namDHC) is a chdman frontend. Great for those that want a user interface to convert their disc games to chd format.
