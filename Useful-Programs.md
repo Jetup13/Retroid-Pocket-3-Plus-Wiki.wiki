@@ -36,6 +36,21 @@ for /r %%i in (*.cue, *.gdi, *.iso) do chdman createcd -i "%%i" -o "%%~ni.chd" -
 
 [CSO Gui](https://forums.ppsspp.org/showthread.php?tid=5384) is a batch ISO to CSO converter for PSP. Converting PSP games from ISO to CSO can cut file sizes down, great for those that are limited on file space.
 
+<details>
+<summary>Example Saved Space</summary>
+<br>
+
+Game|ISO size|CSO size|
+:---|:-------|:-------|
+Medal of Honor - Heroes (USA)|1.3GB's|489MB's
+Midnight Club 3 - DUB Edition (USA)|1.5GB's|1GB
+Pangya - Fantasy Golf (USA)|1.4GB's|735MB's
+Ridge Racer 2 (Europe, Australia) (En,Fr,De,Es,It)|1.4GB's|874MB's
+Shin Megami Tensei - Persona 3 Portable (USA)|1.2GB's|1GB
+Tekken - Dark Resurrection (USA) (En,Fr,De,Es,It)|1.7GB's|1.2GB's
+
+</details>
+
 # namDHC
 
 [namDHC](https://github.com/umageddon/namDHC) is a chdman frontend. Great for those that want a user interface to convert their disc games to chd format.
