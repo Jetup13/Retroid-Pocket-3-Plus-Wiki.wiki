@@ -2,7 +2,16 @@ Welcome to the Retroid Pocket 3 Plus Wiki
 
 Please check the pages on the right hand side (bottom of page if on mobile).
 
-**Check the first time setup [here](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/First-Time-Setup)**
+## Alternative Wikis/Guides
+
+* Check out these guides before looking through this wiki
+
+Author|Link
+:-----|:---
+FruitLoops|[Google Sheet](https://docs.google.com/spreadsheets/u/0/d/1Vf7SIS7ecWa_J301h0mb2bxMWBMtKLvcpAFyaa5-LDc/htmlview)
+[PurplYeti](https://www.reddit.com/user/RabbitCreative9387)|[Wiki](https://docs.google.com/document/d/1yF-BPIg2L8RFA1ZD1cR1jKEGJ0UkwTws5Ik72QTqqVg/edit?usp=drivesdk)
+
+## Specs
 
 <details>
 <summary>Specs</summary>
