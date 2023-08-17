@@ -9,7 +9,7 @@ Please check the pages on the right hand side (bottom of page if on mobile).
 Author|Link
 :-----|:---
 FruitLoops|[Google Sheet](https://docs.google.com/spreadsheets/u/0/d/1Vf7SIS7ecWa_J301h0mb2bxMWBMtKLvcpAFyaa5-LDc/htmlview)
-[PurplYeti](https://www.reddit.com/user/RabbitCreative9387)|[Wiki](https://docs.google.com/document/d/1yF-BPIg2L8RFA1ZD1cR1jKEGJ0UkwTws5Ik72QTqqVg/edit?usp=drivesdk)
+[PurplYeti](https://www.reddit.com/user/RabbitCreative9387)|[Google Sheet](https://docs.google.com/document/d/1yF-BPIg2L8RFA1ZD1cR1jKEGJ0UkwTws5Ik72QTqqVg/edit?usp=drivesdk)
 
 ## Specs
 
