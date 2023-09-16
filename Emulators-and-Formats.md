@@ -714,41 +714,46 @@ Now your preferred front-end will only scan and show one file instead of three (
 <summary>Setup 3: M3U file with content in another folder for Duckstation</summary>
 <br>
 
-Now, this one is tricky to explain. Due to Duckstation switching to 100% scoped storage you cannot use Setup 2 with it. You can continue using Setup 1 as normal but this for people that want to use M3U files and not have multiple entries in their game list. For setup we're going to follow Setup 2 up until the point of writing the M3U file as its drastically different. Bear with me. 
+DuckStation requires URI paths if file is in a seperate directory.
 
-1. Let's say you typically place your psx games in `/roms/psx/`. (External storage)
+* Ensure DuckStation has permissions to the multidisc folder
 
-2. Now create a folder outside the psx folder. Let's name it `psxmutltidisc`. (External storage)
+> Duckstation > ≡ > App Settings > Game List > Add Folder
 
-3. As an example lets use Metal Gear Solid and place each disc in the newly created folder `/roms/psxmultidisc/`. 
+* You can quickly find out the path to the file in the menu above after adding the folder
 
-4. Now you must write a uri path that Duckstation can recognize.
-
-* You can figure out the path by loading up Duckstation standalone > Long press any game > Game Properties > Look at Path
-* You will now get a long path that starts with the following:
+We'll use these paths in examples shown:
 
 Path|Note
 :---|:---|
-`content://com.android.externalstorage.documents/tree/primary/%3pathtofile`|Internal Storage
-`content://com.android.externalstorage.documents/tree/stringofnumbersandletters/%3pathtofile`|External Storage
+roms/psx/|Path of your normal psx games & m3u files
+roms/psxmulti/|Path of multidisc psx games
 
-* _**The Stringofnumbersandletters for External Storage noted above will be different from person to person. Keep this in mind**_
-* An even faster method: add the path to your mutlidisc folder to the game list for Duckstation > copy path of each disc > delete path afterwards 
+* URI Path Example for `roms/psxmulti/`
 
-5. Now that we got the path write it in your:
+Path|Note
+:---|:---|
+`content://com.android.externalstorage.documents/tree/primary:roms%2Fpsxmulti/document/primary:roms%2Fpsxmulti%2F`|Internal Storage
+`content://com.android.externalstorage.documents/tree/STRINGOFNUMBERS&LETTERS:roms%2Fpsxmulti/document/STRINGOFNUMBERS&LETTERS:roms%2Fpsxmulti%2F`|Replace `STRINGOFNUMBERS&LETTERS` with your own
 
-* My string of numbers & letters for my external storage is `0B64-2045` (_**Yours will be different**_)
-* For any spaces use `%20`
-* For the start of the root folder use `%3A` (_Example:roms/psxmultidisc = `%3A`roms%2Fpsxmultidisc_)
-* For any `/` after the root use `%2F` at the start
+* Cheat Sheet:
 
-```
-content://com.android.externalstorage.documents/tree/0B67-2045%3Aroms%2Fpsxmultidisc/document/0B67-2045%3Aroms%2Fpsxmultidisc%2FMetal%20Gear%20Solid%20(USA)%20(Disc%201)%20(Rev%201).chd
-content://com.android.externalstorage.documents/tree/0B67-2045%3Aroms%2Fpsxmultidisc/document/0B67-2045%3Aroms%2Fpsxmultidisc%2FMetal%20Gear%20Solid%20(USA)%20(Disc%202)%20(Rev%201).chd
-```
+Character|Encoded character|Note
+:--------|:----------------|:----
+`:`|`%3A`|Eiter character can be used
+`/`|`%2F`|Encoded character is required 
+Space|`%20`|Eiter character can be used
 
-6. Save and place the file in our example folder `/roms/psx/`
+Examples
 
-_The M3U file will not work for anything but Duckstation._
+Path|Note
+:---|:---
+roms/psx/Chrono Cross (USA).m3u|
+roms/psxmulti/Chrono Cross (USA) (Disc 1).chd|
+roms/psxmulti/Chrono Cross (USA) (Disc 2).chd|
+`content://com.android.externalstorage.documents/tree/primary:roms%2Fpsxmulti/document/primary:roms%2Fpsxmulti%2FChrono Cross (USA) (Disc 1).chd`|m3u file line 1
+`content://com.android.externalstorage.documents/tree/primary:roms%2Fpsxmulti/document/primary:roms%2Fpsxmulti%2FChrono Cross (USA) (Disc 2).chd`|m3u file line 2
+
+_The M3U file will not work for anything but DuckStation._
 
 </details>
