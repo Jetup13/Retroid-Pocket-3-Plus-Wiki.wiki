@@ -5,7 +5,7 @@
 Requirements|Notes
 :-----------|:----
 Retroid Pocket 3 Plus|[goretroid](https://www.goretroid.com/collections/frontpage/products/retroid-pocket-3-handheld-retro-gaming-system-1)
-RetroArch|[Download](https://buildbot.libretro.com/stable/1.15.0/android/RetroArch.apk)
+RetroArch|[Download](https://buildbot.libretro.com/stable/1.16.0/android/RetroArch.apk)
 Daijishou|[Download](https://github.com/magneticchen/Daijishou/releases)
 
 # 1. Setup Wizard
@@ -85,7 +85,7 @@ We will be using the internal storage of the Retroid Pocket 3 Plus:
 We will now go through installing apps:
 
 * To install apks: Open the `Files` app > Locate & open the apk > Insatll
-* Install the latest stable [RetroArch](https://buildbot.libretro.com/stable/1.15.0/android/RetroArch.apk) apk.
+* Install the latest stable [RetroArch](https://buildbot.libretro.com/stable/1.16.0/android/RetroArch.apk) apk.
 * Install the latest [Daijishou](https://github.com/magneticchen/Daijishou/releases) apk.
 
 </details>
@@ -98,7 +98,7 @@ We will now go through installing apps:
 
 * You will need to acquire BIOS by yourself. 
 * Place your RetroArch BIOS in the default RetroArch BIOS folder: `RetroArch\system`
-* You can find a list of systems that require bios [here](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Emulators-and-Formats#emulator-list)
+* You can find a list of systems that require bios [here](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Emulators-and-Formats)
 
 </details>
 
@@ -110,109 +110,35 @@ We will now go through installing apps:
 
 * You will need to acquire roms by yourself. 
 * Place your roms inside the `rom\systemname` folder
-* You can find a list of each systems file extension [here](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Emulators-and-Formats#emulator-list)
+* You can find a list of each systems file extension [here](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Emulators-and-Formats)
 
 </details>
 
 # 3. RetroArch
 
-#### 3a. Auto Configured RetroArch Files
+#### Manual RetroArch Setup
+
+* [RetroArch Video Setup](https://youtu.be/DQhBDt9Fs04)
 
 <details>
-<summary>Auto Configure Setup Dropdown</summary>
+<summary>RetroArch Setup</summary>
 <br>
 
-* Requires computer to add file
-* Do not use with RetroArch AArch64 or 32bit
-* Preconfigured to the `roms\systemname` folder inside the internal storage
-* Right-Click > Save Link As
+Setting Category|Sub-Menu                                                                                      |Change|Note
+:-------------|:---------------------------------------------------------------------------------------------|:---|:---
+User Interface|On-Screen Display > On-Screen Notifications > Notification Visibility > "Load Content" Startup|Disable|
+-|On-Screen Display > On-Screen Overlay > Display Overlay                                       |Disable|Leave enabled if using overlay
+-|Appearance > Scale Factor|0.90x|
+-|Appearance > Layout|Handheld|
+-|Menu                                                                                          |XMB|Requires Restart
+-|Quit on Close Content                                                                         |CLI|
+Video|Output|Vulkan|
+Directory|File Browser > Select `roms/` folder||
+Input|RetroPad Binds > Port 1 Controls|Setup Controls|Save Controller Profile when finished
+Input|Check Hotkeys below|
+Main Menu|Configuration File > Save Current Configuration
 
-Name|Link|Folder
-:---|:---|:----|
-RetroArch.cfg|[Download](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/raw/main/Configs/RetroArch/retroarch.cfg)|`Android\data\com.retroarch\files`
-
-* Right Click > Save Link As
-* Download only one cfg your RP3+ control style currently set too (Android Settings > Handheld Settings > Input > Controller Style)
-
-Control Config|Download
-:-------------|:-------
-Retro Style|[Download](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/raw/main/Configs/RetroArch/Retroid%20Pocket%20Controller.cfg)
-Xbox Style|[Download](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/raw/main/Configs/RetroArch/X-Box%20Controller.cfg)
-
-* To Add:
-* Open the `Files` App > Long press the config file > Select `Copy to...` or `Move to...`
-* Select `☰` on top left > Select `RetroArch` from the list
-* Select the `autoconfig` folder
-* Select `android` > Select `Copy` or `Move`
-* If the A/B is flipped: Open RetroArch > Settings > Input > Menu Controls > Menu Swap Ok and Cancel > Save Configuration
-
-</details>
-
-#### 3b. Manual RetroArch Setup
-
-<details>
-<summary>Manual Setup</summary>
-
-* Open RetroArch > Select Online Updater > Update the following
-* Update Core Info Files
-* Update Assets
-* Update Controller Profiles
-* Update GLSL Shaders
-
-Next Setup Port 1 Controls
-
-* `Input` > `Port 1 Controls` > Configure every button you can > `Save Controller Profile`
-
-Next Configure RetroArch
-
-* _Anything with a ✓ is up to the user_
-
-|RetroArch > Settings >|Change|User Preference|Note|
-|:---------------------|:-----|:--------------|:---|
-|`Input`|Maximum Users > 1|✓|Leave to 5 if you plan on using multiple controllers
-||[Heptic Feedback/Vibration > Enable Device Vibration (For Supported Cores) > On](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/RetroArch#vibration)|
-||Menu Controls > All Users Control Menu > On|
-||
-||
-|`On-Screen Display`|On-Screen Notifications > Notification Visibility > "Load Content" Startup Notification > Off|✓|
-||On-Screen Notifications > Notification Visibility > Input (Autoconfig) Connection Notifications > Off|✓|
-||On-Screen Notifications > Notification Visibility > Cheat Code Notifications > Off|✓|
-||On-Screen Notifications > Notification Visibility > Input Remap Loaded Notifications > Off|✓|
-||On-Screen Notifications > Notification Visibility > Config Override Loaded Notifications > Off|✓|
-||On-Screen Overlay > Display Overlay > Off|✓|If you plan on using a overlay then use [this](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Files/RP3Overlay.zip) instead|
-||
-||
-|`User Interface`|Show Advanced Settings > On|✓|Back out of menu for it to take effect
-||Quit on Close Content > CLI|✓|Useful for launchers|
-||Menu Item Visibility > Show Help > Off|✓|
-||Menu Item Visibility > Show Explore > Off|✓|
-||Menu Item Visibility > Show Images > Off|✓|
-||Menu Item Visibility > Show Music > Off|✓|
-||Menu Item Visibility > Show Netplay > Off|✓|
-||Menu Item Visibility > Show History > Off|✓|
-||Menu Item Visibility > Style of Date and Time > HH:MM (AM/PM)|✓|
-||Menu Item Visibility > Quick Menu > Show Start Recording > Off|✓|
-||Menu Item Visibility > Quick Menu > Show Start Streaming > Off|✓|
-||Menu Item Visibility > Quick Menu > Show Latency > Off|✓|
-||Menu Item Visibility > Quick Menu > Show Video Layout > Off|✓|
-||Menu Item Visibility > Settings > Show Frame Throttle > Off|✓|
-||Menu Item Visibility > Settings > Show Recording > Off|✓|
-||Menu Item Visibility > Settings > Show Accessibility > Off|✓|
-||Menu Item Visibility > Settings > Show Power Management > Off|✓|
-||Menu Item Visibility > Settings > Show Network > Off|✓|
-||Menu Item Visibility > Settings > Show User > Off|✓|
-||Menu > xmb|✓|Save Configuration and restart RetroArch for it to take effect|✓|
-||Appearance > Menu Scale Factor > 0.90x|✓|
-||Appearance > Menu Layout > Handheld|✓|
-||
-||
-|`Directory`|File Browser > Select the location of your roms|✓|
-
-Next Setup Hotkeys
-
-* _Anything with a ✓ is up to the user_
-
-Navigate to RetroArch > Settings > Input > Hotkeys
+* Hotkeys
 
 |Setting|Button|User Preference|Notes|
 |:------|:-----|:--------------|:----|
@@ -223,18 +149,8 @@ Navigate to RetroArch > Settings > Input > Hotkeys
 |Quit RetroArch|R2|✓|
 |Menu (Toggle)|X|✓|
 
-<br>
 </details>
 
-# 4. Download Cores
-
-<details>
-<summary>Core Downloader Dropdown</summary>
-<br>
-
-* Open RetroArch > `Main Menu` > `Online Updater` > `Core Downloader` > Download the cores you want
-
-</details>
 
 # 5. Daijishou Setup
 
