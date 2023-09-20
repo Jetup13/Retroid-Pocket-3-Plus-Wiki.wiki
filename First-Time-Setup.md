@@ -127,7 +127,7 @@ We will now go through installing apps:
 Setting Category|Sub-Menu                                                                                      |Change|Note
 :-------------|:---------------------------------------------------------------------------------------------|:---|:---
 User Interface|On-Screen Display > On-Screen Notifications > Notification Visibility > "Load Content" Startup|Disable|
--|On-Screen Display > On-Screen Overlay > Display Overlay                                       |Disable|Leave enabled if using overlay
+-|On-Screen Display > On-Screen Overlay > Display Overlay                                       |Disable|Leave enabled if using [overlay](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/RetroArch#adding-overlay)
 -|Appearance > Scale Factor|0.90x|
 -|Appearance > Layout|Handheld|
 -|Menu                                                                                          |XMB|Requires Restart
