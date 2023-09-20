@@ -151,6 +151,11 @@ Main Menu|Configuration File > Save Current Configuration
 
 </details>
 
+# 4. Download Cores
+
+* Open RetroArch > `Main Menu` > `Online Updater` > `Core Downloader` > Download cores
+
+</details>
 
 # 5. Daijishou Setup
 
