@@ -195,6 +195,28 @@ Apk|[Download](https://github.com/XProger/OpenLara/releases)
 
 </details>
 
+## The Legend of Zelda - Ocarina of Time (Ship of Harkinian)
+
+Requirements|Notes
+:-----------|:----
+Ship of Harkinian Android|[Download](https://github.com/Waterdish/Shipwright-Android#ship-of-harkinian-android-port)
+Legend of Zelda, The - Ocarina of Time (Europe) (En,Fr,De) (Rev 1).z64|D714580DD74C2C033F5E1B6DC0AEAC77
+
+<details>
+<summary>Ship of Harkinian Install Steps</summary>
+
+* Download the apk
+* Install the apk & launch it once so it will create the necessary folders
+* Download the PC Nightly build of [Ship of Harkinian](https://github.com/HarbourMasters/Shipwright#playtesting) & extract the folder
+* Place your Legend of Zelda, The - Ocarina of Time (Europe) (En,Fr,De) (Rev 1).z64 inside the extracted folder
+* Run `soh.exe` and follow the instructions to extract assets
+* After assets are fully extracted copy the `oot.otr` & `soh.otr` files
+* Place the files in the `Android/data/com.dishii.soh/files/` folder
+* Launch and enjoy game!
+
+</details>
+
+
 # Libretro (RetroArch) Ports
 
 ## OutRun (Cannonball)
