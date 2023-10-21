@@ -216,6 +216,28 @@ Legend of Zelda, The - Ocarina of Time (Europe) (En,Fr,De) (Rev 1).z64|D714580DD
 
 </details>
 
+## VA-11 Hall-A
+
+Requirements|Notes
+:-----------|:----
+VA-11 Hall-A - Cyberpunk Bartender Action|[Steam](https://store.steampowered.com/app/447530/VA11_HallA_Cyberpunk_Bartender_Action/)
+GameMaker ports|[Download](https://drive.google.com/drive/folders/1YM3VtTuzeWWge9Tk8GPPjWn2IRBSowgn)
+7zip|[Download](https://www.7-zip.org/download.html)
+ApkTool GUI|[Download](https://github.com/AndnixSH/APKToolGUI/releases)
+
+<details>
+<summary>VA-11 Hall-A Install Steps</summary>
+
+* Download the VA-11 Hall-A folder & extract it
+* Open the apk with 7zip (Right-Click > 7zip > Open Archive) and navigate inside the `assets/` folder
+* Browse your VA-11 Hall-A PC install folder and copy the `answer/`, `scripts`, & `sounds/` folders to the inside of the apks `assets/` folder
+* Rename the `data.win` to `game.droid` and copy it to the apks `assets/` folder
+* Now open ApkTool GUI
+* Under APK File to sign select `...` > find the apk on you PC > then press `Sign`
+* Install apk and enjoy!
+
+</details>
+
 
 # Libretro (RetroArch) Ports
 
