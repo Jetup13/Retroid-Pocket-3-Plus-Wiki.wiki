@@ -46,7 +46,7 @@ Steps|
 
 We will be using the internal storage of the Retroid Pocket 3 Plus:
 
-* Download these [folders](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/raw/main/Files/RP3Plus.zip)
+* Download these [folders](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/RP3Plus.zip)
 * Place the extracted folder into the internal or external storage of your device
 * It should look like: `roms\systemname`
 
