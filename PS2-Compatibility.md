@@ -189,7 +189,7 @@ Transworld Surf|USA|🟩|
 Tribes - Assault|USA|🟥|Major slowdown with enemies on up close.
 True Crime - Streets of LA|USA|🟥|Could not get past the title screen without the game coming to a screeching halt.
 Tsugunai - Atonement|USA|🟩|
-Twisted Metal - Black|USA|🟩|
+Twisted Metal - Black|USA|🟧|Seems to crash randomly. Could be an issue with a setting enabled on my end
 Twisted Metal - Head-On - Extra Twisted Edition|USA|🟩|
 Valkyrie Profile 2 - Silmeria|USA|🟧|Add [this](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Configs/Extra/ps2cheats/CC96CE93.pnach) cheat code. Open Game > Open Menu > Patch Codes > Add & Locate Patch > Enable Patch. Still has a few graphical errors and occasional slowdown. Needs more testing.
 Virtua Fighter 4 - Evolution|USA|🟧|Change EE Cycle Rate `50%` & EE Cycle Skip `Normal`. FPS dips but playable
