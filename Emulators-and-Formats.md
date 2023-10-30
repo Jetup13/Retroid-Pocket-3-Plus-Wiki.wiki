@@ -740,9 +740,9 @@ Path|Note
 
 Character|Encoded character|Note
 :--------|:----------------|:----
-`:`|`%3A`|Eiter character can be used
+`:`|`%3A`|Either character can be used
 `/`|`%2F`|Encoded character is required 
-Space|`%20`|Eiter character can be used
+Space|`%20`|Either character can be used
 
 Examples
 
