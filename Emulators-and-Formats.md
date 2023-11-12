@@ -757,3 +757,21 @@ roms/psxmulti/Chrono Cross (USA) (Disc 2).chd|
 _The M3U file will not work for anything but DuckStation._
 
 </details>
+
+# MSU-1 Files
+
+For MSU-1 to properly work:
+* All files need to have a common file name.
+* All files need to be in the same folder. 
+
+One patch file can be kept in the same folder if you want to utilize [soft patching](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/RetroArch#softpatching) features. Otherwise patch the game with a [patcher](https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/wiki/Useful-Programs#patching-games). 
+
+`EarthBound (USA)` will be the common file name in the example below:
+
+File                   |Note
+:----------------------|:-----
+EarthBound (USA).bps   |Patch file. Only need 1 patch file.
+EarthBound (USA).ips   |Patch file. Only need 1 patch file.
+EarthBound (USA).msu   |MSU file.
+EarthBound (USA).sfc   |Game file.
+EarthBound (USA)-*.pcm |Music file.
