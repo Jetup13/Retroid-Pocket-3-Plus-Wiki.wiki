@@ -195,6 +195,31 @@ Apk|[Download](https://github.com/XProger/OpenLara/releases)
 
 </details>
 
+## The Legend of Zelda: A Link to the Past (zelda3)
+
+Requirements|Notes
+:-----------|:----
+zelda3-android|[Download](https://github.com/Waterdish/zelda3-android)
+Legend of Zelda, The - A Link to the Past (USA)|608C22B8FF930C62DC2DE54BCD6EBA72
+
+<details>
+<summary>zelda3-android Install Steps</summary>
+
+* Android Only steps [here](https://github.com/Waterdish/zelda3-android#instructions-for-creating-zelda3_assetsdat-on-android)
+
+* PC Steps:
+
+1. Download the [Zelda-3-Launcher](https://github.com/RadzPrower/Zelda-3-Launcher) & extract the files. 
+2. Place your `Legend of Zelda, The - A Link to the Past (USA).sfc` rom named `zelda3.sfc` into the Zelda 3 Launcher folder
+3. Launch `Zelda 3 Launcher.exe`, press the download button, and wait for the process to finish
+4. Copy the extracted `zelda3_assets.dat` file from the zelda3 folder
+5. Download, install, & launch the [apk](https://github.com/Waterdish/zelda3-android) once
+6. Place the copied `zelda3_assets.dat` file inside the `Android\data\com.dishii.zelda3\files\` folder
+7. Launch app and enjoy!
+
+
+</details>
+
 ## The Legend of Zelda - Ocarina of Time (Ship of Harkinian)
 
 Requirements|Notes
