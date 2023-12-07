@@ -10,4 +10,5 @@ MelonDS       |`Content directory`                                              
 PPSSPP        |`PSP/SAVEDATA/*`                                                      |✅            |
 ReDream       |`Android/data/io.recompiled.redream/files/*`                          |❌            |
 RetroArch     |`RetroArch/saves/*`                                                   |✅            |
+Skyline       |`Android/data/skyline.emu/files/switch/nand/user/save/*`              |❌            |
 YabaSanshiro 2|`Android/data/org.devmiyaz.yabasanshioro2.pro/files/yanause/memory/*` |❌            |
