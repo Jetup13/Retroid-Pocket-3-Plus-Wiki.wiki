@@ -601,8 +601,8 @@ Required BIOS| Any 4MB PS2 bios in .bin format
 Category|Information
 :-------|:----------
 Libretro Cores| PPSSPP 
-Standalone Emulators| PPSSPP
-Format|`.iso`, .cso, .pbp|
+Standalone Emulators| PPSSPP, PPSSPP-Gold
+Format|`.iso`, .cso, .pbp, .chd|
 
 ## Thomson MO/TO
 Category|Information
