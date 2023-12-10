@@ -649,6 +649,13 @@ Required BIOS| ecwolf.pk3
 
 # M3U Files
 
+### M3U File Generator python script
+
+* [M3U File Generator python script](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/M3UGenerator.py) (Right-Click > Download)
+
+1. Place script inside folder you want to generate m3u
+2. Type prefix (if using setup 2 or 3) or press enter
+
 ### Setup 1
 
 <details>
