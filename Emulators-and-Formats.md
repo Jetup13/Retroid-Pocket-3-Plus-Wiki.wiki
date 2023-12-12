@@ -782,3 +782,11 @@ EarthBound (USA).ips   |Patch file. Only need 1 patch file.
 EarthBound (USA).msu   |MSU file.
 EarthBound (USA).sfc   |Game file.
 EarthBound (USA)-*.pcm |Music file.
+
+* [MSU1 Rename Scripts](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/MSU1Renamer.py) (Right-Click > Download)
+* The script will rename the .bps, .ips, .msu, and .pcm files after the .sfc file
+* The script will look in the same folder or sub-folders
+* If renaming multiple games create sub-folders for each game
+
+1. Place the script in the same folder as the `.sfc` and `.pcm` files
+2. Run script
