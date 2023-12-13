@@ -29,8 +29,8 @@ Category|Information
 :-------|:----------
 Libretro Cores| Final Burn Neo, Final Burn Alpha, Flycast, MAME-current, MAME 2000, MAME 2003 Midway, MAME 2003, MAME 2010
 Format|`.zip`
-BIOS Folder Name (Final Burn)|`fbneo\`, `fbneo\cheats\`, `fbneo\samples\`
-BIOS Folder Name (MAME)|`mame2003-plus\samples\`
+BIOS Folder Name (Final Burn)|`RetroArch\system\fbneo\`, `RetroArch\system\fbneo\cheats\`, `RetroArch\system\fbneo\samples\`
+BIOS Folder Name (MAME)|`RetroArch\system\mame2003-plus\samples\`
 Required BIOS|bubsys.zip, cchip.zip, channelf.zip, coleco.zip, decocass.zip, fdsbios.zip, isgsm.zip, midssio.zip, msx.zip, namcoc69.zip, namcoc70.zip, namcoc75.zip, neocdz.zip, neogeo.zip, ngp.zip, nmk004.zip, pgm.zip, skns.zip, spec128.zip, spec128k.zip, spec48k.zip, spectrum.zip, ym2608.zip
 
 ## Arduboy
@@ -108,7 +108,7 @@ Category|Information
 :-------|:----------
 Libretro Cores| blueMSX, Gearcoleco
 Format|.rom, .ri, .mx1, .mx2, .col, .dsk, .cas, .sg, .sc, .m3u, .zip, .7z
-BIOS Folder Name|`Databases\`, `Machines\`
+BIOS Folder Name|`RetroArch\system\Databases\*`, `RetroArch\system\Machines\*`
 Required BIOS| coleco.rom, [blueMSX](http://bluemsx.msxblue.com/download.html)
 
 ## Commodore Amiga
@@ -264,7 +264,7 @@ Category|Information
 :-------|:----------
 Libretro Cores| blueMSX, fMSX
 Format|.cas, .dsk, .mx1, .mx2, .rom, .zip, .7z
-BIOS Folder Name|`Databases\`, `Machines\`
+BIOS Folder Name|`RetroArch\system\Databases\*`, `RetroArch\system\Machines\*`
 Required BIOS| [blueMSX](http://bluemsx.msxblue.com/download.html)
 
 ## MSX2
@@ -272,7 +272,7 @@ Category|Information
 :-------|:----------
 Libretro Cores| blueMSX, fMSX
 Format|.cas, .dsk, .mx1, .mx2, .rom, .zip, .7z
-BIOS Folder Name|`Databases\`, `Machines\`
+BIOS Folder Name|`RetroArch\system\Databases\*`, `RetroArch\system\Machines\*`
 Required BIOS| [blueMSX](http://bluemsx.msxblue.com/download.html)
 
 ## NEC PC Engine
@@ -293,7 +293,7 @@ Category|Information
 :-------|:----------
 Libretro Cores| QUASI88
 Format|.d88, .u88, .m3u
-BIOS Folder Name|`quasi88\`
+BIOS Folder Name|`RetroArch\system\quasi88\`
 Required BIOS| DISK.ROM, FONT.ROM, n88.rom, n88_0.rom, n88_1.rom, n88_2.rom, n88_3.rom, n88jisho.rom, n88knj1.rom, n88knj2.rom, n88n.rom, n88sub.rom
 
 ## NEC PC-98
@@ -301,7 +301,7 @@ Category|Information
 :-------|:----------
 Libretro Cores| Neko Project II Kai, Neko Project II
 Format|.d88, .fdi, .hdi, .zip
-BIOS Folder Name|`np2kai\`
+BIOS Folder Name|`RetroArch\system\np2kai\`
 Required BIOS| font.bmp, FONT.ROM, bios.rom, itf.rom, sound.rom, bios9821.rom, d8000.rom, 2608_BD.WAV, 2608_SD.WAV, 2608_TOP.WAV, 2608_HH.WAV, 2608_TOM.WAV, 2608_RIM.WAV
 
 ## NEC PC-FX
@@ -418,7 +418,7 @@ Category|Information
 :-------|:----------
 Libretro Cores| SAME CDi
 Format|.chd, .iso
-BIOS Folder Name|`same_cdi\bios\`
+BIOS Folder Name|`RetroArch\system\same_cdi\bios\`
 Required BIOS| cdimono1.zip, cdimono2.zip, cdibios.zip
 
 ## Pico-8
@@ -447,7 +447,7 @@ Category|Information
 Libretro Cores| Flycast 
 Standalone Emulators| Redream
 Format|.chd, .ist, .bin, .zip
-BIOS Folder Name|`dc/`
+BIOS Folder Name (Flycast-lr)|`RetroArch\system\dc\`
 Required BIOS| awbios.zip
 
 ## ScummVM
@@ -476,7 +476,7 @@ Category|Information
 Libretro Cores| Flycast 
 Standalone Emulators| Flycast, Redream, Reicast
 Format|`.chd`, .bin/.cue, .bin/.gdi, .bin/cdi
-BIOS Folder Name|`dc/`
+BIOS Folder Name (Flycast-lr)|`RetroArch\system\dc\`
 Required BIOS|_**Required for Flycast:**_ dc_boot.bin, dc_flash.bin
 
 ## Sega Game Gear
@@ -506,7 +506,7 @@ Category|Information
 Libretro Cores| Flycast 
 Standalone Emulators| Flycast
 Format|.dat, .ist, .bin, .chd/.zip
-BIOS Folder Name|`dc/`
+BIOS Folder Name (Flycast-lr)|`RetroArch\system\dc\`
 Required BIOS| naomi.zip, hod2bios.zip, f355dlx.zip, f355bios.zip, airlbios.zip
 
 ## Sega Naomi 2
@@ -515,7 +515,7 @@ Category|Information
 Libretro Cores| Flycast 
 Standalone Emulators| Flycast
 Format|.chd/.zip
-BIOS Folder Name|`dc/`
+BIOS Folder Name (Flycast-lr)|`RetroArch\system\dc\`
 Required BIOS| naomi2.zip
 
 ## Sega Saturn
@@ -531,7 +531,7 @@ Category|Information
 :-------|:----------
 Libretro Cores| Gearsystem, Genesis Plus GX, Genesis Plus GX Wide, blueMSX
 Format|.7z, .bin, .sg, .zip
-BIOS Folder Name|`Databases\`, `Machines\`
+BIOS Folder Name|`RetroArch\system\Databases\*`, `RetroArch\system\Machines\*`
 Required BIOS| [blueMSX](http://bluemsx.msxblue.com/download.html)
 
 ## Sega VMU
@@ -545,7 +545,7 @@ Category|Information
 :-------|:----------
 Libretro Cores| X Millennium
 Format|.dx1, .zip, .2d, .2hd, .tfd, .d88, .88d, .hdm, .xdf, .dup, .cmd
-BIOS Folder Name|`xmil\`
+BIOS Folder Name|`RetroArch\system\xmil\`
 Required BIOS| IPLROM.X1, IPLROM.X1T
 
 ## Sharp X68000
@@ -553,7 +553,7 @@ Category|Information
 :-------|:----------
 Libretro Cores| PX68k
 Format|.dim, .m3u
-BIOS Folder Name|`keropi\`
+BIOS Folder Name|`RetroArch\system\keropi\`
 Required BIOS| iplrom.dat, cgrom.dat, iplrom30.dat, iplromco.dat, iplromxv.dat
 
 ## Sinclair ZX 81
@@ -573,8 +573,22 @@ Category|Information
 :-------|:----------
 Libretro Cores| Final Burn Neo, NeoCD
 Format|.cue, .chd
-BIOS Folder Name|`neocd\`
+BIOS Folder Name (Final Burn Neo)|`RetroArch\system\fbneo\`
+BIOS Folder Name (NeoCD-lr)|`RetroArch\system\neocd\`
 Required BIOS| neocd_f.rom, neocd_sf.rom, front-sp1.bin, neocd_t.rom, neocd_st.rom, top-sp1.bin, neocd_z.rom, neocd_sz.rom, neocd.bin, ng-lo.rom, 000-lo.lo, uni-bioscd.rom, neocd.zip
+
+<details>
+<summary>Final Burn Neo subsystem information</summary>
+<br>
+
+* For NeoGeo CD to work on Final Burn Neo the roms need to be placed in a `neocd\` folder
+* Example:
+
+> roms\neocd\King of Fighters '98, The - Dream Match Never Ends ~ The King of Fighters '98 - The Slugfest (Japan) (En,Ja).bin
+
+> roms\neocd\King of Fighters '98, The - Dream Match Never Ends ~ The King of Fighters '98 - The Slugfest (Japan) (En,Ja).cue
+
+</details>
 
 ## SNK Neo Geo Pocket
 Category|Information
