@@ -445,7 +445,7 @@ Required BIOS|Various|
 Category|Information
 :-------|:----------
 Libretro Cores| Flycast 
-Standalone Emulators| Redream
+Standalone Emulators| Redream, Flycast
 Format|.chd, .ist, .bin, .zip
 BIOS Folder Name (Flycast-lr)|`RetroArch\system\dc\`
 Required BIOS| awbios.zip
