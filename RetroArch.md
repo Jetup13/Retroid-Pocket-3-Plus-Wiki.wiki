@@ -101,7 +101,7 @@ Tool
 * Nightly builds are the latest compiled but may have problems
 * Recommended to use stable releases
 * RetroArch without AArch64 and 32bit in the title is both 64/32 bit
-* Google Play builds are ancient 
+* Google Play builds are ancient & should be avoided
 * Pre-installed build is 1.9.14 (DEC/05/2021)
 
 Version|Download|Recommended
@@ -110,9 +110,9 @@ Google Play|[Download](https://play.google.com/store/apps/developer?id=Libretro)
 Nightly RetroArch|[Download](https://buildbot.libretro.com/nightly/android/RetroArch.apk)|🔶
 Nightly RetroArch 32bit|[Download](https://buildbot.libretro.com/nightly/android/RetroArch_ra32.apk)|🔶
 Nightly RetroArch 64bit|[Download](https://buildbot.libretro.com/nightly/android/RetroArch_aarch64.apk)|🔶
-Stable RetroArch|[Download](https://buildbot.libretro.com/stable/1.16.0/android/RetroArch.apk)|✔️
-Stable RetroArch 32bit|[Download](https://buildbot.libretro.com/stable/1.16.0/android/RetroArch_ra32.apk)|✔️
-Stable RetroArch 64bit|[Download](https://buildbot.libretro.com/stable/1.16.0/android/RetroArch_aarch64.apk)|✔️
+Stable RetroArch|[Download](https://buildbot.libretro.com/stable/1.17.0/android/RetroArch.apk)|✔️
+Stable RetroArch 32bit|[Download](https://buildbot.libretro.com/stable/1.17.0/android/RetroArch_ra32.apk)|✔️
+Stable RetroArch 64bit|[Download](https://buildbot.libretro.com/stable/1.17.0/android/RetroArch_aarch64.apk)|✔️
 
 ### Updating Cores
 
