@@ -2,8 +2,6 @@ Welcome to the Retroid Pocket 3 Plus Wiki
 
 Please check the pages on the right hand side (bottom of page if on mobile).
 
-https://play.google.com/store/apps/details?id=com.andrewshu.android.redditdonation
-
 ## Alternative Wikis/Guides
 
 * Check out these guides before looking through this wiki
